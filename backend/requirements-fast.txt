@@ -1,0 +1,24 @@
+# AgroDock-Fast: pure-CPU & low-barrier tier dependencies
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+numpy>=1.24.0,<2.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+rdkit>=2023.9.1
+propka>=3.5.0
+dimorphite-dl>=2.0.0
+meeko>=0.5.0
+biopython>=1.81
+pyyaml>=6.0
+matplotlib>=3.7.0
+xhtml2pdf>=0.2.11
+gemmi>=0.6.0
+jinja2>=3.1.0
+reportlab>=4.0.0
+psutil>=5.9.0
+requests>=2.31.0
+Pillow>=10.0.0
+httpx>=0.27.0

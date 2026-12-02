@@ -1,0 +1,13 @@
+apo_case_id,apo_pdb,holo_case_id,holo_pdb,domain,target,ca_rmsd_A,apo_agrodock_rmsd,apo_agrodock_hit,holo_agrodock_rmsd,holo_agrodock_hit,apo_boltz2_rmsd,apo_boltz2_hit,holo_boltz2_rmsd,apo_gnina_rmsd,apo_vina_rmsd,apo_agro_source,apo_naive_cascade_hit
+herb_1sp9_hppd_apo,1SP9,herb_1tfz_hppd_869,1TFZ,herbicide,HPPD_At,0.684,0.4307,True,0.9803,True,0.4307,True,0.7245,4.0528,8.6883,ch3_boltz_holo_exploratory_rescue,True
+herb_7tm4_epsps_apo,7TM4,herb_1g6s_epsps_gpj,1G6S,herbicide,EPSPS,2.537,7.337,False,1.4506,True,7.337,False,7.2234,4.3235,16.804,ch6_boltz_holo_dual_cofold,False
+herb_1uyt_accase_apo,1UYT,herb_1uyr_accase_d1l,1UYR,herbicide,ACCase_CT,0.867,36.8871,False,1.0431,True,36.8871,False,,21.2155,19.3297,ch3_boltz_crystal_seeded,False
+ins_6xys_dmache_apo,6XYS,ins_6xyu_dmache_i40,6XYU,insecticide,AChE_Dm,0.374,12.6794,False,4.0644,False,1.78,True,1.735,12.6023,13.0165,baseline_native,True
+ins_5x61_agache_apo,5X61,ins_6ary_agache_bt7,6ARY,insecticide,AChE_Ag,0.332,2.9693,False,3.6636,False,3.0689,False,3.8264,5.6702,9.993,ch1_boltz_crystal_seeded,False
+horm_3kl1_pyl2_apo,3KL1,horm_4la7_pyl2_a1o,4LA7,phytohormone,PYL2_At,1.17,0.6816,True,0.3768,True,0.6816,True,0.8553,9.5094,6.3898,ch1_boltz_holo_induced_fit,True
+horm_2p1m_tir1_apo,2P1M,horm_2p1q_tir1_iac,2P1Q,phytohormone,TIR1_At,0.336,0.3531,True,0.8906,True,0.7533,True,0.9629,0.9966,13.7301,ch0_boltz_same_pocket_refined,True
+horm_4ih9_osd14_apo,4IH9,horm_4iha_osd14_opl,4IHA,phytohormone,OsD14,0.228,3.2915,False,3.311,False,5.8998,False,27.9595,3.391,2.4657,native_rule_d,False
+horm_3vxk_osd14_apo,3VXK,horm_3wio_osd14_h3m,3WIO,phytohormone,OsD14,0.228,6.0596,False,5.7714,False,6.0596,False,5.8047,12.0935,14.6745,ch3_boltz_holo_exploratory_rescue,False
+for_1aw9_gst_apo,1AW9,for_1bye_gst_ata,1BYE,forestry_detox,GST_Zm,2.866,21.5831,False,4.9277,False,,False,,3.0142,5.2706,baseline_native,False
+for_1bi5_chs_apo,1BI5,for_1cgk_chs_nar,1CGK,forestry_detox,CHS_Ms,0.12,0.4686,True,0.5151,True,0.4686,True,0.5516,11.5992,6.8644,ch3_boltz_crystal_seeded,True
+horm_3k90b_pyr1_apo,3K90,horm_3k90_pyr1_aba,3K90,phytohormone,PYR1_At,1.707,0.7741,True,1.4435,True,0.8456,True,8.3014,5.2368,4.0343,ch6_boltz_ptx_consensus,True

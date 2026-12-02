@@ -1,0 +1,5 @@
+-r requirements-fast.txt
+# AgroDock-Standard: single-GPU co-folding + evolutionary resistance axis
+torch>=2.1.0
+boltz>=2.0.0
+fair-esm>=2.0.0

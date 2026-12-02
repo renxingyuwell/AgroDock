@@ -1,0 +1,243 @@
+dataset,case_id,pdb_id,agrodock_rmsd,agrodock_hit,boltz2_rmsd,boltz2_hit,agrodock_empty,boltz2_empty,outcome_group
+PB-Unseen-160,5sak_ZRY,5sak,0.3207,True,6.4302,False,False,False,AgroDock-only
+PB-Unseen-160,6m2b_EZO,6m2b,0.8791,True,0.752,True,False,False,Both hit
+PB-Unseen-160,6t88_MWQ,6t88,1.1449,True,2.3132,False,False,False,AgroDock-only
+PB-Unseen-160,6tw5_9M2,6tw5,0.7097,True,,False,False,True,AgroDock-only
+PB-Unseen-160,6tw7_NZB,6tw7,0.7264,True,0.7922,True,False,False,Both hit
+PB-Unseen-160,6wtn_RXT,6wtn,1.5214,True,0.3477,True,False,False,Both hit
+PB-Unseen-160,6xbo_5MC,6xbo,0.9682,True,0.7793,True,False,False,Both hit
+PB-Unseen-160,6xct_478,6xct,0.607,True,0.4992,True,False,False,Both hit
+PB-Unseen-160,6xm9_V55,6xm9,4.6645,False,9.6909,False,False,False,Both miss
+PB-Unseen-160,6yms_OZH,6yms,2.5167,False,1.8823,True,False,False,Boltz-2-only
+PB-Unseen-160,6yqv_8K2,6yqv,0.7248,True,0.3215,True,False,False,Both hit
+PB-Unseen-160,6yqw_82I,6yqw,0.5934,True,0.2289,True,False,False,Both hit
+PB-Unseen-160,6yr2_T1C,6yr2,1.2382,True,1.0891,True,False,False,Both hit
+PB-Unseen-160,6yrv_PJ8,6yrv,1.0808,True,1.1136,True,False,False,Both hit
+PB-Unseen-160,6yt6_PKE,6yt6,0.4433,True,22.8625,False,False,False,AgroDock-only
+PB-Unseen-160,6yyo_Q1K,6yyo,0.4685,True,0.8204,True,False,False,Both hit
+PB-Unseen-160,6z0r_Q4H,6z0r,0.2392,True,0.2392,True,False,False,Both hit
+PB-Unseen-160,6z14_Q4Z,6z14,0.6444,True,0.862,True,False,False,Both hit
+PB-Unseen-160,6z1c_7EY,6z1c,0.6547,True,0.5988,True,False,False,Both hit
+PB-Unseen-160,6z4n_Q7B,6z4n,0.7785,True,0.7923,True,False,False,Both hit
+PB-Unseen-160,6zc3_JOR,6zc3,4.4925,False,10.0772,False,False,False,Both miss
+PB-Unseen-160,6zcy_QF8,6zcy,0.3533,True,0.2755,True,False,False,Both hit
+PB-Unseen-160,6zk5_IMH,6zk5,2.1854,False,0.6836,True,False,False,Boltz-2-only
+PB-Unseen-160,7a1p_QW2,7a1p,1.4391,True,0.3134,True,False,False,Both hit
+PB-Unseen-160,7afx_R9K,7afx,0.3853,True,9.2503,False,False,False,AgroDock-only
+PB-Unseen-160,7akl_RK5,7akl,0.6619,True,0.3959,True,False,False,Both hit
+PB-Unseen-160,7b94_ANP,7b94,1.9747,True,1.5577,True,False,False,Both hit
+PB-Unseen-160,7bcp_GCO,7bcp,0.3978,True,0.2913,True,False,False,Both hit
+PB-Unseen-160,7btt_F8R,7btt,0.8251,True,0.3464,True,False,False,Both hit
+PB-Unseen-160,7c0u_FGO,7c0u,0.6798,True,0.6637,True,False,False,Both hit
+PB-Unseen-160,7cij_G0C,7cij,1.0677,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7cl8_TES,7cl8,0.4643,True,0.667,True,False,False,Both hit
+PB-Unseen-160,7cns_PMV,7cns,1.4855,True,3.8369,False,False,False,AgroDock-only
+PB-Unseen-160,7ctm_BDP,7ctm,1.187,True,1.6906,True,False,False,Both hit
+PB-Unseen-160,7cuo_PHB,7cuo,1.1082,True,1.0272,True,False,False,Both hit
+PB-Unseen-160,7dkt_GLF,7dkt,0.8618,True,0.6922,True,False,False,Both hit
+PB-Unseen-160,7dql_4CL,7dql,2.4389,False,2.2205,False,False,False,Both miss
+PB-Unseen-160,7dua_HJ0,7dua,0.3419,True,0.4288,True,False,False,Both hit
+PB-Unseen-160,7e4l_MDN,7e4l,2.5662,False,2.7308,False,False,False,Both miss
+PB-Unseen-160,7ebg_J0L,7ebg,23.7058,False,24.0914,False,False,False,Both miss
+PB-Unseen-160,7ed2_A3P,7ed2,1.1939,True,0.3271,True,False,False,Both hit
+PB-Unseen-160,7elt_TYM,7elt,0.9099,True,0.7339,True,False,False,Both hit
+PB-Unseen-160,7epv_FDA,7epv,0.5824,True,0.5824,True,False,False,Both hit
+PB-Unseen-160,7f51_BA7,7f51,1.412,True,1.412,True,False,False,Both hit
+PB-Unseen-160,7f8t_FAD,7f8t,18.6105,False,18.6105,False,False,False,Both miss
+PB-Unseen-160,7fb7_8NF,7fb7,0.1452,True,0.0947,True,False,False,Both hit
+PB-Unseen-160,7fha_ADX,7fha,1.5329,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7ft9_4MB,7ft9,6.9414,False,36.0201,False,False,False,Both miss
+PB-Unseen-160,7jxx_VP7,7jxx,0.6912,True,0.3193,True,False,False,Both hit
+PB-Unseen-160,7k0v_VQP,7k0v,0.4844,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7kc5_BJZ,7kc5,1.3114,True,20.167,False,False,False,AgroDock-only
+PB-Unseen-160,7km8_WPD,7km8,1.2236,True,10.0214,False,False,False,AgroDock-only
+PB-Unseen-160,7kqu_YOF,7kqu,1.9764,True,1.9509,True,False,False,Both hit
+PB-Unseen-160,7kz9_XN7,7kz9,1.1077,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7l03_F9F,7l03,1.4299,True,0.7953,True,False,False,Both hit
+PB-Unseen-160,7lcu_XTA,7lcu,1.165,True,0.8144,True,False,False,Both hit
+PB-Unseen-160,7lou_IFM,7lou,0.318,True,0.8663,True,False,False,Both hit
+PB-Unseen-160,7lt0_ONJ,7lt0,0.2631,True,0.3743,True,False,False,Both hit
+PB-Unseen-160,7lzd_YHY,7lzd,0.8884,True,0.5583,True,False,False,Both hit
+PB-Unseen-160,7m3h_YPV,7m3h,1.6675,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7m6k_YRJ,7m6k,1.8272,True,1.1743,True,False,False,Both hit
+PB-Unseen-160,7mgt_ZD4,7mgt,1.6165,True,1.8302,True,False,False,Both hit
+PB-Unseen-160,7moi_HPS,7moi,1.2429,True,1.1647,True,False,False,Both hit
+PB-Unseen-160,7mwn_WI5,7mwn,0.3982,True,0.4651,True,False,False,Both hit
+PB-Unseen-160,7mwu_ZPM,7mwu,12.6979,False,0.533,True,False,False,Boltz-2-only
+PB-Unseen-160,7my1_IPE,7my1,10.244,False,8.129,False,False,False,Both miss
+PB-Unseen-160,7myu_ZR7,7myu,1.0706,True,0.8909,True,False,False,Both hit
+PB-Unseen-160,7n03_ZRP,7n03,0.4536,True,0.4325,True,False,False,Both hit
+PB-Unseen-160,7n4n_0BK,7n4n,0.908,True,0.3655,True,False,False,Both hit
+PB-Unseen-160,7n6f_0I1,7n6f,0.6113,True,1.2161,True,False,False,Both hit
+PB-Unseen-160,7n7b_T3F,7n7b,2.8248,False,0.8883,True,False,False,Boltz-2-only
+PB-Unseen-160,7n7h_CTP,7n7h,1.0286,True,0.3111,True,False,False,Both hit
+PB-Unseen-160,7nf0_BYN,7nf0,0.6115,True,0.5999,True,False,False,Both hit
+PB-Unseen-160,7nf3_4LU,7nf3,0.6214,True,0.6128,True,False,False,Both hit
+PB-Unseen-160,7ngw_UAW,7ngw,0.9091,True,0.3661,True,False,False,Both hit
+PB-Unseen-160,7np6_UK8,7np6,0.2795,True,0.4394,True,False,False,Both hit
+PB-Unseen-160,7nsw_HC4,7nsw,0.931,True,0.9895,True,False,False,Both hit
+PB-Unseen-160,7nu0_DCL,7nu0,1.0885,True,0.6381,True,False,False,Both hit
+PB-Unseen-160,7nxo_UU8,7nxo,1.8703,True,3.7009,False,False,False,AgroDock-only
+PB-Unseen-160,7oeo_V9Z,7oeo,0.4145,True,0.3691,True,False,False,Both hit
+PB-Unseen-160,7ofk_VCH,7ofk,1.1005,True,0.5697,True,False,False,Both hit
+PB-Unseen-160,7oli_8HG,7oli,0.1885,True,0.3446,True,False,False,Both hit
+PB-Unseen-160,7oz9_NGK,7oz9,10.5395,False,,False,False,True,Both miss
+PB-Unseen-160,7p1f_KFN,7p1f,0.5707,True,0.3847,True,False,False,Both hit
+PB-Unseen-160,7p1m_4IU,7p1m,6.5225,False,1.5783,True,False,False,Boltz-2-only
+PB-Unseen-160,7p5t_5YG,7p5t,0.7395,True,0.7851,True,False,False,Both hit
+PB-Unseen-160,7pom_7VZ,7pom,1.0621,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7puv_84Z,7puv,0.9775,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7q27_8KC,7q27,1.7371,True,1.4489,True,False,False,Both hit
+PB-Unseen-160,7qf4_RBF,7qf4,0.5019,True,0.9288,True,False,False,Both hit
+PB-Unseen-160,7qhg_T3B,7qhg,1.5286,True,1.0595,True,False,False,Both hit
+PB-Unseen-160,7qhl_D5P,7qhl,0.5684,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7r59_I5F,7r59,0.3263,True,0.3919,True,False,False,Both hit
+PB-Unseen-160,7r7r_AWJ,7r7r,0.7883,True,0.2757,True,False,False,Both hit
+PB-Unseen-160,7rou_66I,7rou,1.1161,True,0.7222,True,False,False,Both hit
+PB-Unseen-160,7rsv_7IQ,7rsv,1.8515,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7rws_4UR,7rws,0.6993,True,0.6993,True,False,False,Both hit
+PB-Unseen-160,7t0d_FPP,7t0d,1.3613,True,1.1759,True,False,False,Both hit
+PB-Unseen-160,7t3e_SLB,7t3e,0.3545,True,0.1613,True,False,False,Both hit
+PB-Unseen-160,7te8_P0T,7te8,0.492,True,0.5328,True,False,False,Both hit
+PB-Unseen-160,7tm6_GPJ,7tm6,1.3576,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7tsf_H4B,7tsf,0.4081,True,0.3572,True,False,False,Both hit
+PB-Unseen-160,7tuo_KL9,7tuo,12.5311,False,2.2595,False,False,False,Both miss
+PB-Unseen-160,7txk_LW8,7txk,0.7843,True,0.7132,True,False,False,Both hit
+PB-Unseen-160,7typ_KUR,7typ,0.4686,True,0.8664,True,False,False,Both hit
+PB-Unseen-160,7u3j_L6U,7u3j,0.5914,True,0.5735,True,False,False,Both hit
+PB-Unseen-160,7uaw_MF6,7uaw,0.8873,True,0.8873,True,False,False,Both hit
+PB-Unseen-160,7uj4_OQ4,7uj4,0.4729,True,0.7994,True,False,False,Both hit
+PB-Unseen-160,7ulc_56B,7ulc,1.511,True,0.9155,True,False,False,Both hit
+PB-Unseen-160,7umw_NAD,7umw,0.805,True,0.805,True,False,False,Both hit
+PB-Unseen-160,7uq3_O2U,7uq3,1.7128,True,1.0339,True,False,False,Both hit
+PB-Unseen-160,7ush_82V,7ush,0.7212,True,0.4616,True,False,False,Both hit
+PB-Unseen-160,7utw_NAI,7utw,0.7965,True,0.7965,True,False,False,Both hit
+PB-Unseen-160,7uxs_OJC,7uxs,0.6756,True,0.6756,True,False,False,Both hit
+PB-Unseen-160,7uy4_SMI,7uy4,4.2792,False,6.401,False,False,False,Both miss
+PB-Unseen-160,7uyb_OK0,7uyb,0.9981,True,0.6907,True,False,False,Both hit
+PB-Unseen-160,7v3s_5I9,7v3s,1.4156,True,0.2732,True,False,False,Both hit
+PB-Unseen-160,7vb8_STL,7vb8,7.2953,False,0.4755,True,False,False,Boltz-2-only
+PB-Unseen-160,7vbu_6I4,7vbu,0.4645,True,0.3222,True,False,False,Both hit
+PB-Unseen-160,7vc5_9SF,7vc5,0.1987,True,0.491,True,False,False,Both hit
+PB-Unseen-160,7vwf_K55,7vwf,0.7276,True,0.6475,True,False,False,Both hit
+PB-Unseen-160,7wcf_ACP,7wcf,1.217,True,0.8912,True,False,False,Both hit
+PB-Unseen-160,7wjb_BGC,7wjb,0.2038,True,0.1657,True,False,False,Both hit
+PB-Unseen-160,7wqq_5Z6,7wqq,0.3901,True,0.7636,True,False,False,Both hit
+PB-Unseen-160,7wux_6OI,7wux,2.3594,False,,False,False,True,Both miss
+PB-Unseen-160,7x5n_5M5,7x5n,0.3191,True,,False,False,True,AgroDock-only
+PB-Unseen-160,7xbv_APC,7xbv,2.4995,False,3.3912,False,False,False,Both miss
+PB-Unseen-160,7xg5_PLP,7xg5,0.213,True,0.2179,True,False,False,Both hit
+PB-Unseen-160,7xi7_4RI,7xi7,0.5288,True,0.5894,True,False,False,Both hit
+PB-Unseen-160,7z1q_NIO,7z1q,3.5673,False,3.8208,False,False,False,Both miss
+PB-Unseen-160,7z7f_IF3,7z7f,0.2204,True,0.3794,True,False,False,Both hit
+PB-Unseen-160,7zf0_DHR,7zf0,1.506,True,0.2127,True,False,False,Both hit
+PB-Unseen-160,7zl5_IWE,7zl5,0.773,True,20.6017,False,False,False,AgroDock-only
+PB-Unseen-160,7zoc_T8E,7zoc,0.2878,True,0.4097,True,False,False,Both hit
+PB-Unseen-160,7zzw_KKW,7zzw,2.4443,False,,False,False,True,Both miss
+PB-Unseen-160,8a2d_KXY,8a2d,1.8254,True,1.3366,True,False,False,Both hit
+PB-Unseen-160,8aau_LH0,8aau,0.4742,True,0.6399,True,False,False,Both hit
+PB-Unseen-160,8aie_M7L,8aie,1.8142,True,0.6495,True,False,False,Both hit
+PB-Unseen-160,8ap0_PRP,8ap0,1.7569,True,6.5615,False,False,False,AgroDock-only
+PB-Unseen-160,8auh_L9I,8auh,3.0321,False,,False,False,True,Both miss
+PB-Unseen-160,8ay3_OE3,8ay3,0.2643,True,0.2106,True,False,False,Both hit
+PB-Unseen-160,8b8h_OJQ,8b8h,1.5564,True,,False,False,True,AgroDock-only
+PB-Unseen-160,8bom_QU6,8bom,0.857,True,0.924,True,False,False,Both hit
+PB-Unseen-160,8bti_RFO,8bti,0.8415,True,0.8415,True,False,False,Both hit
+PB-Unseen-160,8c5m_MTA,8c5m,0.3279,True,0.2002,True,False,False,Both hit
+PB-Unseen-160,8d19_GSH,8d19,1.5248,True,16.324,False,False,False,AgroDock-only
+PB-Unseen-160,8d39_QDB,8d39,0.3841,True,0.8465,True,False,False,Both hit
+PB-Unseen-160,8d5d_5DK,8d5d,,False,,False,True,True,Both miss
+PB-Unseen-160,8dp2_UMA,8dp2,5.4881,False,0.7609,True,False,False,Boltz-2-only
+PB-Unseen-160,8dsc_NCA,8dsc,0.2233,True,0.4619,True,False,False,Both hit
+PB-Unseen-160,8eab_VN2,8eab,8.1268,False,8.1003,False,False,False,Both miss
+PB-Unseen-160,8ex2_Q2Q,8ex2,0.3094,True,0.5024,True,False,False,Both hit
+PB-Unseen-160,8exl_799,8exl,0.2137,True,0.3488,True,False,False,Both hit
+PB-Unseen-160,8eye_X4I,8eye,0.6145,True,0.2821,True,False,False,Both hit
+PB-Unseen-160,8fav_4Y5,8fav,1.3653,True,31.1051,False,False,False,AgroDock-only
+PB-Unseen-160,8flv_ZB9,8flv,0.8796,True,0.9806,True,False,False,Both hit
+PB-Unseen-160,8gfd_ZHR,8gfd,1.8262,True,1.2847,True,False,False,Both hit
+PB-Unseen-160,8hfn_XGC,8hfn,1.0633,True,0.884,True,False,False,Both hit
+PB-Unseen-160,8ho0_3ZI,8ho0,0.4552,True,0.8413,True,False,False,Both hit
+PB-Unseen-160,8slg_G5A,8slg,1.7723,True,,False,False,True,AgroDock-only
+AgroBench-Pose,herb_1ybh_als_cie,1YBH,0.6682,True,0.7079,True,False,False,Both hit
+AgroBench-Pose,herb_1yhy_als_1mm,1YHY,24.8922,False,2.0353,False,False,False,Both miss
+AgroBench-Pose,herb_1yhz_als_1cs,1YHZ,0.3741,True,0.3264,True,False,False,Both hit
+AgroBench-Pose,herb_1yi0_als_1sm,1YI0,0.3961,True,0.4007,True,False,False,Both hit
+AgroBench-Pose,herb_1yi1_als_1tb,1YI1,0.5185,True,0.4101,True,False,False,Both hit
+AgroBench-Pose,herb_1z8n_als_1iq,1Z8N,9.8218,False,7.5862,False,False,False,Both miss
+AgroBench-Pose,herb_1t9b_als_yeast,1T9B,0.3618,True,,False,False,True,AgroDock-only
+AgroBench-Pose,herb_5k6r_als_6r5,5K6R,1.1219,True,1.1592,True,False,False,Both hit
+AgroBench-Pose,herb_5ywg_hppd_92l,5YWG,0.9021,True,0.9505,True,False,False,Both hit
+AgroBench-Pose,herb_1tfz_hppd_869,1TFZ,0.9803,True,0.7245,True,False,False,Both hit
+AgroBench-Pose,herb_6j63_hppd_ntd,6J63,1.1724,True,0.7855,True,False,False,Both hit
+AgroBench-Pose,herb_1sez_ppo2_omn,1SEZ,1.2311,True,0.2899,True,False,False,Both hit
+AgroBench-Pose,herb_1g6s_epsps_gpj,1G6S,1.4506,True,7.2234,False,False,False,AgroDock-only
+AgroBench-Pose,herb_2aay_epsps_gpj,2AAY,1.6102,False,7.3333,False,False,False,Both miss
+AgroBench-Pose,herb_1uyr_accase_d1l,1UYR,1.0431,True,,False,False,True,AgroDock-only
+AgroBench-Pose,herb_1uys_accase_h1l,1UYS,36.4669,False,36.4669,False,False,False,Both miss
+AgroBench-Pose,herb_3pgq_accase_gy3,3PGQ,40.3152,False,40.1336,False,False,False,Both miss
+AgroBench-Pose,herb_1sp9_hppd_apo,1SP9,0.4307,True,0.4307,True,False,False,Both hit
+AgroBench-Pose,herb_7tm4_epsps_apo,7TM4,7.337,False,7.337,False,False,False,Both miss
+AgroBench-Pose,fung_4uym_cyp51_vor,4UYM,1.4528,True,1.8502,True,False,False,Both hit
+AgroBench-Pose,fung_5eab_cyp51_tbx,5EAB,1.4601,True,1.6922,True,False,False,Both hit
+AgroBench-Pose,fung_5v5z_cyp51_1yn,5V5Z,3.9899,False,3.9899,False,False,False,Both miss
+AgroBench-Pose,fung_5tz1_cyp51_vt1,5TZ1,3.9239,False,3.9239,False,False,False,Both miss
+AgroBench-Pose,fung_6cr2_cyp51_lfv,6CR2,0.8847,True,0.8847,True,False,False,Both hit
+AgroBench-Pose,fung_3l4d_cyp51_tpf,3L4D,3.6042,False,3.6042,False,False,False,Both miss
+AgroBench-Pose,fung_1sqb_cytb_azo,1SQB,0.7943,True,0.8563,True,False,False,Both hit
+AgroBench-Pose,fung_1sqp_cytb_myx,1SQP,0.9753,True,0.8206,True,False,False,Both hit
+AgroBench-Pose,fung_3l71_cytb_azo,3L71,0.5132,True,0.3229,True,False,False,Both hit
+AgroBench-Pose,fung_1ntk_cytb_ay1,1NTK,2.262,False,3.6019,False,False,False,Both miss
+AgroBench-Pose,fung_2fbw_sdh_cbe,2FBW,0.6284,True,0.6284,True,False,False,Both hit
+AgroBench-Pose,fung_1zoy_sdh_uq1,1ZOY,,False,3.7701,False,True,False,Both miss
+AgroBench-Pose,fung_2h88_sdh_bhg,2H88,1.6843,True,1.3914,True,False,False,Both hit
+AgroBench-Pose,fung_2a3c_chi_pnx,2A3C,1.9728,True,7.8488,False,False,False,AgroDock-only
+AgroBench-Pose,herb_1uyt_accase_apo,1UYT,36.8871,False,36.8871,False,False,False,Both miss
+AgroBench-Pose,ins_6xyu_dmache_i40,6XYU,4.0644,False,1.735,True,False,False,Boltz-2-only
+AgroBench-Pose,ins_6xyy_dmache_760,6XYY,3.861,False,0.5867,True,False,False,Boltz-2-only
+AgroBench-Pose,ins_6ary_agache_bt7,6ARY,3.6636,False,3.8264,False,False,False,Both miss
+AgroBench-Pose,ins_2zju_achbp_im4,2ZJU,0.3566,True,1.173,True,False,False,Both hit
+AgroBench-Pose,ins_2zjv_achbp_ct4,2ZJV,0.6831,True,1.1556,True,False,False,Both hit
+AgroBench-Pose,ins_3c79_achbp_im4,3C79,0.949,True,1.2801,True,False,False,Both hit
+AgroBench-Pose,ins_3c84_achbp_th4,3C84,0.436,True,0.361,True,False,False,Both hit
+AgroBench-Pose,ins_6huj_gaba_ri5,6HUJ,0.5125,True,22.5915,False,False,False,AgroDock-only
+AgroBench-Pose,ins_6hup_gaba_dzp,6HUP,0.6255,True,4.869,False,False,False,AgroDock-only
+AgroBench-Pose,ins_6j8i_vgsc_9sr,6J8I,0.773,True,0.7781,True,False,False,Both hit
+AgroBench-Pose,ins_6m2w_ryr_f0u,6M2W,1.4642,True,27.3541,False,False,False,AgroDock-only
+AgroBench-Pose,ins_8y40_ryr_f0u,8Y40,0.826,True,55.0769,False,False,False,AgroDock-only
+AgroBench-Pose,ins_2r40_ecr_20e,2R40,0.5366,True,0.5201,True,False,False,Both hit
+AgroBench-Pose,ins_2fj0_jhe_tfc,2FJ0,1.153,True,1.121,True,False,False,Both hit
+AgroBench-Pose,ins_6xys_dmache_apo,6XYS,12.6794,False,1.78,True,False,False,Boltz-2-only
+AgroBench-Pose,ins_5x61_agache_apo,5X61,2.9693,False,3.0689,False,False,False,Both miss
+AgroBench-Pose,horm_3qn1_pyr1_aba,3QN1,0.4875,True,0.305,True,False,False,Both hit
+AgroBench-Pose,horm_3k90_pyr1_aba,3K90,1.4435,True,8.3014,False,False,False,AgroDock-only
+AgroBench-Pose,horm_3k3k_pyl1_aba,3K3K,17.713,False,9.5192,False,False,False,Both miss
+AgroBench-Pose,horm_4la7_pyl2_a1o,4LA7,0.3768,True,0.8553,True,False,False,Both hit
+AgroBench-Pose,horm_2zsh_gid1_ga3,2ZSH,,False,,False,True,True,Both miss
+AgroBench-Pose,horm_2zsi_gid1_ga4,2ZSI,0.4535,True,5.2602,False,False,False,AgroDock-only
+AgroBench-Pose,horm_2p1q_tir1_iac,2P1Q,0.8906,True,0.9629,True,False,False,Both hit
+AgroBench-Pose,horm_3ogm_coi1_ogk,3OGM,0.5711,True,0.4737,True,False,False,Both hit
+AgroBench-Pose,horm_3rgz_bri1_bld,3RGZ,0.9859,True,0.5839,True,False,False,Both hit
+AgroBench-Pose,horm_4iha_osd14_opl,4IHA,3.311,False,27.9595,False,False,False,Both miss
+AgroBench-Pose,horm_5dj5_osd14_gr2,5DJ5,1.6641,True,2.7961,False,False,False,AgroDock-only
+AgroBench-Pose,horm_3wio_osd14_h3m,3WIO,5.7714,False,5.8047,False,False,False,Both miss
+AgroBench-Pose,horm_3t4j_ahk4_zip,3T4J,0.3888,True,0.3298,True,False,False,Both hit
+AgroBench-Pose,horm_3t4l_ahk4_zea,3T4L,1.1703,True,0.3236,True,False,False,Both hit
+AgroBench-Pose,horm_3kl1_pyl2_apo,3KL1,0.6816,True,0.6816,True,False,False,Both hit
+AgroBench-Pose,horm_2p1m_tir1_apo,2P1M,0.3531,True,0.7533,True,False,False,Both hit
+AgroBench-Pose,horm_4ih9_osd14_apo,4IH9,3.2915,False,5.8998,False,False,False,Both miss
+AgroBench-Pose,horm_3vxk_osd14_apo,3VXK,6.0596,False,6.0596,False,False,False,Both miss
+AgroBench-Pose,for_1kyz_comt_fer,1KYZ,1.2863,True,1.3918,True,False,False,Both hit
+AgroBench-Pose,for_1fp2_iomt_hmo,1FP2,0.5473,True,1.477,True,False,False,Both hit
+AgroBench-Pose,for_5bsr_4cl_amp,5BSR,1.224,True,1.056,True,False,False,Both hit
+AgroBench-Pose,for_5bsw_4cl_4uw,5BSW,,False,3.4986,False,True,False,Both miss
+AgroBench-Pose,for_1cgk_chs_nar,1CGK,0.5151,True,0.5516,True,False,False,Both hit
+AgroBench-Pose,for_1bye_gst_ata,1BYE,4.9277,False,,False,False,True,Both miss
+AgroBench-Pose,for_1gnw_gst_gtx,1GNW,1.5788,True,1.5788,True,False,False,Both hit
+AgroBench-Pose,for_1pn9_gst_gtx,1PN9,0.9123,True,0.9123,True,False,False,Both hit
+AgroBench-Pose,for_2acw_ugt_upg,2ACW,0.7709,True,0.7709,True,False,False,Both hit
+AgroBench-Pose,for_1og5_cyp2c9_swf,1OG5,2.195,False,11.0427,False,False,False,Both miss
+AgroBench-Pose,for_5thm_est6_7bz,5THM,14.3082,False,7.4275,False,False,False,Both miss
+AgroBench-Pose,for_1aw9_gst_apo,1AW9,21.5831,False,,False,False,True,Both miss
+AgroBench-Pose,for_1bi5_chs_apo,1BI5,0.4686,True,0.4686,True,False,False,Both hit
+AgroBench-Pose,horm_3k90b_pyr1_apo,3K90,0.7741,True,0.8456,True,False,False,Both hit

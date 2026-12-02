@@ -1,0 +1,26 @@
+task_key,task_label,method,value
+m1_sel_auc,"Mech-1 Selectivity (ROC-AUC, 12:6)",AgroDock,0.875
+m2_micro_acc,"Mech-2 pH 7.4 microstate (Acc, n=8)",AgroDock,1.0
+m2_stereo_acc,"Mech-2 Chiral eutomer (Acc, n=10)",AgroDock,0.4
+m4_cyp_auc,"Mech-4 CYP Inh./SoM (ROC-AUC, 5:5)",AgroDock,1.0
+m4_gst_auc,"Mech-4 Plant GST gate (ROC-AUC, 4:2)",AgroDock,1.0
+m1_sel_auc,"Mech-1 Selectivity (ROC-AUC, 12:6)",CNNaffinity,0.7639
+m2_micro_acc,"Mech-2 pH 7.4 microstate (Acc, n=8)",CNNaffinity,0.5
+m2_stereo_acc,"Mech-2 Chiral eutomer (Acc, n=10)",CNNaffinity,0.5
+m4_cyp_auc,"Mech-4 CYP Inh./SoM (ROC-AUC, 5:5)",CNNaffinity,0.56
+m4_gst_auc,"Mech-4 Plant GST gate (ROC-AUC, 4:2)",CNNaffinity,0.875
+m1_sel_auc,"Mech-1 Selectivity (ROC-AUC, 12:6)",Vinardo,0.7361
+m2_micro_acc,"Mech-2 pH 7.4 microstate (Acc, n=8)",Vinardo,0.375
+m2_stereo_acc,"Mech-2 Chiral eutomer (Acc, n=10)",Vinardo,0.3
+m4_cyp_auc,"Mech-4 CYP Inh./SoM (ROC-AUC, 5:5)",Vinardo,0.56
+m4_gst_auc,"Mech-4 Plant GST gate (ROC-AUC, 4:2)",Vinardo,1.0
+m1_sel_auc,"Mech-1 Selectivity (ROC-AUC, 12:6)",Vina,0.6944
+m2_micro_acc,"Mech-2 pH 7.4 microstate (Acc, n=8)",Vina,0.375
+m2_stereo_acc,"Mech-2 Chiral eutomer (Acc, n=10)",Vina,0.4
+m4_cyp_auc,"Mech-4 CYP Inh./SoM (ROC-AUC, 5:5)",Vina,0.36
+m4_gst_auc,"Mech-4 Plant GST gate (ROC-AUC, 4:2)",Vina,1.0
+m1_sel_auc,"Mech-1 Selectivity (ROC-AUC, 12:6)",InterFormer,0.7917
+m2_micro_acc,"Mech-2 pH 7.4 microstate (Acc, n=8)",InterFormer,0.5
+m2_stereo_acc,"Mech-2 Chiral eutomer (Acc, n=10)",InterFormer,0.3
+m4_cyp_auc,"Mech-4 CYP Inh./SoM (ROC-AUC, 5:5)",InterFormer,0.64
+m4_gst_auc,"Mech-4 Plant GST gate (ROC-AUC, 4:2)",InterFormer,1.0

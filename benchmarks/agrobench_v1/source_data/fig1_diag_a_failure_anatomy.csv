@@ -1,0 +1,76 @@
+cohort,cohort_label,method,method_label,outcome,count,n_total,pct
+PB-120,"PB-120 (Standard, n=120)",vina,AutoDock Vina,Hit (RMSD<=2A & PB),39,120,32.5
+PB-120,"PB-120 (Standard, n=120)",vina,AutoDock Vina,PB-invalid (RMSD<=2A),0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",vina,AutoDock Vina,Wrong pose (PB-valid),78,120,65.0
+PB-120,"PB-120 (Standard, n=120)",vina,AutoDock Vina,Wrong pose & PB-invalid,3,120,2.5
+PB-120,"PB-120 (Standard, n=120)",vina,AutoDock Vina,Empty / Failed,0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",st_gnina,GNINA,Hit (RMSD<=2A & PB),57,120,47.5
+PB-120,"PB-120 (Standard, n=120)",st_gnina,GNINA,PB-invalid (RMSD<=2A),1,120,0.83
+PB-120,"PB-120 (Standard, n=120)",st_gnina,GNINA,Wrong pose (PB-valid),57,120,47.5
+PB-120,"PB-120 (Standard, n=120)",st_gnina,GNINA,Wrong pose & PB-invalid,5,120,4.17
+PB-120,"PB-120 (Standard, n=120)",st_gnina,GNINA,Empty / Failed,0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",diffdock,DiffDock-L,Hit (RMSD<=2A & PB),12,120,10.0
+PB-120,"PB-120 (Standard, n=120)",diffdock,DiffDock-L,PB-invalid (RMSD<=2A),15,120,12.5
+PB-120,"PB-120 (Standard, n=120)",diffdock,DiffDock-L,Wrong pose (PB-valid),21,120,17.5
+PB-120,"PB-120 (Standard, n=120)",diffdock,DiffDock-L,Wrong pose & PB-invalid,72,120,60.0
+PB-120,"PB-120 (Standard, n=120)",diffdock,DiffDock-L,Empty / Failed,0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",interformer,InterFormer,Hit (RMSD<=2A & PB),21,120,17.5
+PB-120,"PB-120 (Standard, n=120)",interformer,InterFormer,PB-invalid (RMSD<=2A),5,120,4.17
+PB-120,"PB-120 (Standard, n=120)",interformer,InterFormer,Wrong pose (PB-valid),57,120,47.5
+PB-120,"PB-120 (Standard, n=120)",interformer,InterFormer,Wrong pose & PB-invalid,37,120,30.83
+PB-120,"PB-120 (Standard, n=120)",interformer,InterFormer,Empty / Failed,0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",boltz2,Boltz-2,Hit (RMSD<=2A & PB),76,120,63.33
+PB-120,"PB-120 (Standard, n=120)",boltz2,Boltz-2,PB-invalid (RMSD<=2A),0,120,0.0
+PB-120,"PB-120 (Standard, n=120)",boltz2,Boltz-2,Wrong pose (PB-valid),30,120,25.0
+PB-120,"PB-120 (Standard, n=120)",boltz2,Boltz-2,Wrong pose & PB-invalid,1,120,0.83
+PB-120,"PB-120 (Standard, n=120)",boltz2,Boltz-2,Empty / Failed,13,120,10.83
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",vina,AutoDock Vina,Hit (RMSD<=2A & PB),14,78,17.95
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",vina,AutoDock Vina,PB-invalid (RMSD<=2A),0,78,0.0
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",vina,AutoDock Vina,Wrong pose (PB-valid),63,78,80.77
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",vina,AutoDock Vina,Wrong pose & PB-invalid,1,78,1.28
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",vina,AutoDock Vina,Empty / Failed,0,78,0.0
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",st_gnina,GNINA,Hit (RMSD<=2A & PB),20,78,25.64
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",st_gnina,GNINA,PB-invalid (RMSD<=2A),1,78,1.28
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",st_gnina,GNINA,Wrong pose (PB-valid),52,78,66.67
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",st_gnina,GNINA,Wrong pose & PB-invalid,1,78,1.28
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",st_gnina,GNINA,Empty / Failed,4,78,5.13
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",diffdock,DiffDock-L,Hit (RMSD<=2A & PB),7,78,8.97
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",diffdock,DiffDock-L,PB-invalid (RMSD<=2A),10,78,12.82
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",diffdock,DiffDock-L,Wrong pose (PB-valid),9,78,11.54
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",diffdock,DiffDock-L,Wrong pose & PB-invalid,49,78,62.82
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",diffdock,DiffDock-L,Empty / Failed,3,78,3.85
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",interformer,InterFormer,Hit (RMSD<=2A & PB),7,78,8.97
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",interformer,InterFormer,PB-invalid (RMSD<=2A),1,78,1.28
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",interformer,InterFormer,Wrong pose (PB-valid),52,78,66.67
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",interformer,InterFormer,Wrong pose & PB-invalid,18,78,23.08
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",interformer,InterFormer,Empty / Failed,0,78,0.0
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",boltz2,Boltz-2,Hit (RMSD<=2A & PB),28,78,35.9
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",boltz2,Boltz-2,PB-invalid (RMSD<=2A),0,78,0.0
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",boltz2,Boltz-2,Wrong pose (PB-valid),34,78,43.59
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",boltz2,Boltz-2,Wrong pose & PB-invalid,1,78,1.28
+PLINDER-78,"PLINDER-78 (Low-sim, n=78)",boltz2,Boltz-2,Empty / Failed,15,78,19.23
+Prior-215,"Prior-215 (Combined, n=215)",vina,AutoDock Vina,Hit (RMSD<=2A & PB),53,215,24.65
+Prior-215,"Prior-215 (Combined, n=215)",vina,AutoDock Vina,PB-invalid (RMSD<=2A),0,215,0.0
+Prior-215,"Prior-215 (Combined, n=215)",vina,AutoDock Vina,Wrong pose (PB-valid),158,215,73.49
+Prior-215,"Prior-215 (Combined, n=215)",vina,AutoDock Vina,Wrong pose & PB-invalid,4,215,1.86
+Prior-215,"Prior-215 (Combined, n=215)",vina,AutoDock Vina,Empty / Failed,0,215,0.0
+Prior-215,"Prior-215 (Combined, n=215)",st_gnina,GNINA,Hit (RMSD<=2A & PB),82,215,38.14
+Prior-215,"Prior-215 (Combined, n=215)",st_gnina,GNINA,PB-invalid (RMSD<=2A),2,215,0.93
+Prior-215,"Prior-215 (Combined, n=215)",st_gnina,GNINA,Wrong pose (PB-valid),119,215,55.35
+Prior-215,"Prior-215 (Combined, n=215)",st_gnina,GNINA,Wrong pose & PB-invalid,8,215,3.72
+Prior-215,"Prior-215 (Combined, n=215)",st_gnina,GNINA,Empty / Failed,4,215,1.86
+Prior-215,"Prior-215 (Combined, n=215)",diffdock,DiffDock-L,Hit (RMSD<=2A & PB),19,215,8.84
+Prior-215,"Prior-215 (Combined, n=215)",diffdock,DiffDock-L,PB-invalid (RMSD<=2A),26,215,12.09
+Prior-215,"Prior-215 (Combined, n=215)",diffdock,DiffDock-L,Wrong pose (PB-valid),32,215,14.88
+Prior-215,"Prior-215 (Combined, n=215)",diffdock,DiffDock-L,Wrong pose & PB-invalid,135,215,62.79
+Prior-215,"Prior-215 (Combined, n=215)",diffdock,DiffDock-L,Empty / Failed,3,215,1.4
+Prior-215,"Prior-215 (Combined, n=215)",interformer,InterFormer,Hit (RMSD<=2A & PB),28,215,13.02
+Prior-215,"Prior-215 (Combined, n=215)",interformer,InterFormer,PB-invalid (RMSD<=2A),6,215,2.79
+Prior-215,"Prior-215 (Combined, n=215)",interformer,InterFormer,Wrong pose (PB-valid),121,215,56.28
+Prior-215,"Prior-215 (Combined, n=215)",interformer,InterFormer,Wrong pose & PB-invalid,60,215,27.91
+Prior-215,"Prior-215 (Combined, n=215)",interformer,InterFormer,Empty / Failed,0,215,0.0
+Prior-215,"Prior-215 (Combined, n=215)",boltz2,Boltz-2,Hit (RMSD<=2A & PB),109,215,50.7
+Prior-215,"Prior-215 (Combined, n=215)",boltz2,Boltz-2,PB-invalid (RMSD<=2A),0,215,0.0
+Prior-215,"Prior-215 (Combined, n=215)",boltz2,Boltz-2,Wrong pose (PB-valid),68,215,31.63
+Prior-215,"Prior-215 (Combined, n=215)",boltz2,Boltz-2,Wrong pose & PB-invalid,4,215,1.86
+Prior-215,"Prior-215 (Combined, n=215)",boltz2,Boltz-2,Empty / Failed,34,215,15.81

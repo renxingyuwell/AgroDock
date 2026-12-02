@@ -1,0 +1,5 @@
+# AgroDock-Pro isolated engine packages (installed into ~/.agrodock/venvs/protenix by install.sh)
+# Note: openmm, pdbfixer, openff-toolkit, and openff-forcefields are installed via conda-forge into the main agrodock-pro environment.
+protenix>=2.0.0
+e3nn>=0.5.0
+spyrmsd>=0.6.0

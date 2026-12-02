@@ -1,0 +1,69 @@
+# AgroDock-Fast: pure-CPU & zero-barrier container image (full Web UI + 7 Demos + GNINA + P2Rank + GPL-isolated PLIP CLI)
+
+FROM node:20-bookworm-slim AS frontend-builder
+WORKDIR /build/frontend
+COPY frontend/package*.json ./
+RUN npm install --no-audit --no-fund
+COPY frontend/ ./
+RUN AGRODOCK_NEXT_STANDALONE=1 npm run build
+
+FROM mambaorg/micromamba:1.5-jammy AS fast-runtime
+USER root
+ENV DEBIAN_FRONTEND=noninteractive \
+    MAMBA_ROOT_PREFIX=/opt/conda \
+    AGRODOCK_PROFILE=fast \
+    AGRODOCK_HOME=/data \
+    AGRODOCK_TOOLS_DIR=/opt/agrodock/tools \
+    PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      curl ca-certificates git openjdk-17-jre-headless autodock-vina openbabel nodejs \
+    && rm -rf /var/lib/apt/lists/*
+
+# 第 1 层（conda-forge）：仅安装底层的编译科学包，纯 Python 依赖留待 pip 层避免缺包冲突
+RUN micromamba create -y -n agrodock-fast -c conda-forge \
+      python=3.11 rdkit=2023.09.6 "numpy>=1.24,<2.0" scipy scikit-learn pandas \
+      biopython pyyaml matplotlib gemmi vina openbabel openjdk=17 \
+    && micromamba clean -a -y
+
+# 第 2 层（pip）：锁定 numpy<2.0 并过滤 rdkit 后安装纯 Python Web 与科研依赖
+COPY backend/requirements-fast.txt backend/requirements-validation.txt /tmp/reqs/
+RUN grep -viE '^\s*rdkit([><=! ]|$)' /tmp/reqs/requirements-fast.txt > /tmp/reqs/fast-pip.txt \
+    && printf "numpy>=1.24.0,<2.0\n" > /tmp/reqs/constraints.txt \
+    && /opt/conda/envs/agrodock-fast/bin/pip install --no-cache-dir -c /tmp/reqs/constraints.txt -r /tmp/reqs/fast-pip.txt
+
+# 第 3 层：隔离 PoseBusters 验证环境与独立 GPL-2.0-only PLIP CLI 环境
+RUN /opt/conda/envs/agrodock-fast/bin/python -m venv /opt/agrodock/venvs/validation \
+    && /opt/agrodock/venvs/validation/bin/pip install --no-cache-dir -r /tmp/reqs/requirements-validation.txt \
+    && micromamba create -y -n plip-cli -c conda-forge python=3.11 plip \
+    && ln -sf /opt/conda/envs/plip-cli/bin/plip /usr/local/bin/plip \
+    && micromamba clean -a -y \
+    && rm -rf /tmp/reqs
+
+WORKDIR /app
+COPY . /app
+RUN /opt/conda/envs/agrodock-fast/bin/pip install --no-cache-dir --no-deps -e /app
+
+# 内置 P2Rank 与 GNINA 至 /opt/agrodock/tools（绝不放在 /data 挂载点下，防止空卷 bind-mount 遮蔽）
+RUN mkdir -p /opt/agrodock/tools \
+    && /opt/conda/envs/agrodock-fast/bin/python /app/scripts/fetch_models.py --tier fast --target-dir /opt/agrodock/tools
+
+COPY --from=frontend-builder /build/frontend/.next/standalone /app/frontend_dist
+COPY --from=frontend-builder /build/frontend/.next/static /app/frontend_dist/.next/static
+COPY deploy/docker-entrypoint.sh /usr/local/bin/agrodock-entrypoint.sh
+RUN chmod +x /usr/local/bin/agrodock-entrypoint.sh
+
+ENV PATH="/opt/conda/envs/agrodock-fast/bin:/opt/agrodock/tools/bin:/data/bin:$PATH" \
+    PYTHONPATH="/app:/app/backend" \
+    AGRODOCK_ROOT="/app" \
+    AGRODOCK_VALIDATION_PYTHON="/opt/agrodock/venvs/validation/bin/python" \
+    AGRODOCK_GNINA_BIN="/opt/agrodock/tools/bin/gnina" \
+    AGRODOCK_P2RANK_BIN="/opt/agrodock/tools/external/p2rank_2.5.1/prank" \
+    AGRODOCK_PLIP_BIN="/usr/local/bin/plip" \
+    AGRODOCK_RESULTS_DIR="/data/workspace/results" \
+    AGRODOCK_AUTO_FETCH_MODELS="1"
+
+VOLUME ["/data"]
+EXPOSE 8196 3034
+
+ENTRYPOINT ["/usr/local/bin/agrodock-entrypoint.sh"]

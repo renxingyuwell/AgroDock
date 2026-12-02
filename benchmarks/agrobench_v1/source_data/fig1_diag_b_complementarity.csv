@@ -1,0 +1,10 @@
+section,label,count,n_total,pct,note
+partition,Both Physics & Boltz-2,61,215,28.37,
+partition,Physics only (Boltz-2 fails),34,215,15.81,
+partition,Boltz-2 only (Physics fails),48,215,22.33,
+partition,Neither hits,72,215,33.49,
+comparison,AutoDock Vina,53,215,24.65,Single classical
+comparison,GNINA,82,215,38.14,Single hybrid
+comparison,Boltz-2,109,215,50.7,Single co-fold
+comparison,Naive Cofold Cascade,110,215,51.16,Overwrites 27 GNINA hits
+comparison,Oracle Union (4 engines),143,215,66.51,Theoretical ceiling

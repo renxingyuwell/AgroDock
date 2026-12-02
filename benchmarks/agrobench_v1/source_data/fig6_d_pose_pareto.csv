@@ -1,0 +1,4 @@
+order,tier_id,tier_alias,hardware_target,pose_median_wall_s,pose_mean_wall_s,pose_gpu_median_wall_s,pb160_hit_pct,pb160_pb_valid_pct,agro82_hit_pct,agro82_pb_valid_pct,comb242_hit_n,comb242_hit_pct
+1,Fast,AgroDock-Fast,CPU-only PC (0 GB VRAM),13.88,19.11,32.7,65.0,99.4,39.0,98.8,136,56.2
+2,Standard,AgroDock-Standard,Single GPU (>=12 GB VRAM),145.55,168.07,145.55,78.8,100.0,65.9,98.8,180,74.4
+3,Pro,AgroDock-Pro,Workstation GPU (>=20 GB VRAM),359.12,403.47,359.12,84.4,100.0,65.9,95.1,189,78.1

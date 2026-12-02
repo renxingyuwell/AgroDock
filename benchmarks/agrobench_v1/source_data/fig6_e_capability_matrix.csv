@@ -1,0 +1,22 @@
+metric_order,metric_label,tier_order,tier_id,raw_value,display_label,norm_score,is_best
+1,PB-Unseen-160 hit (%),1,Fast,65.0,65.0%,0.5455,0
+1,PB-Unseen-160 hit (%),2,Standard,78.8,78.8%,0.7964,0
+1,PB-Unseen-160 hit (%),3,Pro,84.4,84.4%*,0.8982,1
+2,AgroBench-Pose hit (%),1,Fast,39.0,39.0%,0.0727,0
+2,AgroBench-Pose hit (%),2,Standard,65.9,65.9%*,0.5618,1
+2,AgroBench-Pose hit (%),3,Pro,65.9,65.9%*,0.5618,1
+3,"PB-valid safety (242, %)",1,Fast,99.2,99.2%,0.9467,0
+3,"PB-valid safety (242, %)",2,Standard,99.6,99.6%*,0.9733,1
+3,"PB-valid safety (242, %)",3,Pro,98.3,98.3%,0.8867,0
+4,Mut Test-164 (ROC-AUC),1,Fast,0.6217,0.622,0.3117,0
+4,Mut Test-164 (ROC-AUC),2,Standard,0.7059,0.706*,0.6778,1
+4,Mut Test-164 (ROC-AUC),3,Pro,0.692,0.692,0.6174,0
+5,Mut Unseen-116 (ROC-AUC),1,Fast,0.6176,0.618,0.2939,0
+5,Mut Unseen-116 (ROC-AUC),2,Standard,0.6907,0.691*,0.6117,1
+5,Mut Unseen-116 (ROC-AUC),3,Pro,0.6789,0.679,0.5604,0
+6,Mut Hard-Neg-48 (ROC-AUC),1,Fast,0.6565,0.657,0.463,0
+6,Mut Hard-Neg-48 (ROC-AUC),2,Standard,0.7648,0.765*,0.9339,1
+6,Mut Hard-Neg-48 (ROC-AUC),3,Pro,0.7454,0.745,0.8496,0
+7,"AgroBench-Mech (68, %)",1,Fast,,-,,0
+7,"AgroBench-Mech (68, %)",2,Standard,,-,,0
+7,"AgroBench-Mech (68, %)",3,Pro,86.8,86.8%*,0.9418,1

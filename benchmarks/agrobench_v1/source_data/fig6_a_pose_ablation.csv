@@ -1,0 +1,7 @@
+order,variant_key,variant_short,variant_label,pb160_hit_n,pb160_hit_pct,pb160_ci_lo,pb160_ci_hi,pb160_pb_valid_pct,pb160_median_rmsd,agro82_hit_n,agro82_hit_pct,agro82_ci_lo,agro82_ci_hi,agro82_pb_valid_pct,agro82_median_rmsd,comb242_hit_n,comb242_hit_pct
+1,native_raw,Single-Engine Base,Single-Engine Native Base,100,62.5,55.0,70.0,96.9,1.43,29,35.4,25.6,46.3,90.2,4.808,129,53.3
+2,phys_upgraded,+ Multi-Box Base,+ Multi-Box Conservative Base,113,70.6,63.7,77.5,100.0,1.358,32,39.0,28.0,50.0,97.6,3.626,145,59.9
+3,naive_gnina,Naive GNINA (Ctrl),Naive GNINA-CNN Rescore (Control),120,75.0,68.1,81.9,96.9,0.929,41,50.0,39.0,61.0,93.9,1.627,161,66.5
+4,naive_cascade,Naive Cofold (Ctrl),Naive Cofold Cascade (Control),118,73.8,66.9,80.6,90.0,0.81,46,56.1,45.1,67.1,89.0,1.477,164,67.8
+5,standard_dual,AgroDock-Standard,AgroDock-Standard,126,78.8,72.5,85.0,100.0,0.888,54,65.9,56.1,75.6,98.8,1.159,180,74.4
+6,agrodock,AgroDock-Pro,AgroDock-Pro,135,84.4,78.8,90.0,100.0,0.908,54,65.9,56.1,75.6,95.1,1.153,189,78.1

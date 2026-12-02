@@ -1,0 +1,5 @@
+variant_key,method,roc_auc,spearman_rho
+mmgbsa_inplace_ddg,In-place MM/GBSA,0.5667,0.3774
+rigid_vinardo_delta,Rigid Vinardo,0.7125,0.3709
+mmgbsa_mutant_ifd_ddg,Mutant-IFD MM/GBSA,0.8667,0.558
+agrodock_fused_ddg,Dual-axis fused,0.9042,0.6083

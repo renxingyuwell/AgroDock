@@ -1,0 +1,17 @@
+dev_case,rigid_rmsd,ifd_rmsd,rigid_rmsd_cap,ifd_rmsd_cap,rigid_hit,ifd_hit
+10aj_C,11.5247,3.0144,11.5247,3.0144,False,False
+1ha2_H,10.3262,3.0766,10.3262,3.0766,False,False
+1o0m_C,2.3267,0.8726,2.3267,0.8726,False,True
+1qvr_L,9.1349,44.7539,9.1349,16.0,False,False
+2gyw_F,5.9027,2.9374,5.9027,2.9374,False,False
+2rh1_I,10.3686,49.9181,10.3686,16.0,False,False
+3i1f_F,6.282,23.6144,6.282,16.0,False,False
+4bv5_D,6.9631,1.4097,6.9631,1.4097,False,True
+4o33_B,3.6863,1.4743,3.6863,1.4743,False,True
+4oo9_F,12.3874,1.0363,12.3874,1.0363,False,True
+5brp_E,5.3717,6.1873,5.3717,6.1873,False,False
+5bzm_B,4.4807,0.7426,4.4807,0.7426,False,True
+5eqi_B,1.2121,2.0186,1.2121,2.0186,True,False
+6bmu_D,12.6376,22.99,12.6376,16.0,False,False
+6eg3_B,11.3125,19.5363,11.3125,16.0,False,False
+6loy_B,7.0733,1.8074,7.0733,1.8074,False,True

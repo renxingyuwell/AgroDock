@@ -1,0 +1,17 @@
+group_order,group_label,tier_family,source_key,source_label,pb160_n,pb160_hit,pb160_hit_pct,agro82_n,agro82_hit,agro82_hit_pct,comb_n,comb_hit,comb_hit_pct
+1,Baseline Native,Physics-retained,baseline_native,Baseline native,69,59,85.5,31,18,58.1,100,77,77.0
+2,Rule-D Pocket-Sphere,Physics-retained,native_rule_d,Rule-D pocket-sphere,40,31,77.5,8,5,62.5,48,36,75.0
+3,Ch0 Same-Pocket Repair,High-order arbitration,ch0_boltz_same_pocket_refined,Ch0: Boltz same-pocket refined,12,12,100.0,4,4,100.0,16,16,100.0
+3,Ch0 Same-Pocket Repair,High-order arbitration,ch0_primary_openmm_pb_repair,Ch0: Primary OpenMM PB repair,1,0,0.0,3,2,66.7,4,2,50.0
+4,Ch1 Phys-Cofold Cons.,High-order arbitration,ch1_boltz_crystal_seeded,Ch1: Boltz crystal-seeded,18,16,88.9,6,3,50.0,24,19,79.2
+4,Ch1 Phys-Cofold Cons.,High-order arbitration,ch1_boltz_holo_induced_fit,Ch1: Boltz holo induced-fit,3,3,100.0,2,2,100.0,5,5,100.0
+4,Ch1 Phys-Cofold Cons.,High-order arbitration,ch1_gnina_pool_consensus,Ch1: GNINA pool consensus,4,2,50.0,0,0,,4,2,50.0
+5,Ch3 Exploratory Rescue,High-order arbitration,ch3_boltz_crystal_seeded,Ch3: Boltz crystal-seeded rescue,4,4,100.0,11,10,90.9,15,14,93.3
+5,Ch3 Exploratory Rescue,High-order arbitration,ch3_boltz_holo_exploratory_rescue,Ch3: Boltz holo exploratory,5,4,80.0,3,2,66.7,8,6,75.0
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,ch6_boltz_ptx_consensus,Ch6: Boltz-PTX consensus,1,1,100.0,5,5,100.0,6,6,100.0
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,ch6_boltz_holo_dual_cofold,Ch6: Boltz holo dual-cofold,0,0,,4,0,0.0,4,0,0.0
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,ch6_protenix_crystal_seeded,Ch6: Protenix crystal-seeded,2,2,100.0,2,2,100.0,4,4,100.0
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,ch6_gnina_pool_ptx_consensus,Ch6: GNINA-PTX consensus,0,0,,1,1,100.0,1,1,100.0
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,ch6_protenix_holo_consensus,Ch6: Protenix holo consensus,0,0,,1,0,0.0,1,0,0.0
+7,Other (Ch4 / Ch7),High-order arbitration,ch4_gnina_pool_dd_consensus,Ch4: GNINA-DiffDock consensus,1,1,100.0,0,0,,1,1,100.0
+7,Other (Ch4 / Ch7),High-order arbitration,ch7_veto_switched_bz,Ch7: Veto-switched Boltz,0,0,,1,0,0.0,1,0,0.0

@@ -1,0 +1,10 @@
+order,domain,mutant_label,pos_ligand_label,neg_ligand_label,pair_label,pos_agro,neg_agro,agro_margin,pos_boltz2,neg_boltz2,pos_vinardo,neg_vinardo,esm2_val,pos_split,neg_split
+1,Fungicide,Cytb G143A,Pyraclostrobin,Metyltetraprole,Cytb G143A | Pyraclostrobin vs Metyltetraprole,2.088,0.1286,1.9594,0.8241,0.0826,0.1737,0.0023,-1.3396,dev,dev
+2,Fungicide,Cytb G143A,Picoxystrobin*,Metyltetraprole,Cytb G143A | Picoxystrobin* vs Metyltetraprole,1.7234,0.1286,1.5948,0.8075,0.0826,0.2056,0.0023,-1.3396,test_seen_target_hard_neg,dev
+3,Fungicide,Cytb G143A,Azoxystrobin,Metyltetraprole,Cytb G143A | Azoxystrobin vs Metyltetraprole,0.7288,0.1286,0.6002,0.2829,0.0826,0.0158,0.0023,-1.3396,dev,dev
+4,Fungicide,SDH H216Y,Fluxapyroxad,Isofetamid*,SDH H216Y | Fluxapyroxad vs Isofetamid*,1.1729,0.1404,1.0325,0.3879,0.0394,0.328,-0.0314,5.8782,dev,test_seen_target_hard_neg
+5,Fungicide,SDH H216Y,Boscalid,Isofetamid*,SDH H216Y | Boscalid vs Isofetamid*,0.9652,0.1404,0.8248,0.6006,0.0394,0.0581,-0.0314,5.8782,dev,test_seen_target_hard_neg
+6,Fungicide,SDH H216R,Boscalid,Fluopyram,SDH H216R | Boscalid vs Fluopyram,0.3683,-0.5051,0.8734,0.1106,0.1555,0.2137,0.2731,3.4876,dev,dev
+7,Herbicide,ALS S653N,Imazethapyr,Flumetsulam*,ALS S653N | Imazethapyr vs Flumetsulam*,1.2647,-0.2086,1.4733,,,-0.006,-0.0816,4.3184,dev,test_seen_target_hard_neg
+8,Herbicide,ALS S653N,Bispyribac*,Flumetsulam*,ALS S653N | Bispyribac* vs Flumetsulam*,0.8697,-0.2086,1.0783,,,0.0377,-0.0816,4.3184,test_seen_target_hard_neg,test_seen_target_hard_neg
+9,Insecticide,AgAChE F449Y,Paraoxon*,BT7*,AgAChE F449Y | Paraoxon* vs BT7*,0.4549,0.1042,0.3507,-0.153,-0.0492,0.1375,0.1212,1.501,test_unseen_targets,test_unseen_targets

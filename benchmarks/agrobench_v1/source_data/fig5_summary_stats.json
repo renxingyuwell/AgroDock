@@ -1,0 +1,71 @@
+{
+  "schema": "agrobench-mech-v2-hardened",
+  "n_total": 68,
+  "overall_correct_n": 59,
+  "overall_acc_pct": 86.8,
+  "mech1": {
+    "n": 18,
+    "n_pos": 12,
+    "n_neg": 6,
+    "correct_n": 15,
+    "acc_pct": 83.3,
+    "roc_auc": 0.875,
+    "auc_ci95": [
+      0.6526,
+      1.0
+    ],
+    "binom_p": 0.0037689208984375,
+    "mean_pos_margin": 1.524,
+    "mean_neg_margin": -0.706
+  },
+  "mech2": {
+    "n": 18,
+    "correct_n": 12,
+    "acc_pct": 66.7,
+    "binom_p": 0.1189422607421875,
+    "micro_n": 8,
+    "micro_ok": 8,
+    "micro_acc_pct": 100.0,
+    "micro_binom_p": 0.00390625,
+    "stereo_n": 10,
+    "stereo_ok": 4,
+    "stereo_acc_pct": 40.0,
+    "stereo_binom_p": 0.828125
+  },
+  "mech3": {
+    "n": 16,
+    "tp": 10,
+    "tn": 6,
+    "triad_ser_hit_n": 10,
+    "acc_pct": 100.0,
+    "roc_auc": 1.0,
+    "fisher_p": 0.00012487512487512488,
+    "cov_dist_min_A": 1.954,
+    "cov_dist_max_A": 3.527,
+    "cov_dist_med_A": 2.861,
+    "cov_ang_min_deg": 66.0,
+    "cov_ang_max_deg": 166.4,
+    "mw_cov_med": 248.1,
+    "mw_non_med": 236.9
+  },
+  "mech4": {
+    "n": 16,
+    "correct_n": 16,
+    "acc_pct": 100.0,
+    "cyp_n": 10,
+    "cyp_ok": 10,
+    "cyp_acc_pct": 100.0,
+    "cyp_auc": 1.0,
+    "cyp_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "cyp_fisher_p": 0.003968253968253969,
+    "gst_n": 6,
+    "gst_ok": 6,
+    "gst_acc_pct": 100.0,
+    "gst_auc": 1.0,
+    "gst_pos_ok": 4,
+    "gst_neg_ok": 2
+  }
+}

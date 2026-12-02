@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "AgroDock: a cross-model docking platform uniting universal physical arbitration with agricultural target interaction prediction"
+message: "If you use AgroDock or AgroBench v1.0 in your research, please cite the accompanying manuscript."
+type: software
+authors:
+  - family-names: "Ren"
+    given-names: "Xingyu"
+    email: "renxingyumail@163.com"
+version: "1.0.0"
+repository-code: "https://github.com/renxingyuwell/AgroDock"
+license: MIT
+keywords:
+  - molecular docking
+  - agrochemicals
+  - pesticide resistance
+  - co-folding
+  - physical arbitration
+  - structural biology

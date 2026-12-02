@@ -1,0 +1,6 @@
+challenge_key,challenge_label,count,pct
+metal_heme,Metal / heme coordination,31,37.8
+cofactor_ternary,Cofactor ternary,32,39.0
+conserved_water_bridge,Conserved water bridge,33,40.2
+apo_holo_induced_fit,Apo-Holo induced fit,12,14.6
+membrane_channel,Membrane ion channel,12,14.6

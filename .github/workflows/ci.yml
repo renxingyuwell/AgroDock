@@ -1,0 +1,82 @@
+name: AgroDock CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  static-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify frozen core modules & static compliance checks
+        run: |
+          python3 - <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          sys.path.insert(0, ".")
+          from agrodock.runtime import verify_freeze_integrity
+
+          freeze = verify_freeze_integrity()
+          assert freeze["ok"], f"Freeze integrity check failed: {freeze}"
+
+          root = Path(".")
+          home_re = re.compile(r"/home/[a-zA-Z0-9._-]+/")
+          cdn_re = re.compile(r"(?:cdn\.plot\.ly|cdn\.jsdelivr\.net/npm/chart\.js)", re.I)
+          copyleft_re = re.compile(r"^\s*(?:from|import)\s+(?:plip|openbabel|pybel)\b", re.M)
+
+          files = []
+          for sub in ("agrodock", "core", "backend", "frontend", "scripts", "deploy", "docs", "benchmarks"):
+              d = root / sub
+              if d.is_dir():
+                  files.extend(p for p in d.rglob("*") if p.is_file())
+          for top in ("README.md", "README_zh.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "CITATION.cff", "pyproject.toml", "THIRD_PARTY_LICENSES.md"):
+              tp = root / top
+              if tp.is_file():
+                  files.append(tp)
+
+          hits = []
+          for p in files:
+              if any(part in p.parts for part in ("__pycache__", "node_modules", ".next", ".git")):
+                  continue
+              if p.suffix not in (".py", ".ts", ".tsx", ".js", ".json", ".sh", ".yml", ".yaml", ".toml", ".md", ".cff", ".R") and not p.name.startswith("Dockerfile"):
+                  continue
+              txt = p.read_text(encoding="utf-8", errors="ignore")
+              rel = str(p)
+              if home_re.search(txt):
+                  hits.append(f"home_path:{rel}")
+              if cdn_re.search(txt):
+                  hits.append(f"external_cdn:{rel}")
+              if p.suffix == ".py" and copyleft_re.search(txt):
+                  hits.append(f"inprocess_copyleft:{rel}")
+
+          assert not hits, f"Static audit violations: {hits}"
+          print("Static audit & freeze integrity PASS")
+          PY
+      - name: Python syntax & shell syntax check
+        run: |
+          python3 -m compileall -q agrodock core backend benchmarks/agrobench_v1/scripts
+          bash -n scripts/install.sh scripts/start.sh deploy/docker-entrypoint.sh
+
+  frontend-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci || npm install
+      - run: npx tsc --noEmit
+      - run: npm run build

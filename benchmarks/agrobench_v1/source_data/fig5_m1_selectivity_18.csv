@@ -1,0 +1,19 @@
+case_id,label,y_target_pref,status,AgroDock,CNNaffinity,Vinardo,Vina,InterFormer
+m1_01_achbp2zju_vs_5kxi_imidacloprid,AChBP | Imidacloprid,1,Target-pref. (hit),2.992,1.4373,3.1553,1.704,2.1285
+m1_02_achbp2zju_vs_5kxi_thiamethoxam,AChBP | Thiamethoxam,1,Target-pref. (hit),2.3609,0.3053,-0.5053,1.386,0.0899
+m1_03_achbp2zju_vs_5kxi_flupyradifurone,AChBP | Flupyradifurone,1,Target-pref. (hit),5.0197,2.4174,3.2914,0.765,3.4356
+m1_04_achbp2zju_vs_5kxi_thiacloprid,AChBP | Thiacloprid,1,Target-pref. (hit),4.8187,2.0935,2.648,1.099,1.5664
+m1_05_dmache_vs_4ey7_i40,DmAChE | I40,1,Target-pref. (hit),1.8374,0.7605,4.3728,1.04,1.7627
+m1_06_agache_vs_4ey7_carbaryl,AgAChE | Carbaryl,1,Target-pref. (hit),0.5683,0.48,-2.6569,-1.131,-0.4462
+m1_07_cyp51_vs_3ld6_tebuconazole,CYP51 | Tebuconazole,1,Target-pref. (hit),0.2257,0.0567,1.0776,0.126,-0.1543
+m1_08_cyp51_vs_3ld6_prothio_desthio,CYP51 | Prothio-desthio,1,Misclassified,-1.443,-0.7493,0.1392,0.522,-0.1133
+m1_09_cyp51_vs_3ld6_epoxiconazole,CYP51 | Epoxiconazole,1,Target-pref. (hit),1.9886,0.8888,1.1759,-0.006,1.2432
+m1_10_hppd_vs_3isq_mesotrione,HPPD | Mesotrione,1,Target-pref. (hit),0.1497,0.0221,11.587,8.8884,0.3682
+m1_11_hppd_vs_3isq_sulcotrione,HPPD | Sulcotrione,1,Target-pref. (hit),0.2776,-1.0704,2.7619,5.995,-0.5752
+m1_12_gaba_vs_6hup_fipronil,GABA-Rdl | Fipronil,1,Misclassified,-0.5086,0.9836,-1.2162,-2.214,0.792
+m1_13_achbp2zju_vs_5kxi_nicotine_ctrl,AChBP | Nicotine (ctrl),0,Non-target ctrl (hit),-0.808,-0.4699,0.7446,0.542,-0.7549
+m1_14_achbp2zju_vs_5kxi_varenicline_ctrl,AChBP | Varenicline (ctrl),0,Non-target ctrl (hit),-0.5575,-0.3903,0.695,0.499,-0.1103
+m1_15_dmache_vs_4ey7_donepezil_ctrl,DmAChE | Donepezil (ctrl),0,Non-target ctrl (hit),-0.5903,-0.1794,-2.8754,-1.783,-0.2089
+m1_16_agache_vs_4ey7_galantamine_ctrl,AgAChE | Galantamine (ctrl),0,Non-target ctrl (hit),-2.1034,-0.6204,-9.0996,-1.135,-1.4727
+m1_17_cyp51_vs_3ld6_ketoconazole_ctrl,CYP51 | Ketoconazole (ctrl),0,Non-target ctrl (hit),-1.5675,-0.4087,-16.0917,-1.913,0.2412
+m1_18_hppd_vs_3isq_nitisinone_ctrl,HPPD | Nitisinone (ctrl),0,Misclassified,1.3884,0.8637,7.7844,3.035,-0.0625

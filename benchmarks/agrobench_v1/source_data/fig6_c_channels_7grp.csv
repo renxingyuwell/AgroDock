@@ -1,0 +1,8 @@
+order,group_label,tier_family,n_total,n_hit,n_miss,hit_pct,share_pct,pb160_n,pb160_hit,agro82_n,agro82_hit
+1,Baseline Native,Physics-retained,100,77,23,77.0,41.3,69,59,31,18
+2,Rule-D Pocket-Sphere,Physics-retained,48,36,12,75.0,19.8,40,31,8,5
+3,Ch0 Same-Pocket Repair,High-order arbitration,20,18,2,90.0,8.3,13,12,7,6
+4,Ch1 Phys-Cofold Cons.,High-order arbitration,33,26,7,78.8,13.6,25,21,8,5
+5,Ch3 Exploratory Rescue,High-order arbitration,23,20,3,87.0,9.5,9,8,14,12
+6,Ch6 Dual-Cofold (PTX),High-order arbitration,16,11,5,68.8,6.6,3,3,13,8
+7,Other (Ch4 / Ch7),High-order arbitration,2,1,1,50.0,0.8,1,1,1,0

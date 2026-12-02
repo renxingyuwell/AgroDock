@@ -1,0 +1,253 @@
+{
+  "zero_overlap_audit": {
+    "final_test_unique_pdbs": 241,
+    "prior_215_unique_pdbs": 215,
+    "apo_16_unique_pdbs": 32,
+    "overlap_prior_vs_final": 0,
+    "overlap_apo16_vs_final": 0
+  },
+  "panel_ab": {
+    "prior215_n": 215,
+    "exclusive_disagreement_n": 82,
+    "exclusive_disagreement_pct": 38.1,
+    "phys_only_n": 34,
+    "bz_only_n": 48,
+    "both_n": 61,
+    "vina_pct": 24.7,
+    "gnina_pct": 38.1,
+    "boltz2_pct": 50.7,
+    "oracle_union_n": 143,
+    "oracle_union_pct": 66.5,
+    "naive_cascade_pct": 51.2,
+    "naive_cascade_overwrote_gnina_n": 27
+  },
+  "panel_c": {
+    "boltz2_pb120_n": 107,
+    "boltz2_pb120_miss_n": 31,
+    "boltz2_pb120_miss_high_conf_n": 27,
+    "boltz2_pb120_miss_high_conf_pct": 87.1,
+    "boltz2_pb120_miss_med_iptm": 0.869,
+    "boltz2_pl95_n": 74,
+    "boltz2_pl95_miss_n": 41,
+    "boltz2_pl95_miss_high_conf_n": 40,
+    "boltz2_pl95_miss_high_conf_pct": 97.6,
+    "boltz2_n": 181,
+    "boltz2_miss_n": 72,
+    "boltz2_miss_high_conf_n": 67,
+    "boltz2_miss_high_conf_pct": 93.1,
+    "boltz2_far5_n": 52,
+    "boltz2_far5_high_conf_n": 48,
+    "boltz2_miss_med_iptm": 0.881,
+    "vina_n": 120,
+    "vina_hit_med_kcal": -9.36,
+    "vina_miss_med_kcal": -8.04,
+    "vina_far5_med_kcal": -8.29,
+    "vina_mwu_p_hit_vs_all_miss": 0.003092395088045592,
+    "vina_mwu_p_hit_vs_far5": 0.00840236937948575,
+    "vina_score_auroc_hit_vs_miss": 0.667,
+    "vina_miss_le_neg7_pct": 70.4,
+    "vina_miss_le_neg6_pct": 84.0
+  },
+  "panel_d_kingdoms": {
+    "filter": "Protein + NON-POLYMER 150-900 Da",
+    "All PDB organic protein-ligand": 126437,
+    "Homo sapiens": 45038,
+    "Viridiplantae": 4401,
+    "Fungi": 7172,
+    "Insecta": 1201,
+    "shares_pct": {
+      "Homo sapiens": 35.6,
+      "Viridiplantae": 3.5,
+      "Fungi": 5.7,
+      "Insecta": 0.95
+    }
+  },
+  "panel_e": {
+    "engine": "Rigid GNINA",
+    "apo16_n": 16,
+    "apo16_rigid_hits": 1,
+    "apo16_rigid_hit_pct": 6.2,
+    "apo16_rigid_median_rmsd": 7.02,
+    "apo16_median_ca_rmsd": 0.63,
+    "apo16_ca_lt1_n": 10
+  },
+  "panel_f": {
+    "drug_source": "PubChem FDA Orange Book (full corpus, single-ingredient small molecules)",
+    "agro_source": "PubChem Pesticides filtered to EU Pesticides DB & USDA PDP (full corpus)",
+    "mw_filter": "150-900 Da organic",
+    "drugs_n": 1686,
+    "agrochemicals_n": 990,
+    "MW": {
+      "drug_med": 363.44,
+      "drug_mean": 384.71,
+      "agro_med": 302.61,
+      "agro_mean": 314.78,
+      "p": 5.7386699779066936e-37
+    },
+    "cLogP": {
+      "drug_med": 2.7,
+      "drug_mean": 2.49,
+      "agro_med": 3.25,
+      "agro_mean": 3.22,
+      "p": 7.772343526997076e-13
+    },
+    "TPSA": {
+      "drug_med": 81.94,
+      "drug_mean": 88.03,
+      "agro_med": 52.78,
+      "agro_mean": 59.6,
+      "p": 1.035225293791083e-54
+    },
+    "HBD": {
+      "drug_med": 2.0,
+      "drug_mean": 1.85,
+      "agro_med": 1.0,
+      "agro_mean": 0.8,
+      "p": 5.0669603428991946e-82
+    },
+    "HBA": {
+      "drug_med": 5.0,
+      "drug_mean": 5.36,
+      "agro_med": 4.0,
+      "agro_mean": 4.16,
+      "p": 3.0060218829255806e-24
+    },
+    "RotB": {
+      "drug_med": 5.0,
+      "drug_mean": 5.59,
+      "agro_med": 4.0,
+      "agro_mean": 4.85,
+      "p": 7.970971060942556e-05
+    },
+    "HBD_le2_pct": {
+      "drug_pct": 74.8,
+      "agro_pct": 95.8,
+      "fisher_p": 8.017678536374331e-51
+    },
+    "HBD_le1_pct": {
+      "drug_pct": 49.5,
+      "agro_pct": 82.7,
+      "fisher_p": 2.1885839216353373e-69
+    },
+    "halogen_pct": {
+      "drug_pct": 31.7,
+      "agro_pct": 48.2,
+      "fisher_p": 4.137257418429509e-17
+    },
+    "chiral_pct": {
+      "drug_pct": 63.0,
+      "agro_pct": 32.6,
+      "fisher_p": 1.0456213880543762e-52
+    }
+  },
+  "panel_g_dev100": [
+    {
+      "method": "gnina_cnnaffinity",
+      "method_label": "Standalone GNINA (CNNaffinity)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.5571,
+      "ci95_low": 0.4392,
+      "ci95_high": 0.6713,
+      "pr_auc": 0.6766
+    },
+    {
+      "method": "openmm_mmgbsa",
+      "method_label": "OpenMM MM/GBSA (In-place)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.6004,
+      "ci95_low": 0.4854,
+      "ci95_high": 0.7133,
+      "pr_auc": 0.7205
+    },
+    {
+      "method": "interformer",
+      "method_label": "InterFormer (v0.2_affinity)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.6092,
+      "ci95_low": 0.4913,
+      "ci95_high": 0.7258,
+      "pr_auc": 0.666
+    },
+    {
+      "method": "gnina_cnnscore",
+      "method_label": "Standalone GNINA (CNNscore)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.6283,
+      "ci95_low": 0.5129,
+      "ci95_high": 0.7408,
+      "pr_auc": 0.6971
+    },
+    {
+      "method": "boltz2_aff",
+      "method_label": "Boltz-2 Affinity Head",
+      "requires_crystal_pose": false,
+      "n_eval": 69,
+      "n_total": 100,
+      "coverage_pct": 69.0,
+      "roc_auc": 0.6534,
+      "ci95_low": 0.5203,
+      "ci95_high": 0.7795,
+      "pr_auc": 0.7861
+    },
+    {
+      "method": "esm2_650m",
+      "method_label": "ESM-2 650M (-ΔlogP)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.6713,
+      "ci95_low": 0.5646,
+      "ci95_high": 0.7762,
+      "pr_auc": 0.7717
+    },
+    {
+      "method": "autodock_vina_rd",
+      "method_label": "AutoDock Vina (redock)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.6771,
+      "ci95_low": 0.564,
+      "ci95_high": 0.7806,
+      "pr_auc": 0.7755
+    },
+    {
+      "method": "gnina_vinardo",
+      "method_label": "Standalone GNINA (Vinardo)",
+      "requires_crystal_pose": false,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.7175,
+      "ci95_low": 0.61,
+      "ci95_high": 0.8158,
+      "pr_auc": 0.7693
+    },
+    {
+      "method": "autodock_vina_so",
+      "method_label": "AutoDock Vina (score-only)",
+      "requires_crystal_pose": true,
+      "n_eval": 100,
+      "n_total": 100,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.7248,
+      "ci95_low": 0.6185,
+      "ci95_high": 0.824,
+      "pr_auc": 0.7719
+    }
+  ]
+}

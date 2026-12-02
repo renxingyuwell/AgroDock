@@ -1,0 +1,10 @@
+method,method_label,requires_crystal_pose,n_eval,n_total,coverage_pct,roc_auc,ci95_low,ci95_high,pr_auc
+gnina_cnnaffinity,Standalone GNINA (CNNaffinity),False,100,100,100.0,0.5571,0.4392,0.6713,0.6766
+openmm_mmgbsa,OpenMM MM/GBSA (In-place),False,100,100,100.0,0.6004,0.4854,0.7133,0.7205
+interformer,InterFormer (v0.2_affinity),False,100,100,100.0,0.6092,0.4913,0.7258,0.666
+gnina_cnnscore,Standalone GNINA (CNNscore),False,100,100,100.0,0.6283,0.5129,0.7408,0.6971
+boltz2_aff,Boltz-2 Affinity Head,False,69,100,69.0,0.6534,0.5203,0.7795,0.7861
+esm2_650m,ESM-2 650M (-ΔlogP),False,100,100,100.0,0.6713,0.5646,0.7762,0.7717
+autodock_vina_rd,AutoDock Vina (redock),False,100,100,100.0,0.6771,0.564,0.7806,0.7755
+gnina_vinardo,Standalone GNINA (Vinardo),False,100,100,100.0,0.7175,0.61,0.8158,0.7693
+autodock_vina_so,AutoDock Vina (score-only),True,100,100,100.0,0.7248,0.6185,0.824,0.7719

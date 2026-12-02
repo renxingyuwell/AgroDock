@@ -1,0 +1,146 @@
+{
+  "n_pose_total": 242,
+  "n_pose_hit": 189,
+  "comb242_pro_pct": 78.1,
+  "mech68_pro_pct": 86.8,
+  "pb242_valid_pct": {
+    "Fast": 99.2,
+    "Standard": 99.6,
+    "Pro": 98.3
+  },
+  "mcnemar_pro_vs_std_pb160": {
+    "a_only": 11,
+    "b_only": 2,
+    "n_discordant": 13,
+    "exact_p": 0.0224609375
+  },
+  "mcnemar_pro_vs_std_comb242": {
+    "a_only": 14,
+    "b_only": 5,
+    "n_discordant": 19,
+    "exact_p": 0.063568115234375
+  },
+  "mcnemar_std_vs_cascade_comb242": {
+    "a_only": 30,
+    "b_only": 14,
+    "n_discordant": 44,
+    "exact_p": 0.022628841205914796
+  },
+  "mcnemar_pro_vs_cascade_comb242": {
+    "a_only": 35,
+    "b_only": 10,
+    "n_discordant": 45,
+    "exact_p": 0.00024708778460080794
+  },
+  "channels_summary": {
+    "physical_fast_path_n": 148,
+    "physical_fast_path_hit": 113,
+    "physical_fast_path_pct_of_242": 61.2,
+    "physical_fast_path_acc_pct": 76.4,
+    "high_order_arb_n": 94,
+    "high_order_arb_hit": 76,
+    "high_order_arb_pct_of_242": 38.8,
+    "high_order_arb_acc_pct": 80.9
+  },
+  "runtime_summary": {
+    "Mut: AgroDock-Pro (GPU)": {
+      "order": 1,
+      "category": "End-to-End Tiers",
+      "item_label": "Mut: AgroDock-Pro (GPU)",
+      "trigger_rate_pct": 100.0,
+      "n": 264,
+      "median_s": 12.44,
+      "mean_s": 12.847613636363636,
+      "p25_s": 10.5475,
+      "p75_s": 15.0275,
+      "p90_s": 17.570999999999998
+    },
+    "Pose: AgroDock-Fast (CPU PC)": {
+      "order": 2,
+      "category": "End-to-End Tiers",
+      "item_label": "Pose: AgroDock-Fast (CPU PC)",
+      "trigger_rate_pct": 100.0,
+      "n": 20,
+      "median_s": 13.879999999999999,
+      "mean_s": 19.1115,
+      "p25_s": 12.9,
+      "p75_s": 18.06,
+      "p90_s": 36.22300000000001
+    },
+    "Pose: AgroDock-Standard (GPU)": {
+      "order": 3,
+      "category": "End-to-End Tiers",
+      "item_label": "Pose: AgroDock-Standard (GPU)",
+      "trigger_rate_pct": 100.0,
+      "n": 242,
+      "median_s": 145.55,
+      "mean_s": 168.07206611570248,
+      "p25_s": 106.305,
+      "p75_s": 210.64749999999998,
+      "p90_s": 276.379
+    },
+    "Pose: AgroDock-Pro (GPU)": {
+      "order": 4,
+      "category": "End-to-End Tiers",
+      "item_label": "Pose: AgroDock-Pro (GPU)",
+      "trigger_rate_pct": 100.0,
+      "n": 242,
+      "median_s": 359.125,
+      "mean_s": 403.46871900826443,
+      "p25_s": 283.395,
+      "p75_s": 483.4725,
+      "p90_s": 632.2450000000001
+    },
+    "Native multi-box physics": {
+      "order": 5,
+      "category": "Pro Module Stages",
+      "item_label": "Native multi-box physics",
+      "trigger_rate_pct": 100.0,
+      "n": 242,
+      "median_s": 220.84500000000003,
+      "mean_s": 250.2714876033058,
+      "p25_s": 161.95,
+      "p75_s": 300.73,
+      "p90_s": 414.543
+    },
+    "Boltz-2 cofolding": {
+      "order": 6,
+      "category": "Pro Module Stages",
+      "item_label": "Boltz-2 cofolding",
+      "trigger_rate_pct": 100.0,
+      "n": 242,
+      "median_s": 108.955,
+      "mean_s": 130.19169421487604,
+      "p25_s": 75.28750000000001,
+      "p75_s": 161.8925,
+      "p90_s": 243.095
+    },
+    "Protenix (when triggered)": {
+      "order": 7,
+      "category": "Pro Module Stages",
+      "item_label": "Protenix (when triggered)",
+      "trigger_rate_pct": 26.0,
+      "n": 63,
+      "median_s": 83.79,
+      "mean_s": 88.3704761904762,
+      "p25_s": 69.5,
+      "p75_s": 105.4,
+      "p90_s": 124.644
+    },
+    "Protenix (amortized 242)": {
+      "order": 8,
+      "category": "Pro Module Stages",
+      "item_label": "Protenix (amortized 242)",
+      "trigger_rate_pct": 26.0,
+      "n": 242,
+      "median_s": 0.0,
+      "mean_s": 23.005537190082645,
+      "p25_s": 0.0,
+      "p75_s": 44.9925,
+      "p90_s": 88.198
+    }
+  },
+  "ptx_trigger_count": 63,
+  "ptx_trigger_pct": 26.0,
+  "ptx_compute_saved_pct": 74.0
+}

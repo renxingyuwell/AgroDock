@@ -1,0 +1,302 @@
+engine,cohort,case_id,rmsd,rmsd_capped,metric_name,metric_value,hit,pb_valid
+Boltz-2,PB-120,5sb2_1K2,0.8854,0.8854,ipTM,0.988,True,True
+Boltz-2,PB-120,5sd5_HWI,0.6665,0.6665,ipTM,0.9848,True,True
+Boltz-2,PB-120,5sis_JSM,1.0949,1.0949,ipTM,0.9217,True,True
+Boltz-2,PB-120,6m73_FNR,0.646,0.646,ipTM,0.9924,True,True
+Boltz-2,PB-120,6vta_AKN,0.7486,0.7486,ipTM,0.8015,True,True
+Boltz-2,PB-120,6xg5_TOP,0.7281,0.7281,ipTM,0.9792,True,True
+Boltz-2,PB-120,6yja_2BA,0.8668,0.8668,ipTM,0.8952,True,True
+Boltz-2,PB-120,6z2c_Q5E,3.2728,3.2728,ipTM,0.5952,False,False
+Boltz-2,PB-120,6zae_ACV,5.5502,5.5502,ipTM,0.9296,False,True
+Boltz-2,PB-120,6zpb_3D1,0.5779,0.5779,ipTM,0.9843,True,True
+Boltz-2,PB-120,7a9e_R4W,1.426,1.426,ipTM,0.8573,True,True
+Boltz-2,PB-120,7an5_RDH,0.8403,0.8403,ipTM,0.9262,True,True
+Boltz-2,PB-120,7bjj_TVW,0.3137,0.3137,ipTM,0.9865,True,True
+Boltz-2,PB-120,7bmi_U4B,1.2876,1.2876,ipTM,0.9226,True,True
+Boltz-2,PB-120,7bnh_BEZ,6.5695,6.5695,ipTM,0.7635,False,True
+Boltz-2,PB-120,7c8q_DSG,0.2308,0.2308,ipTM,0.9583,True,True
+Boltz-2,PB-120,7cd9_FVR,1.5738,1.5738,ipTM,0.9391,True,True
+Boltz-2,PB-120,7d5c_GV6,0.8697,0.8697,ipTM,0.907,True,True
+Boltz-2,PB-120,7es1_UDP,0.7412,0.7412,ipTM,0.9816,True,True
+Boltz-2,PB-120,7f5d_EUO,2.2059,2.2059,ipTM,0.966,False,True
+Boltz-2,PB-120,7jg0_GAR,0.4334,0.4334,ipTM,0.9816,True,True
+Boltz-2,PB-120,7jhq_VAJ,20.4207,15.0,ipTM,0.8064,False,True
+Boltz-2,PB-120,7jmv_4NC,1.0595,1.0595,ipTM,0.9761,True,True
+Boltz-2,PB-120,7jy3_VUD,23.5421,15.0,ipTM,0.6861,False,True
+Boltz-2,PB-120,7l5f_XNG,1.0879,1.0879,ipTM,0.8053,True,True
+Boltz-2,PB-120,7l7c_XQ1,23.8448,15.0,ipTM,0.8407,False,True
+Boltz-2,PB-120,7lev_0JO,0.4135,0.4135,ipTM,0.9352,True,True
+Boltz-2,PB-120,7lmo_NYO,8.2862,8.2862,ipTM,0.814,False,True
+Boltz-2,PB-120,7loe_Y84,3.2606,3.2606,ipTM,0.9743,False,True
+Boltz-2,PB-120,7mmh_ZJY,0.2897,0.2897,ipTM,0.9938,True,True
+Boltz-2,PB-120,7msr_DCA,0.7675,0.7675,ipTM,0.9943,True,True
+Boltz-2,PB-120,7n4w_P4V,8.3137,8.3137,ipTM,0.9188,False,True
+Boltz-2,PB-120,7nfb_GEN,2.3487,2.3487,ipTM,0.8432,False,True
+Boltz-2,PB-120,7nlv_UJE,0.5568,0.5568,ipTM,0.909,True,True
+Boltz-2,PB-120,7npl_UKZ,0.7885,0.7885,ipTM,0.9618,True,True
+Boltz-2,PB-120,7o0n_CDP,0.7626,0.7626,ipTM,0.9743,True,True
+Boltz-2,PB-120,7o1t_5X8,0.6461,0.6461,ipTM,0.9882,True,True
+Boltz-2,PB-120,7ody_DGI,0.5799,0.5799,ipTM,0.8329,True,True
+Boltz-2,PB-120,7off_VCB,1.2661,1.2661,ipTM,0.9539,True,True
+Boltz-2,PB-120,7omx_CNA,1.8333,1.8333,ipTM,0.9829,True,True
+Boltz-2,PB-120,7oso_0V1,3.9071,3.9071,ipTM,0.8732,False,True
+Boltz-2,PB-120,7ozc_G6S,0.8999,0.8999,ipTM,0.9895,True,True
+Boltz-2,PB-120,7p2i_MFU,0.407,0.407,ipTM,0.8216,True,True
+Boltz-2,PB-120,7p4c_5OV,0.1727,0.1727,ipTM,0.8371,True,True
+Boltz-2,PB-120,7pgx_FMN,0.3065,0.3065,ipTM,0.9827,True,True
+Boltz-2,PB-120,7pih_7QW,1.1193,1.1193,ipTM,0.9925,True,True
+Boltz-2,PB-120,7pjq_OWH,14.7606,14.7606,ipTM,0.9209,False,True
+Boltz-2,PB-120,7pk0_BYC,0.8455,0.8455,ipTM,0.9797,True,True
+Boltz-2,PB-120,7pl1_SFG,0.6532,0.6532,ipTM,0.9884,True,True
+Boltz-2,PB-120,7pri_7TI,12.4782,12.4782,ipTM,0.93,False,True
+Boltz-2,PB-120,7prm_81I,0.9175,0.9175,ipTM,0.9311,True,True
+Boltz-2,PB-120,7q2b_M6H,3.5835,3.5835,ipTM,0.9722,False,True
+Boltz-2,PB-120,7q5i_I0F,0.5739,0.5739,ipTM,0.8955,True,True
+Boltz-2,PB-120,7qe4_NGA,62.3464,15.0,ipTM,0.6928,False,True
+Boltz-2,PB-120,7qfm_AY3,0.8888,0.8888,ipTM,0.9938,True,True
+Boltz-2,PB-120,7qgp_DJ8,1.1393,1.1393,ipTM,0.968,True,True
+Boltz-2,PB-120,7qpp_VDX,0.1663,0.1663,ipTM,0.7134,True,True
+Boltz-2,PB-120,7qta_URI,21.7658,15.0,ipTM,0.5901,False,True
+Boltz-2,PB-120,7r9n_F97,0.6619,0.6619,ipTM,0.8739,True,True
+Boltz-2,PB-120,7rc3_SAH,0.6188,0.6188,ipTM,0.9944,True,True
+Boltz-2,PB-120,7rh3_59O,0.5139,0.5139,ipTM,0.9841,True,True
+Boltz-2,PB-120,7rkw_5TV,0.7753,0.7753,ipTM,0.9779,True,True
+Boltz-2,PB-120,7rni_60I,5.7707,5.7707,ipTM,0.8946,False,True
+Boltz-2,PB-120,7ror_69X,0.3217,0.3217,ipTM,0.9659,True,True
+Boltz-2,PB-120,7rzl_NPO,7.6703,7.6703,ipTM,0.869,False,True
+Boltz-2,PB-120,7scw_GSP,0.9195,0.9195,ipTM,0.987,True,True
+Boltz-2,PB-120,7sdd_4IP,2.1794,2.1794,ipTM,0.8517,False,True
+Boltz-2,PB-120,7sfo_98L,0.5933,0.5933,ipTM,0.9277,True,True
+Boltz-2,PB-120,7siu_9ID,2.9109,2.9109,ipTM,0.8265,False,True
+Boltz-2,PB-120,7t1d_E7K,13.967,13.967,ipTM,0.7987,False,True
+Boltz-2,PB-120,7th4_FFO,1.1954,1.1954,ipTM,0.7517,True,True
+Boltz-2,PB-120,7thi_PGA,1.4794,1.4794,ipTM,0.6632,True,True
+Boltz-2,PB-120,7tom_5AD,0.5031,0.5031,ipTM,0.9445,True,True
+Boltz-2,PB-120,7u0u_FK5,0.2988,0.2988,ipTM,0.9935,True,True
+Boltz-2,PB-120,7uas_MBU,21.0787,15.0,ipTM,0.9515,False,True
+Boltz-2,PB-120,7ujf_R3V,4.619,4.619,ipTM,0.7868,False,True
+Boltz-2,PB-120,7v14_ORU,0.3706,0.3706,ipTM,0.9918,True,True
+Boltz-2,PB-120,7v3n_AKG,1.447,1.447,ipTM,0.6853,True,True
+Boltz-2,PB-120,7v43_C4O,0.1404,0.1404,ipTM,0.9938,True,True
+Boltz-2,PB-120,7vq9_ISY,1.1195,1.1195,ipTM,0.7625,True,True
+Boltz-2,PB-120,7w05_GMP,0.5783,0.5783,ipTM,0.9698,True,True
+Boltz-2,PB-120,7w06_ITN,1.5149,1.5149,ipTM,0.9576,True,True
+Boltz-2,PB-120,7wdt_NGS,0.9346,0.9346,ipTM,0.7353,True,True
+Boltz-2,PB-120,7wl4_JFU,4.0084,4.0084,ipTM,0.8195,False,True
+Boltz-2,PB-120,7wpw_F15,0.578,0.578,ipTM,0.957,True,True
+Boltz-2,PB-120,7wuy_76N,1.4145,1.4145,ipTM,0.9449,True,True
+Boltz-2,PB-120,7wy1_D0L,1.3999,1.3999,ipTM,0.9737,True,True
+Boltz-2,PB-120,7x9k_8OG,0.5487,0.5487,ipTM,0.9843,True,True
+Boltz-2,PB-120,7xfa_D9J,0.3158,0.3158,ipTM,0.989,True,True
+Boltz-2,PB-120,7xpo_UPG,2.1216,2.1216,ipTM,0.8927,False,True
+Boltz-2,PB-120,7xqz_FPF,0.8087,0.8087,ipTM,0.8709,True,True
+Boltz-2,PB-120,7yzu_DO7,0.8804,0.8804,ipTM,0.9924,True,True
+Boltz-2,PB-120,7z2o_IAJ,32.2414,15.0,ipTM,0.887,False,True
+Boltz-2,PB-120,7zhp_IQY,0.3685,0.3685,ipTM,0.9873,True,True
+Boltz-2,PB-120,7ztl_BCN,32.422,15.0,ipTM,0.873,False,True
+Boltz-2,PB-120,7zu2_DHT,0.081,0.081,ipTM,0.9958,True,True
+Boltz-2,PB-120,7zxv_45D,0.2715,0.2715,ipTM,0.9057,True,True
+Boltz-2,PB-120,8a1h_DLZ,1.1429,1.1429,ipTM,0.8826,True,True
+Boltz-2,PB-120,8aem_LVF,0.3675,0.3675,ipTM,0.9602,True,True
+Boltz-2,PB-120,8c3n_ADP,1.0648,1.0648,ipTM,0.9825,True,True
+Boltz-2,PB-120,8cnh_V6U,0.6802,0.6802,ipTM,0.952,True,True
+Boltz-2,PB-120,8csd_C5P,14.2012,14.2012,ipTM,0.9385,False,True
+Boltz-2,PB-120,8dhg_T78,0.498,0.498,ipTM,0.9053,True,True
+Boltz-2,PB-120,8dko_TFB,0.7331,0.7331,ipTM,0.7375,True,True
+Boltz-2,PB-120,8f8e_XJI,14.8335,14.8335,ipTM,0.8253,False,True
+Boltz-2,PB-120,8fo5_Y4U,17.3664,15.0,ipTM,0.8795,False,True
+Boltz-2,PB-120,8g6p_API,1.1146,1.1146,ipTM,0.9591,True,True
+Boltz-2,PLINDER-95,10jv__1__1.A__1.J,7.8329,7.8329,ipTM,0.94,False,True
+Boltz-2,PLINDER-95,1bvi__1__1.D__1.K,51.3102,15.0,ipTM,0.8288,False,True
+Boltz-2,PLINDER-95,1efh__1__1.A__1.C,36.3747,15.0,ipTM,0.8683,False,True
+Boltz-2,PLINDER-95,1ezf__1__1.A__1.D,0.9798,0.9798,ipTM,0.9764,True,True
+Boltz-2,PLINDER-95,1hk8__1__1.A__1.C,41.1582,15.0,ipTM,0.9379,False,True
+Boltz-2,PLINDER-95,1k6m__1__1.A__1.E,1.2994,1.2994,ipTM,0.8687,True,True
+Boltz-2,PLINDER-95,1mc0__1__1.A__1.B,11.8438,11.8438,ipTM,0.9895,False,True
+Boltz-2,PLINDER-95,1s4m__1__1.A__1.D,0.4719,0.4719,ipTM,0.9893,True,True
+Boltz-2,PLINDER-95,1ta8__1__1.A__1.D,0.4256,0.4256,ipTM,0.9684,True,True
+Boltz-2,PLINDER-95,1tww__1__1.A__1.G,1.2523,1.2523,ipTM,0.962,True,True
+Boltz-2,PLINDER-95,1w96__1__1.A__1.D,2.9754,2.9754,ipTM,0.8821,False,True
+Boltz-2,PLINDER-95,1zd5__1__1.A__1.D,9.0036,9.0036,ipTM,0.9471,False,True
+Boltz-2,PLINDER-95,2fqw__1__1.A__1.B,0.2092,0.2092,ipTM,0.9933,True,True
+Boltz-2,PLINDER-95,2gz2__1__1.B__1.D,53.4546,15.0,ipTM,0.9879,False,True
+Boltz-2,PLINDER-95,2hhu__1__1.C__1.F,28.6029,15.0,ipTM,0.9508,False,True
+Boltz-2,PLINDER-95,2hte__1__1.A__1.E,0.5061,0.5061,ipTM,0.983,True,True
+Boltz-2,PLINDER-95,2o3r__1__1.A__1.C,6.7264,6.7264,ipTM,0.9145,False,True
+Boltz-2,PLINDER-95,2p2b__1__1.A__1.D,0.5685,0.5685,ipTM,0.8874,True,True
+Boltz-2,PLINDER-95,2xii__1__1.A__1.D,4.1439,4.1439,ipTM,0.778,False,True
+Boltz-2,PLINDER-95,2xp8__1__1.A__1.C,30.3161,15.0,ipTM,0.8696,False,True
+Boltz-2,PLINDER-95,2ztg__1__1.A__1.B,0.6889,0.6889,ipTM,0.7622,True,True
+Boltz-2,PLINDER-95,3a1c__1__1.B__1.E,28.2367,15.0,ipTM,0.8356,False,True
+Boltz-2,PLINDER-95,3c1y__2__1.A__1.C,2.0746,2.0746,ipTM,0.9446,False,True
+Boltz-2,PLINDER-95,3cm2__10__1.E__1.T,2.0921,2.0921,ipTM,0.9772,False,True
+Boltz-2,PLINDER-95,3d1g__1__1.A__1.C,66.5307,15.0,ipTM,0.9496,False,True
+Boltz-2,PLINDER-95,3fuu__1__1.A__1.B,0.361,0.361,ipTM,0.9947,True,True
+Boltz-2,PLINDER-95,3re4__1__1.A__1.C,0.4392,0.4392,ipTM,0.9922,True,True
+Boltz-2,PLINDER-95,3rv7__2__1.B__1.F,1.5849,1.5849,ipTM,0.9779,True,True
+Boltz-2,PLINDER-95,4b9k__3__1.I__1.T,0.5689,0.5689,ipTM,0.9874,True,True
+Boltz-2,PLINDER-95,4bqh__1__1.A__1.C,6.6368,6.6368,ipTM,0.7425,False,False
+Boltz-2,PLINDER-95,4br3__1__1.A__1.C,2.8346,2.8346,ipTM,0.7893,False,True
+Boltz-2,PLINDER-95,4br7__1__1.A__1.C,5.8197,5.8197,ipTM,0.9702,False,True
+Boltz-2,PLINDER-95,4dcg__1__1.A__1.C,3.1024,3.1024,ipTM,0.9375,False,True
+Boltz-2,PLINDER-95,4eyw__1__1.A__1.C,0.9213,0.9213,ipTM,0.9177,True,True
+Boltz-2,PLINDER-95,4g6i__1__1.C__1.G,19.765,15.0,ipTM,0.7712,False,False
+Boltz-2,PLINDER-95,4n4w__1__1.A__1.C,0.9978,0.9978,ipTM,0.9331,True,True
+Boltz-2,PLINDER-95,4pow__1__1.A__1.E,1.2613,1.2613,ipTM,0.9813,True,True
+Boltz-2,PLINDER-95,4r98__1__1.A__1.C,0.8191,0.8191,ipTM,0.9751,True,True
+Boltz-2,PLINDER-95,4ycm__1__1.A__1.E,2.5202,2.5202,ipTM,0.9245,False,True
+Boltz-2,PLINDER-95,4zyr__1__1.A__1.C,0.8358,0.8358,ipTM,0.9544,True,True
+Boltz-2,PLINDER-95,5f5w__1__1.A__1.F,0.3302,0.3302,ipTM,0.9919,True,True
+Boltz-2,PLINDER-95,5fzf__1__1.A__1.D,24.9616,15.0,ipTM,0.7405,False,True
+Boltz-2,PLINDER-95,5h17__1__1.A__1.C,0.607,0.607,ipTM,0.9827,True,True
+Boltz-2,PLINDER-95,5k0b__3__1.C__1.W,4.723,4.723,ipTM,0.9823,False,True
+Boltz-2,PLINDER-95,5o0d__1__1.C__1.E,6.1718,6.1718,ipTM,0.7285,False,True
+Boltz-2,PLINDER-95,5o1d__2__1.B__1.H,0.1864,0.1864,ipTM,0.9879,True,True
+Boltz-2,PLINDER-95,5v13__1__1.A__1.D,38.4787,15.0,ipTM,0.5201,False,True
+Boltz-2,PLINDER-95,5zqd__3__1.C__1.Q,23.436,15.0,ipTM,0.9788,False,True
+Boltz-2,PLINDER-95,6bt4__1__1.A__1.B,0.6635,0.6635,ipTM,0.9073,True,True
+Boltz-2,PLINDER-95,6f0e__1__1.A__1.B,1.3085,1.3085,ipTM,0.9535,True,True
+Boltz-2,PLINDER-95,6f7i__1__1.A__1.C,55.3625,15.0,ipTM,0.8575,False,True
+Boltz-2,PLINDER-95,6g25__1__1.A__1.B,0.7773,0.7773,ipTM,0.9636,True,True
+Boltz-2,PLINDER-95,6g3y__1__1.A__1.D,0.4164,0.4164,ipTM,0.9815,True,True
+Boltz-2,PLINDER-95,6g5w__2__1.B__1.P,27.5913,15.0,ipTM,0.8649,False,True
+Boltz-2,PLINDER-95,6i1i__1__1.A__1.B,0.5628,0.5628,ipTM,0.9854,True,True
+Boltz-2,PLINDER-95,6mvd__1__1.A__1.G,20.9581,15.0,ipTM,0.9301,False,True
+Boltz-2,PLINDER-95,6nc4__1__1.A__1.C,1.2543,1.2543,ipTM,0.9757,True,True
+Boltz-2,PLINDER-95,6nf1__1__1.A__1.B,2.0245,2.0245,ipTM,0.9762,False,True
+Boltz-2,PLINDER-95,6o7f__1__1.A__1.B,0.9122,0.9122,ipTM,0.982,True,True
+Boltz-2,PLINDER-95,6ob6__1__1.A__1.C,1.0457,1.0457,ipTM,0.9676,True,True
+Boltz-2,PLINDER-95,6pu6__1__1.A__1.C,0.7968,0.7968,ipTM,0.89,True,True
+Boltz-2,PLINDER-95,6q1p__1__1.A__1.U,5.5057,5.5057,ipTM,0.8986,False,False
+Boltz-2,PLINDER-95,6rj3__1__1.A__1.D,46.2402,15.0,ipTM,0.8938,False,True
+Boltz-2,PLINDER-95,6ux9__1__1.B__1.D,9.0795,9.0795,ipTM,0.898,False,True
+Boltz-2,PLINDER-95,6v52__1__1.A__1.C,40.6831,15.0,ipTM,0.8928,False,True
+Boltz-2,PLINDER-95,6v8s__10__1.J__1.AC,16.4313,15.0,ipTM,0.8971,False,True
+Boltz-2,PLINDER-95,7sfc__1__1.A__1.F,1.196,1.196,ipTM,0.7844,True,True
+Boltz-2,PLINDER-95,7yv4__1__1.A__1.B,26.1199,15.0,ipTM,0.755,False,True
+Boltz-2,PLINDER-95,8chc__1__1.A__1.B,1.8184,1.8184,ipTM,0.9443,True,True
+Boltz-2,PLINDER-95,8few__1__1.B__1.F,34.2439,15.0,ipTM,0.8494,False,True
+Boltz-2,PLINDER-95,9fsh__1__1.A__1.B,25.3302,15.0,ipTM,0.8462,False,True
+Boltz-2,PLINDER-95,9izl__1__1.A__1.C,1.9116,1.9116,ipTM,0.9706,True,True
+Boltz-2,PLINDER-95,9rl6__1__1.B__1.C,18.5342,15.0,ipTM,0.8083,False,True
+Boltz-2,PLINDER-95,9rue__1__1.A__1.C,9.6795,9.6795,ipTM,0.935,False,True
+AutoDock Vina,PB-120,5sb2_1K2,0.6072,0.6072,Vina affinity (kcal/mol),-12.298,True,True
+AutoDock Vina,PB-120,5sd5_HWI,8.5824,8.5824,Vina affinity (kcal/mol),-8.397,False,True
+AutoDock Vina,PB-120,5sis_JSM,9.2498,9.2498,Vina affinity (kcal/mol),-8.884,False,True
+AutoDock Vina,PB-120,6m73_FNR,1.2168,1.2168,Vina affinity (kcal/mol),-13.047,True,True
+AutoDock Vina,PB-120,6vta_AKN,2.8653,2.8653,Vina affinity (kcal/mol),-7.764,False,True
+AutoDock Vina,PB-120,6xg5_TOP,3.8295,3.8295,Vina affinity (kcal/mol),-7.536,False,True
+AutoDock Vina,PB-120,6yja_2BA,28.2759,15.0,Vina affinity (kcal/mol),-7.937,False,True
+AutoDock Vina,PB-120,6ysp_PAL,32.4434,15.0,Vina affinity (kcal/mol),-8.48,False,True
+AutoDock Vina,PB-120,6z2c_Q5E,1.2123,1.2123,Vina affinity (kcal/mol),-8.847,True,True
+AutoDock Vina,PB-120,6zae_ACV,8.6556,8.6556,Vina affinity (kcal/mol),-7.312,False,False
+AutoDock Vina,PB-120,6zpb_3D1,2.6761,2.6761,Vina affinity (kcal/mol),-7.79,False,True
+AutoDock Vina,PB-120,7a9e_R4W,20.6414,15.0,Vina affinity (kcal/mol),-3.092,False,True
+AutoDock Vina,PB-120,7a9h_TPP,1.6731,1.6731,Vina affinity (kcal/mol),-9.041,True,True
+AutoDock Vina,PB-120,7an5_RDH,1.8547,1.8547,Vina affinity (kcal/mol),-7.536,True,True
+AutoDock Vina,PB-120,7bjj_TVW,2.9267,2.9267,Vina affinity (kcal/mol),-4.729,False,True
+AutoDock Vina,PB-120,7bka_4JC,13.1251,13.1251,Vina affinity (kcal/mol),-5.588,False,True
+AutoDock Vina,PB-120,7bmi_U4B,0.8983,0.8983,Vina affinity (kcal/mol),-7.332,True,True
+AutoDock Vina,PB-120,7bnh_BEZ,3.9,3.9,Vina affinity (kcal/mol),-5.668,False,True
+AutoDock Vina,PB-120,7c3u_AZG,3.0353,3.0353,Vina affinity (kcal/mol),-6.92,False,True
+AutoDock Vina,PB-120,7c8q_DSG,20.3672,15.0,Vina affinity (kcal/mol),-5.362,False,True
+AutoDock Vina,PB-120,7cd9_FVR,9.7901,9.7901,Vina affinity (kcal/mol),-11.509,False,True
+AutoDock Vina,PB-120,7d5c_GV6,3.9926,3.9926,Vina affinity (kcal/mol),-9.657,False,True
+AutoDock Vina,PB-120,7es1_UDP,7.06,7.06,Vina affinity (kcal/mol),-9.672,False,True
+AutoDock Vina,PB-120,7f5d_EUO,5.9568,5.9568,Vina affinity (kcal/mol),-8.177,False,True
+AutoDock Vina,PB-120,7jg0_GAR,1.0707,1.0707,Vina affinity (kcal/mol),-7.622,True,True
+AutoDock Vina,PB-120,7jhq_VAJ,30.1694,15.0,Vina affinity (kcal/mol),-7.311,False,True
+AutoDock Vina,PB-120,7jmv_4NC,2.2226,2.2226,Vina affinity (kcal/mol),-6.15,False,True
+AutoDock Vina,PB-120,7jy3_VUD,20.1344,15.0,Vina affinity (kcal/mol),-9.365,False,True
+AutoDock Vina,PB-120,7kru_ATP,10.1753,10.1753,Vina affinity (kcal/mol),-11.195,False,True
+AutoDock Vina,PB-120,7l5f_XNG,2.0559,2.0559,Vina affinity (kcal/mol),-6.479,False,True
+AutoDock Vina,PB-120,7l7c_XQ1,0.4969,0.4969,Vina affinity (kcal/mol),-9.435,True,True
+AutoDock Vina,PB-120,7lev_0JO,0.9732,0.9732,Vina affinity (kcal/mol),-10.139,True,True
+AutoDock Vina,PB-120,7lmo_NYO,2.2019,2.2019,Vina affinity (kcal/mol),-11.454,False,True
+AutoDock Vina,PB-120,7loe_Y84,0.539,0.539,Vina affinity (kcal/mol),-8.187,True,True
+AutoDock Vina,PB-120,7mmh_ZJY,6.0892,6.0892,Vina affinity (kcal/mol),-8.83,False,False
+AutoDock Vina,PB-120,7msr_DCA,14.1858,14.1858,Vina affinity (kcal/mol),-9.906,False,True
+AutoDock Vina,PB-120,7n4w_P4V,0.3258,0.3258,Vina affinity (kcal/mol),-10.247,True,True
+AutoDock Vina,PB-120,7nfb_GEN,7.0464,7.0464,Vina affinity (kcal/mol),-10.026,False,True
+AutoDock Vina,PB-120,7nlv_UJE,8.7243,8.7243,Vina affinity (kcal/mol),-7.797,False,True
+AutoDock Vina,PB-120,7npl_UKZ,0.3964,0.3964,Vina affinity (kcal/mol),-14.269,True,True
+AutoDock Vina,PB-120,7nr8_UOE,4.6275,4.6275,Vina affinity (kcal/mol),-10.54,False,True
+AutoDock Vina,PB-120,7nut_GLP,2.7073,2.7073,Vina affinity (kcal/mol),-8.039,False,True
+AutoDock Vina,PB-120,7o0n_CDP,6.2916,6.2916,Vina affinity (kcal/mol),-9.532,False,True
+AutoDock Vina,PB-120,7o1t_5X8,1.3834,1.3834,Vina affinity (kcal/mol),-9.364,True,True
+AutoDock Vina,PB-120,7ody_DGI,1.2227,1.2227,Vina affinity (kcal/mol),-11.784,True,True
+AutoDock Vina,PB-120,7off_VCB,6.6105,6.6105,Vina affinity (kcal/mol),-9.497,False,True
+AutoDock Vina,PB-120,7omx_CNA,1.2519,1.2519,Vina affinity (kcal/mol),-11.181,True,True
+AutoDock Vina,PB-120,7opg_06N,4.4518,4.4518,Vina affinity (kcal/mol),-8.569,False,True
+AutoDock Vina,PB-120,7oso_0V1,10.8605,10.8605,Vina affinity (kcal/mol),-4.216,False,True
+AutoDock Vina,PB-120,7ozc_G6S,1.5044,1.5044,Vina affinity (kcal/mol),-7.098,True,True
+AutoDock Vina,PB-120,7p2i_MFU,0.7198,0.7198,Vina affinity (kcal/mol),-5.805,True,True
+AutoDock Vina,PB-120,7p4c_5OV,4.5736,4.5736,Vina affinity (kcal/mol),-6.806,False,True
+AutoDock Vina,PB-120,7pgx_FMN,2.1143,2.1143,Vina affinity (kcal/mol),-11.023,False,True
+AutoDock Vina,PB-120,7pih_7QW,3.7511,3.7511,Vina affinity (kcal/mol),-9.76,False,True
+AutoDock Vina,PB-120,7pjq_OWH,1.7018,1.7018,Vina affinity (kcal/mol),-4.471,True,True
+AutoDock Vina,PB-120,7pk0_BYC,10.8087,10.8087,Vina affinity (kcal/mol),-9.061,False,True
+AutoDock Vina,PB-120,7pl1_SFG,3.1935,3.1935,Vina affinity (kcal/mol),-7.585,False,True
+AutoDock Vina,PB-120,7pri_7TI,3.7094,3.7094,Vina affinity (kcal/mol),-7.249,False,True
+AutoDock Vina,PB-120,7prm_81I,1.4812,1.4812,Vina affinity (kcal/mol),-10.552,True,True
+AutoDock Vina,PB-120,7pt3_3KK,15.5609,15.0,Vina affinity (kcal/mol),-10.622,False,True
+AutoDock Vina,PB-120,7q2b_M6H,4.5079,4.5079,Vina affinity (kcal/mol),-7.117,False,True
+AutoDock Vina,PB-120,7q5i_I0F,9.8592,9.8592,Vina affinity (kcal/mol),-10.173,False,True
+AutoDock Vina,PB-120,7qe4_NGA,25.8837,15.0,Vina affinity (kcal/mol),-5.554,False,True
+AutoDock Vina,PB-120,7qfm_AY3,5.6022,5.6022,Vina affinity (kcal/mol),-8.927,False,True
+AutoDock Vina,PB-120,7qgp_DJ8,2.0439,2.0439,Vina affinity (kcal/mol),-14.169,False,True
+AutoDock Vina,PB-120,7qpp_VDX,9.2336,9.2336,Vina affinity (kcal/mol),-10.93,False,True
+AutoDock Vina,PB-120,7qta_URI,9.002,9.002,Vina affinity (kcal/mol),-6.889,False,True
+AutoDock Vina,PB-120,7r3d_APR,14.1196,14.1196,Vina affinity (kcal/mol),-11.33,False,True
+AutoDock Vina,PB-120,7r9n_F97,6.6456,6.6456,Vina affinity (kcal/mol),-8.665,False,True
+AutoDock Vina,PB-120,7rc3_SAH,18.6685,15.0,Vina affinity (kcal/mol),-7.411,False,True
+AutoDock Vina,PB-120,7rh3_59O,1.943,1.943,Vina affinity (kcal/mol),-7.827,True,True
+AutoDock Vina,PB-120,7rkw_5TV,8.6509,8.6509,Vina affinity (kcal/mol),-8.042,False,True
+AutoDock Vina,PB-120,7rni_60I,4.7238,4.7238,Vina affinity (kcal/mol),-8.73,False,True
+AutoDock Vina,PB-120,7ror_69X,0.771,0.771,Vina affinity (kcal/mol),-13.171,True,True
+AutoDock Vina,PB-120,7rzl_NPO,10.9797,10.9797,Vina affinity (kcal/mol),-6.444,False,True
+AutoDock Vina,PB-120,7scw_GSP,1.0443,1.0443,Vina affinity (kcal/mol),-11.888,True,True
+AutoDock Vina,PB-120,7sdd_4IP,1.9254,1.9254,Vina affinity (kcal/mol),-8.716,True,True
+AutoDock Vina,PB-120,7sfo_98L,0.7227,0.7227,Vina affinity (kcal/mol),-9.775,True,True
+AutoDock Vina,PB-120,7siu_9ID,11.6537,11.6537,Vina affinity (kcal/mol),-8.702,False,True
+AutoDock Vina,PB-120,7sza_DUI,1.3503,1.3503,Vina affinity (kcal/mol),-8.776,True,True
+AutoDock Vina,PB-120,7t1d_E7K,1.6062,1.6062,Vina affinity (kcal/mol),-13.24,True,True
+AutoDock Vina,PB-120,7tbu_S3P,21.6069,15.0,Vina affinity (kcal/mol),-6.846,False,True
+AutoDock Vina,PB-120,7th4_FFO,16.463,15.0,Vina affinity (kcal/mol),-9.85,False,True
+AutoDock Vina,PB-120,7thi_PGA,1.6241,1.6241,Vina affinity (kcal/mol),-6.311,True,True
+AutoDock Vina,PB-120,7tom_5AD,4.3799,4.3799,Vina affinity (kcal/mol),-7.472,False,True
+AutoDock Vina,PB-120,7u0u_FK5,10.3013,10.3013,Vina affinity (kcal/mol),-14.27,False,False
+AutoDock Vina,PB-120,7uas_MBU,22.731,15.0,Vina affinity (kcal/mol),-9.434,False,True
+AutoDock Vina,PB-120,7uj5_DGL,1.4551,1.4551,Vina affinity (kcal/mol),-6.574,True,True
+AutoDock Vina,PB-120,7ujf_R3V,1.3369,1.3369,Vina affinity (kcal/mol),-12.052,True,True
+AutoDock Vina,PB-120,7v14_ORU,8.9366,8.9366,Vina affinity (kcal/mol),-8.136,False,True
+AutoDock Vina,PB-120,7v3n_AKG,10.5719,10.5719,Vina affinity (kcal/mol),-4.913,False,True
+AutoDock Vina,PB-120,7v43_C4O,0.5328,0.5328,Vina affinity (kcal/mol),-5.344,True,True
+AutoDock Vina,PB-120,7vq9_ISY,11.8644,11.8644,Vina affinity (kcal/mol),-6.795,False,True
+AutoDock Vina,PB-120,7w05_GMP,0.5713,0.5713,Vina affinity (kcal/mol),-7.606,True,True
+AutoDock Vina,PB-120,7w06_ITN,3.4832,3.4832,Vina affinity (kcal/mol),-5.773,False,True
+AutoDock Vina,PB-120,7wdt_NGS,2.8974,2.8974,Vina affinity (kcal/mol),-6.654,False,True
+AutoDock Vina,PB-120,7wl4_JFU,1.0062,1.0062,Vina affinity (kcal/mol),-9.927,True,True
+AutoDock Vina,PB-120,7wpw_F15,5.1555,5.1555,Vina affinity (kcal/mol),-5.8,False,True
+AutoDock Vina,PB-120,7wuy_76N,2.204,2.204,Vina affinity (kcal/mol),-10.946,False,True
+AutoDock Vina,PB-120,7wy1_D0L,16.067,15.0,Vina affinity (kcal/mol),-9.095,False,True
+AutoDock Vina,PB-120,7x9k_8OG,0.5319,0.5319,Vina affinity (kcal/mol),-10.003,True,True
+AutoDock Vina,PB-120,7xfa_D9J,13.1632,13.1632,Vina affinity (kcal/mol),-7.667,False,True
+AutoDock Vina,PB-120,7xpo_UPG,6.9998,6.9998,Vina affinity (kcal/mol),-9.648,False,True
+AutoDock Vina,PB-120,7xqz_FPF,8.8307,8.8307,Vina affinity (kcal/mol),-9.338,False,True
+AutoDock Vina,PB-120,7yzu_DO7,1.2064,1.2064,Vina affinity (kcal/mol),-8.498,True,True
+AutoDock Vina,PB-120,7z2o_IAJ,23.4166,15.0,Vina affinity (kcal/mol),-6.249,False,True
+AutoDock Vina,PB-120,7zhp_IQY,31.6,15.0,Vina affinity (kcal/mol),-7.018,False,True
+AutoDock Vina,PB-120,7ztl_BCN,3.6912,3.6912,Vina affinity (kcal/mol),-4.637,False,True
+AutoDock Vina,PB-120,7zu2_DHT,0.3633,0.3633,Vina affinity (kcal/mol),-11.377,True,True
+AutoDock Vina,PB-120,7zxv_45D,1.993,1.993,Vina affinity (kcal/mol),-13.742,True,True
+AutoDock Vina,PB-120,8a1h_DLZ,18.346,15.0,Vina affinity (kcal/mol),-8.979,False,True
+AutoDock Vina,PB-120,8aem_LVF,15.644,15.0,Vina affinity (kcal/mol),-6.617,False,True
+AutoDock Vina,PB-120,8c3n_ADP,6.5629,6.5629,Vina affinity (kcal/mol),-7.589,False,True
+AutoDock Vina,PB-120,8cnh_V6U,2.6037,2.6037,Vina affinity (kcal/mol),-10.255,False,True
+AutoDock Vina,PB-120,8csd_C5P,1.1447,1.1447,Vina affinity (kcal/mol),-8.717,True,True
+AutoDock Vina,PB-120,8dhg_T78,0.6225,0.6225,Vina affinity (kcal/mol),-11.75,True,True
+AutoDock Vina,PB-120,8dko_TFB,7.6847,7.6847,Vina affinity (kcal/mol),-4.754,False,True
+AutoDock Vina,PB-120,8f8e_XJI,10.7275,10.7275,Vina affinity (kcal/mol),-7.998,False,True
+AutoDock Vina,PB-120,8fo5_Y4U,0.8974,0.8974,Vina affinity (kcal/mol),-9.21,True,True
+AutoDock Vina,PB-120,8g6p_API,13.1712,13.1712,Vina affinity (kcal/mol),-5.987,False,True

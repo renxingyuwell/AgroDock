@@ -1,0 +1,4 @@
+order,tier_id,tier_alias,hardware_target,mut_median_wall_s,mut_mean_wall_s,mut_test164_roc_auc,mut_test164_pr_auc
+1,Fast,AgroDock-Fast,CPU-only PC (0 GB VRAM),3.824,3.848,0.6217,0.7632
+2,Standard,AgroDock-Standard,Single GPU (>=12 GB VRAM),8.366,6.927,0.7059,0.8103
+3,Pro,AgroDock-Pro,Workstation GPU (>=20 GB VRAM),11.575,11.928,0.692,0.7772

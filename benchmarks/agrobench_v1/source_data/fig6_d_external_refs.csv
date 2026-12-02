@@ -1,0 +1,7 @@
+engine_key,engine_label,pb160_hit_n,pb160_hit_pct,agro82_hit_n,agro82_hit_pct,comb242_hit_n,comb242_hit_pct
+boltz2,Boltz-2 (Single engine),116,72.5,46,56.1,162,66.9
+protenix,Protenix (Single engine),7,4.4,9,11.0,16,6.6
+st_gnina,Standalone GNINA,87,54.4,23,28.0,110,45.5
+interformer,InterFormer,27,16.9,8,9.8,35,14.5
+diffdock,DiffDock-L,24,15.0,7,8.5,31,12.8
+autodock_vina,AutoDock Vina,57,35.6,14,17.1,71,29.3

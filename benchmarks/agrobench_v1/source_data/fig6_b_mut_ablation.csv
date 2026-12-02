@@ -1,0 +1,8 @@
+order,variant_key,variant_short,test164_auc,test164_ci_lo,test164_ci_hi,test164_pr_auc,p_vs_pro,unseen116_auc,unseen116_pr_auc,group_tag
+1,openmm_mmgbsa,Standard In-place MM/GBSA,0.5312,0.4429,0.6218,0.674,0.0,0.5327,0.6872,baseline
+2,abl_no_boltz2_aff,w/o ipTM-Gated Cofold,0.6253,0.5333,0.714,0.7384,0.0,0.6341,0.7437,ablation
+3,abl_no_cnn,w/o GNINA 3D-CNN,0.6473,0.5593,0.7333,0.7499,0.0635,0.6003,0.7232,ablation
+4,abl_no_vinardo,w/o Vinardo Force Field,0.6747,0.586,0.7601,0.755,0.2825,0.6698,0.7473,ablation
+5,abl_no_catalytic_axis,Binding Axis Only (w/o Evo),0.6839,0.5963,0.7672,0.7789,0.594,0.6629,0.7623,ablation
+6,agrodock,AgroDock-Pro (Full),0.692,0.6026,0.7757,0.7772,,0.6789,0.7667,pro
+7,abl_no_mmgbsa,AgroDock-Standard (w/o MM/GBSA),0.7059,0.6221,0.7845,0.8103,0.3845,0.6907,0.7997,standard_opt

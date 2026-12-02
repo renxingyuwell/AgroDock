@@ -1,0 +1,92 @@
+# AgroDock-GPU: shared PyTorch/CUDA image for Standard (>=12 GB VRAM) and Pro (>=20 GB VRAM)
+
+FROM node:20-bookworm-slim AS frontend-builder
+WORKDIR /build/frontend
+COPY frontend/package*.json ./
+RUN npm install --no-audit --no-fund
+COPY frontend/ ./
+RUN AGRODOCK_NEXT_STANDALONE=1 npm run build
+
+FROM nvidia/cuda:12.1.1-cudnn8-runtime-ubuntu22.04 AS gpu-runtime
+ARG AGRODOCK_PROFILE=standard
+ENV DEBIAN_FRONTEND=noninteractive \
+    AGRODOCK_PROFILE=${AGRODOCK_PROFILE} \
+    AGRODOCK_HOME=/data \
+    AGRODOCK_TOOLS_DIR=/opt/agrodock/tools \
+    MAMBA_ROOT_PREFIX=/opt/conda \
+    PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      curl wget ca-certificates git bzip2 openjdk-17-jre-headless \
+      autodock-vina openbabel nodejs \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN curl -fsSL https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj -C /usr/local bin/micromamba \
+    && chmod +x /usr/local/bin/micromamba \
+    && /usr/local/bin/micromamba --version
+
+# 第 1 层（conda-forge）：主环境安装科学底层、OpenMM/OpenFF、Vina/OpenBabel 与（Pro）xTB
+RUN micromamba create -y -n agrodock -c conda-forge \
+      python=3.11 rdkit=2023.09.6 "numpy>=1.24,<2.0" scipy scikit-learn pandas \
+      biopython pyyaml matplotlib gemmi vina openbabel openjdk=17 \
+      openmm pdbfixer openff-toolkit openff-forcefields \
+      $([ "$AGRODOCK_PROFILE" = "pro" ] && echo "xtb") \
+    && micromamba create -y -n plip-cli -c conda-forge python=3.11 plip \
+    && ln -sf /opt/conda/envs/plip-cli/bin/plip /usr/local/bin/plip \
+    && micromamba clean -a -y
+
+# 第 2 层（pip）：锁定 numpy<2.0 并按严格隔离 venv 分别安装验证环境与各 AI 共折叠/扩散引擎
+COPY backend/requirements-fast.txt backend/requirements-validation.txt backend/requirements-pro.txt backend/requirements-diffdock.txt /tmp/reqs/
+RUN grep -viE '^\s*rdkit([><=! ]|$)' /tmp/reqs/requirements-fast.txt > /tmp/reqs/fast-pip.txt \
+    && printf "numpy>=1.24.0,<2.0\n" > /tmp/reqs/constraints.txt \
+    && /opt/conda/envs/agrodock/bin/pip install --no-cache-dir -c /tmp/reqs/constraints.txt -r /tmp/reqs/fast-pip.txt \
+    && /opt/conda/envs/agrodock/bin/python -m venv /opt/agrodock/venvs/validation \
+    && /opt/agrodock/venvs/validation/bin/pip install --no-cache-dir -r /tmp/reqs/requirements-validation.txt \
+    && /opt/conda/envs/agrodock/bin/python -m venv /opt/agrodock/venvs/boltz \
+    && /opt/agrodock/venvs/boltz/bin/pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 torch \
+    && /opt/agrodock/venvs/boltz/bin/pip install --no-cache-dir "boltz>=2.0.0" "fair-esm>=2.0.0" \
+    && if [ "$AGRODOCK_PROFILE" = "pro" ]; then \
+         /opt/conda/envs/agrodock/bin/python -m venv /opt/agrodock/venvs/protenix && \
+         /opt/agrodock/venvs/protenix/bin/pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 torch && \
+         /opt/agrodock/venvs/protenix/bin/pip install --no-cache-dir -r /tmp/reqs/requirements-pro.txt && \
+         /opt/conda/envs/agrodock/bin/python -m venv /opt/agrodock/venvs/diffdock && \
+         /opt/agrodock/venvs/diffdock/bin/pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 torch && \
+         /opt/agrodock/venvs/diffdock/bin/pip install --no-cache-dir -r /tmp/reqs/requirements-diffdock.txt; \
+       fi \
+    && rm -rf /tmp/reqs
+
+WORKDIR /app
+COPY . /app
+RUN /opt/conda/envs/agrodock/bin/pip install --no-cache-dir --no-deps -e /app
+
+# 将 Fast 二进制内置在 /opt/agrodock/tools（防止被 /data 挂载点遮蔽）；Standard/Pro 大模型权重首次启动自动按需拉取至持久化 /data
+RUN mkdir -p /opt/agrodock/tools \
+    && /opt/conda/envs/agrodock/bin/python /app/scripts/fetch_models.py --tier fast --target-dir /opt/agrodock/tools
+
+COPY --from=frontend-builder /build/frontend/.next/standalone /app/frontend_dist
+COPY --from=frontend-builder /build/frontend/.next/static /app/frontend_dist/.next/static
+COPY deploy/docker-entrypoint.sh /usr/local/bin/agrodock-entrypoint.sh
+RUN chmod +x /usr/local/bin/agrodock-entrypoint.sh
+
+ENV PATH="/opt/conda/envs/agrodock/bin:/opt/agrodock/tools/bin:/data/bin:$PATH" \
+    PYTHONPATH="/app:/app/backend" \
+    AGRODOCK_ROOT="/app" \
+    AGRODOCK_VALIDATION_PYTHON="/opt/agrodock/venvs/validation/bin/python" \
+    AGRODOCK_BOLTZ_PYTHON="/opt/agrodock/venvs/boltz/bin/python" \
+    AGRODOCK_ESMFOLD_PY="/opt/agrodock/venvs/boltz/bin/python" \
+    AGRODOCK_PROTENIX_PYTHON="/opt/agrodock/venvs/protenix/bin/python" \
+    AGRODOCK_DIFFDOCK_PYTHON="/opt/agrodock/venvs/diffdock/bin/python" \
+    AGRODOCK_DIFFDOCK_DIR="/data/external/DiffDock-1.1" \
+    AGRODOCK_GNINA_BIN="/opt/agrodock/tools/bin/gnina" \
+    AGRODOCK_P2RANK_BIN="/opt/agrodock/tools/external/p2rank_2.5.1/prank" \
+    AGRODOCK_PLIP_BIN="/usr/local/bin/plip" \
+    BOLTZ_CACHE="/data/models/boltz" \
+    PROTENIX_ROOT_DIR="/data/models/protenix" \
+    TORCH_HOME="/data/models/torch" \
+    AGRODOCK_RESULTS_DIR="/data/workspace/results" \
+    AGRODOCK_AUTO_FETCH_MODELS="1"
+
+VOLUME ["/data"]
+EXPOSE 8196 3034
+
+ENTRYPOINT ["/usr/local/bin/agrodock-entrypoint.sh"]

@@ -1,0 +1,17 @@
+dev_case,apo_entry,holo_ca_vs_apo_rmsd,rigid_apo_rmsd,rigid_apo_rmsd_capped,rigid_apo_hit
+10aj_C,9mjt,0.702,11.5247,11.5247,False
+1ha2_H,6yg9,2.241,10.3262,10.3262,False
+1o0m_C,6etk,0.711,2.3267,2.3267,False
+1qvr_L,4lj4,4.195,9.1349,9.1349,False
+2gyw_F,3zlt,0.296,5.9027,5.9027,False
+2rh1_I,2o7a,9.303,10.3686,10.3686,False
+3i1f_F,4m2l,1.181,6.282,6.282,False
+4bv5_D,1i71,0.497,6.9631,6.9631,False
+4o33_B,2xe6,0.313,3.6863,3.6863,False
+4oo9_F,9hc3,0.449,12.3874,12.3874,False
+5brp_E,5brq,0.16,5.3717,5.3717,False
+5bzm_B,32oa,0.207,4.4807,4.4807,False
+5eqi_B,6tha,0.565,1.2121,1.2121,True
+6bmu_D,3zm1,5.265,12.6376,12.6376,False
+6eg3_B,5dkh,27.402,11.3125,11.3125,False
+6loy_B,1ahc,0.559,7.0733,7.0733,False

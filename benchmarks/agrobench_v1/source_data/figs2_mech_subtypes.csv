@@ -1,0 +1,11 @@
+pillar,subtype,count
+Mech-1_Selectivity,cross_species_pair,18
+Mech-2_Microstate_Stereo,microstate_protonation,8
+Mech-2_Microstate_Stereo,stereoisomer_pair,10
+Mech-3_Covalent_NAC,covalent_warhead,10
+Mech-3_Covalent_NAC,noncovalent_control,6
+Mech-4_Metabolic_Resistance,cyp_heme_fe_inhibitor,4
+Mech-4_Metabolic_Resistance,cyp_inhibitor,1
+Mech-4_Metabolic_Resistance,cyp_substrate_som,5
+Mech-4_Metabolic_Resistance,gst_detox_substrate,4
+Mech-4_Metabolic_Resistance,gst_non_substrate_ctrl,2

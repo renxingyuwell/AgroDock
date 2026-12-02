@@ -1,0 +1,19 @@
+case_id,label,subtype,subtype_short,status,AgroDock,CNNaffinity,Vinardo,Vina,InterFormer
+m2_01_hppd_mesotrione_enolate_vs_neutral,HPPD | Mesotrione (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),0.4163,0.1132,0.5774,0.175,0.4327
+m2_02_hppd_sulcotrione_enolate_vs_neutral,HPPD | Sulcotrione (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),2.0189,-0.5401,-1.7331,-0.408,0.0791
+m2_03_hppd_tembotrione_enolate_vs_neutral,HPPD | Tembotrione (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),2.8223,-0.0975,-0.2586,-0.188,0.0713
+m2_04_accase_diclofop_carboxylate_vs_neutral,ACCase | Diclofop (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),2.2624,0.0012,-0.1192,0.023,-0.8819
+m2_05_accase_tepraloxydim_enolate_vs_neutral,ACCase | Tepraloxydim (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),0.144,0.2091,0.3073,-0.182,-0.3613
+m2_06_accase_pinoxaden_enolate_vs_neutral,ACCase | Pinoxaden (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),1.0663,-0.0639,-0.4408,-0.229,-0.7129
+m2_07_epsps_glyphosate_anion_vs_neutral,EPSPS | Glyphosate (-/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),1.9092,-0.29,-0.6853,-2.16,-0.3252
+m2_08_nachr_nicotine_cation_vs_neutral,AChBP | Nicotine (+/0),microstate_protonation,pH 7.4 microstate,Microstate (hit),2.8755,0.0519,0.1157,0.357,1.0313
+m2_09_accase_diclofop_R_vs_S,ACCase | Diclofop (R/S),stereoisomer_pair,Chiral eutomer,Chiral eutomer (hit),0.9441,0.1722,0.3349,0.223,-0.2657
+m2_10_accase_haloxyfop_R_vs_S,ACCase | Haloxyfop (R/S),stereoisomer_pair,Chiral eutomer,Misclassified,-0.8735,-0.1574,0.2559,-0.083,-0.0625
+m2_11_als_imazaquin_R_vs_S,ALS | Imazaquin (R/S),stereoisomer_pair,Chiral eutomer,Misclassified,-2.0001,0.0292,-1.5832,-0.035,-1.2217
+m2_12_cyp51_voriconazole_2R3S_vs_2S3R,CYP51 | Voriconazole (2R3S),stereoisomer_pair,Chiral eutomer,Chiral eutomer (hit),1.266,0.271,-0.0679,-0.102,0.4522
+m2_13_cyp51_tebuconazole_R_vs_S,CYP51 | Tebuconazole (R/S),stereoisomer_pair,Chiral eutomer,Misclassified,-0.8242,-0.1144,-0.2529,0.43,0.0234
+m2_14_cyp51_prothioconazole_R_vs_S,CYP51 | Prothio-desthio (R/S),stereoisomer_pair,Chiral eutomer,Misclassified,-2.1084,-0.4868,-0.4269,0.38,0.083
+m2_15_vgsc_deltamethrin_1R3RaS_vs_1S3SaR,VGSC | Deltamethrin (1R/1S),stereoisomer_pair,Chiral eutomer,Chiral eutomer (hit),0.3553,-0.1645,1.0151,-0.366,-0.9766
+m2_16_vgsc_permethrin_1Rcis_vs_1Scis,VGSC | Permethrin (1R/1S),stereoisomer_pair,Chiral eutomer,Misclassified,-2.4679,0.1314,-1.66,-0.388,-0.6103
+m2_17_pyr1_S_ABA_vs_R_ABA,PYR1 | ABA (S/R),stereoisomer_pair,Chiral eutomer,Chiral eutomer (hit),1.1164,0.3374,-0.0714,-0.688,-0.6895
+m2_18_coi1_JAIle_3R7S_vs_3S7R,COI1 | JA-Ile (3R/3S),stereoisomer_pair,Chiral eutomer,Misclassified,-1.3484,-0.0327,-0.3028,0.171,-0.3544

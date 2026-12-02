@@ -1,0 +1,1403 @@
+{
+  "schema": "agrobench-mech-v1",
+  "n_total": 68,
+  "pillar_counts": {
+    "Mech-1_Selectivity": 18,
+    "Mech-2_Microstate_Stereo": 18,
+    "Mech-3_Covalent_NAC": 16,
+    "Mech-4_Metabolic_Resistance": 16
+  },
+  "cases": [
+    {
+      "case_id": "m1_01_achbp2zju_vs_5kxi_imidacloprid",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "imidacloprid",
+      "smiles": "O=[N+]([O-])/N=C1\\NCCN1Cc1ccc(Cl)nc1",
+      "start_sdf": "mech/ligands/m1_01_achbp2zju_vs_5kxi_imidacloprid__imidacloprid.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Neonicotinoid >100x selective for insect nAChR over human a4b2",
+      "pmid": "18338186",
+      "doi": "10.1007/s10158-008-0069-3"
+    },
+    {
+      "case_id": "m1_02_achbp2zju_vs_5kxi_thiamethoxam",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "thiamethoxam",
+      "smiles": "CN1COCN(Cc2cnc(Cl)s2)C1=N[N+](=O)[O-]",
+      "start_sdf": "mech/ligands/m1_02_achbp2zju_vs_5kxi_thiamethoxam__thiamethoxam.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Thiamethoxam selective for insect Loop-D cationic pocket",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m1_03_achbp2zju_vs_5kxi_flupyradifurone",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "flupyradifurone",
+      "smiles": "O=C1C=C([NH+](Cc2ccc(Cl)nc2)CC(F)F)CO1",
+      "start_sdf": "mech/ligands/m1_03_achbp2zju_vs_5kxi_flupyradifurone__flupyradifurone.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Butenolide flupyradifurone exhibits high bee/mammal safety ratio",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m1_04_achbp2zju_vs_5kxi_thiacloprid",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "thiacloprid",
+      "smiles": "N#C/[NH+]=C1\\SCCN1Cc1ccc(Cl)nc1",
+      "start_sdf": "mech/ligands/m1_04_achbp2zju_vs_5kxi_thiacloprid__thiacloprid.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Cyanoamidine thiacloprid selective over mammalian nAChR",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m1_05_dmache_vs_4ey7_i40",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/dmache_6xyu.pdb",
+      "target_center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nontarget_receptor": "mech/receptors/huache_4ey7.pdb",
+      "nontarget_center": [
+        -14.108,
+        -43.833,
+        27.67
+      ],
+      "ligand_id": "i40",
+      "smiles": "Ic1cccc(CNc2c3c(nc4ccccc24)CCCC3)c1",
+      "start_sdf": "mech/ligands/m1_05_dmache_vs_4ey7_i40__i40.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Insect AChE peripheral-site binder vs human AChE",
+      "pmid": "32155891",
+      "doi": "10.3390/molecules25051198"
+    },
+    {
+      "case_id": "m1_06_agache_vs_4ey7_carbaryl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/agache_5x61B.pdb",
+      "target_center": [
+        -68.606,
+        -21.722,
+        93.753
+      ],
+      "nontarget_receptor": "mech/receptors/huache_4ey7.pdb",
+      "nontarget_center": [
+        -14.108,
+        -43.833,
+        27.67
+      ],
+      "ligand_id": "carbaryl",
+      "smiles": "C[N-]C(=O)Oc1cccc2ccccc12",
+      "start_sdf": "mech/ligands/m1_06_agache_vs_4ey7_carbaryl__carbaryl.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Carbamate insecticide preference AgAChE vs Hs AChE",
+      "pmid": "29276037",
+      "doi": "10.1016/j.str.2017.11.021"
+    },
+    {
+      "case_id": "m1_07_cyp51_vs_3ld6_tebuconazole",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/cyp51_4uym.pdb",
+      "target_center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "nontarget_receptor": "mech/receptors/hucyp51_3ld6.pdb",
+      "nontarget_center": [
+        42.288,
+        4.97,
+        1.219
+      ],
+      "ligand_id": "tebuconazole_R",
+      "smiles": "CC(C)(C)[C@](O)(CCc1ccc(Cl)cc1)Cn1cncn1",
+      "start_sdf": "mech/ligands/m1_07_cyp51_vs_3ld6_tebuconazole__tebuconazole_R.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Agricultural triazole (R)-tebuconazole selective for fungal CYP51",
+      "pmid": "20149798",
+      "doi": "10.1016/j.jmb.2010.01.075"
+    },
+    {
+      "case_id": "m1_08_cyp51_vs_3ld6_prothio_desthio",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/cyp51_4uym.pdb",
+      "target_center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "nontarget_receptor": "mech/receptors/hucyp51_3ld6.pdb",
+      "nontarget_center": [
+        42.288,
+        4.97,
+        1.219
+      ],
+      "ligand_id": "prothioconazole_desthio_R",
+      "smiles": "O[C@](Cc1ccccc1Cl)(Cn1cncn1)C1(Cl)CC1",
+      "start_sdf": "mech/ligands/m1_08_cyp51_vs_3ld6_prothio_desthio__prothioconazole_desthio_R.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Prothioconazole active (R)-desthio metabolite fungal selectivity",
+      "pmid": "20149798",
+      "doi": "10.1016/j.jmb.2010.01.075"
+    },
+    {
+      "case_id": "m1_09_cyp51_vs_3ld6_epoxiconazole",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/cyp51_4uym.pdb",
+      "target_center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "nontarget_receptor": "mech/receptors/hucyp51_3ld6.pdb",
+      "nontarget_center": [
+        42.288,
+        4.97,
+        1.219
+      ],
+      "ligand_id": "epoxiconazole",
+      "smiles": "Fc1ccc([C@]2(Cn3cncn3)O[C@H]2c2ccccc2Cl)cc1",
+      "start_sdf": "mech/ligands/m1_09_cyp51_vs_3ld6_epoxiconazole__epoxiconazole.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Agricultural azole epoxiconazole selective for fungal CYP51",
+      "pmid": "20149798",
+      "doi": "10.1016/j.jmb.2010.01.075"
+    },
+    {
+      "case_id": "m1_10_hppd_vs_3isq_mesotrione",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/hppd_5ywg.pdb",
+      "target_center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "nontarget_receptor": "mech/receptors/huhppd_3isq.pdb",
+      "nontarget_center": [
+        -2.212,
+        45.286,
+        2.791
+      ],
+      "ligand_id": "mesotrione",
+      "smiles": "CS(=O)(=O)c1ccc(C([O-])=C2C(=O)CCCC2=O)c([N+](=O)[O-])c1",
+      "start_sdf": "mech/ligands/m1_10_hppd_vs_3isq_mesotrione__mesotrione.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Plant HPPD triketone selectivity vs human HPPD",
+      "pmid": "15301540",
+      "doi": "10.1021/bi049323o"
+    },
+    {
+      "case_id": "m1_11_hppd_vs_3isq_sulcotrione",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/hppd_5ywg.pdb",
+      "target_center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "nontarget_receptor": "mech/receptors/huhppd_3isq.pdb",
+      "nontarget_center": [
+        -2.212,
+        45.286,
+        2.791
+      ],
+      "ligand_id": "sulcotrione",
+      "smiles": "CS(=O)(=O)c1ccc(C([O-])=C2C(=O)CCCC2=O)c(Cl)c1",
+      "start_sdf": "mech/ligands/m1_11_hppd_vs_3isq_sulcotrione__sulcotrione.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Plant HPPD sulcotrione differential selectivity",
+      "pmid": "43021140",
+      "doi": "10.1186/s12887-026-07436-8"
+    },
+    {
+      "case_id": "m1_12_gaba_vs_6hup_fipronil",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/gaba_6huj.pdb",
+      "target_center": [
+        138.95,
+        135.91,
+        106.62
+      ],
+      "nontarget_receptor": "mech/receptors/gaba_6hup.pdb",
+      "nontarget_center": [
+        134.259,
+        135.757,
+        158.352
+      ],
+      "ligand_id": "fipronil",
+      "smiles": "N#Cc1c(N)nc(-c2cc(Cl)cc(Cl)c2Cl)n1S(=O)C(F)(F)F",
+      "start_sdf": "mech/ligands/m1_12_gaba_vs_6hup_fipronil__fipronil.sdf",
+      "expected_outcome": "target_preferred",
+      "rationale": "Fipronil preference for insect Rdl vs mammalian a1b3g2 GABA-R",
+      "pmid": "30602790",
+      "doi": "10.1038/s41586-018-0832-5"
+    },
+    {
+      "case_id": "m1_13_achbp2zju_vs_5kxi_nicotine_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "nicotine",
+      "smiles": "C[NH+]1CCC[C@H]1c1cccnc1",
+      "start_sdf": "mech/ligands/m1_13_achbp2zju_vs_5kxi_nicotine_ctrl__nicotine.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal control: nicotine binds human a4b2 strongly",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m1_14_achbp2zju_vs_5kxi_varenicline_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/achbp_2zju.pdb",
+      "target_center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "nontarget_receptor": "mech/receptors/nachr_5kxi.pdb",
+      "nontarget_center": [
+        67.942,
+        -27.419,
+        -40.783
+      ],
+      "ligand_id": "varenicline",
+      "smiles": "c1ccc2nc3c(nc2c1)C[C@@H]1C[NH2+]C[C@H]3C1",
+      "start_sdf": "mech/ligands/m1_14_achbp2zju_vs_5kxi_varenicline_ctrl__varenicline.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal control: varenicline partial agonist selective for human a4b2",
+      "pmid": "22553201",
+      "doi": "10.1074/jbc.M112.360347"
+    },
+    {
+      "case_id": "m1_15_dmache_vs_4ey7_donepezil_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/dmache_6xyu.pdb",
+      "target_center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nontarget_receptor": "mech/receptors/huache_4ey7.pdb",
+      "nontarget_center": [
+        -14.108,
+        -43.833,
+        27.67
+      ],
+      "ligand_id": "donepezil",
+      "smiles": "COc1cc2c(cc1OC)C(=O)C(CC1CC[NH+](Cc3ccccc3)CC1)C2",
+      "start_sdf": "mech/ligands/m1_15_dmache_vs_4ey7_donepezil_ctrl__donepezil.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal control: Alzheimer drug donepezil prefers human AChE 4EY7",
+      "pmid": "23035744",
+      "doi": "10.1021/jm300871x"
+    },
+    {
+      "case_id": "m1_16_agache_vs_4ey7_galantamine_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/agache_5x61B.pdb",
+      "target_center": [
+        -68.606,
+        -21.722,
+        93.753
+      ],
+      "nontarget_receptor": "mech/receptors/huache_4ey7.pdb",
+      "nontarget_center": [
+        -14.108,
+        -43.833,
+        27.67
+      ],
+      "ligand_id": "galantamine",
+      "smiles": "COc1ccc2c3c1O[C@H]1C[C@@H](O)C=C[C@@]31CC[NH+](C)C2",
+      "start_sdf": "mech/ligands/m1_16_agache_vs_4ey7_galantamine_ctrl__galantamine.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal control: human AChE inhibitor galantamine",
+      "pmid": "23035744",
+      "doi": "10.1021/jm300871x"
+    },
+    {
+      "case_id": "m1_17_cyp51_vs_3ld6_ketoconazole_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/cyp51_4uym.pdb",
+      "target_center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "nontarget_receptor": "mech/receptors/hucyp51_3ld6.pdb",
+      "nontarget_center": [
+        42.288,
+        4.97,
+        1.219
+      ],
+      "ligand_id": "ketoconazole",
+      "smiles": "CC(=O)[NH+]1CCN(c2ccc(OC[C@H]3CO[C@](Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1",
+      "start_sdf": "mech/ligands/m1_17_cyp51_vs_3ld6_ketoconazole_ctrl__ketoconazole.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal off-target control: ketoconazole inhibits human CYP51/CYPs",
+      "pmid": "20149798",
+      "doi": "10.1016/j.jmb.2010.01.075"
+    },
+    {
+      "case_id": "m1_18_hppd_vs_3isq_nitisinone_ctrl",
+      "pillar": "Mech-1_Selectivity",
+      "subtype": "cross_species_pair",
+      "target_receptor": "mech/receptors/hppd_5ywg.pdb",
+      "target_center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "nontarget_receptor": "mech/receptors/huhppd_3isq.pdb",
+      "nontarget_center": [
+        -2.212,
+        45.286,
+        2.791
+      ],
+      "ligand_id": "nitisinone",
+      "smiles": "O=C1CCCC([O-])=C1C(=O)c1ccc(C(F)(F)F)cc1[N+](=O)[O-]",
+      "start_sdf": "mech/ligands/m1_18_hppd_vs_3isq_nitisinone_ctrl__nitisinone.sdf",
+      "expected_outcome": "nontarget_or_nonselective",
+      "rationale": "Mammal control: clinical human HPPD inhibitor NTBC/nitisinone",
+      "pmid": "43021140",
+      "doi": "10.1186/s12887-026-07436-8"
+    },
+    {
+      "case_id": "m2_01_hppd_mesotrione_enolate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/hppd_5ywg.pdb",
+      "center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "ligand_id": "mesotrione",
+      "active_smiles": "CS(=O)(=O)c1ccc(C([O-])=C2C(=O)CCCC2=O)c([N+](=O)[O-])c1",
+      "control_smiles": "CS(=O)(=O)c1ccc(C(=O)C2C(=O)CCCC2=O)c([N+](=O)[O-])c1",
+      "active_start_sdf": "mech/ligands/m2_01_hppd_mesotrione_enolate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_01_hppd_mesotrione_enolate_vs_neutral__neutral.sdf",
+      "active_mechanism": "triketone_enol_anion",
+      "n_enumerated_states": 8,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Triketone enolate anion enables bidentate Co2+/Fe2+ chelation",
+      "pmid": "15301540",
+      "doi": "10.1021/bi049323o"
+    },
+    {
+      "case_id": "m2_02_hppd_sulcotrione_enolate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/hppd_5ywg.pdb",
+      "center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "ligand_id": "sulcotrione",
+      "active_smiles": "CS(=O)(=O)c1ccc(C([O-])=C2C(=O)CCCC2=O)c(Cl)c1",
+      "control_smiles": "CS(=O)(=O)c1ccc(C(=O)C2C(=O)CCCC2=O)c(Cl)c1",
+      "active_start_sdf": "mech/ligands/m2_02_hppd_sulcotrione_enolate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_02_hppd_sulcotrione_enolate_vs_neutral__neutral.sdf",
+      "active_mechanism": "triketone_enol_anion",
+      "n_enumerated_states": 8,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Sulcotrione enolate state required for HPPD metal lock",
+      "pmid": "15301540",
+      "doi": "10.1021/bi049323o"
+    },
+    {
+      "case_id": "m2_03_hppd_tembotrione_enolate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/hppd_5ywg.pdb",
+      "center": [
+        23.66,
+        -5.806,
+        -29.124
+      ],
+      "ligand_id": "tembotrione",
+      "active_smiles": "CS(=O)(=O)c1c(C([O-])=C2C(=O)CCCC2=O)ccc(Cl)c1COCC(F)(F)F",
+      "control_smiles": "CS(=O)(=O)c1c(C(=O)C2C(=O)CCCC2=O)ccc(Cl)c1COCC(F)(F)F",
+      "active_start_sdf": "mech/ligands/m2_03_hppd_tembotrione_enolate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_03_hppd_tembotrione_enolate_vs_neutral__neutral.sdf",
+      "active_mechanism": "triketone_enol_anion",
+      "n_enumerated_states": 8,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Tembotrione pH 7.4 enolate tautomer drives bidentate coordination",
+      "pmid": "15301540",
+      "doi": "10.1021/bi049323o"
+    },
+    {
+      "case_id": "m2_04_accase_diclofop_carboxylate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/accase_1uyr.pdb",
+      "center": [
+        29.12,
+        42.644,
+        41.983
+      ],
+      "ligand_id": "diclofop_acid_R",
+      "active_smiles": "C[C@@H](Oc1ccc(Oc2ccc(Cl)cc2Cl)cc1)C(=O)[O-]",
+      "control_smiles": "C[C@@H](Oc1ccc(Oc2ccc(Cl)cc2Cl)cc1)C(=O)O",
+      "active_start_sdf": "mech/ligands/m2_04_accase_diclofop_carboxylate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_04_accase_diclofop_carboxylate_vs_neutral__neutral.sdf",
+      "active_mechanism": "anionic_conjugate_base",
+      "n_enumerated_states": 5,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Active (R)-diclofop carboxylate salt-bridges ACCase dimer interface",
+      "pmid": "43044561",
+      "doi": "10.1016/j.chroma.2026.467613"
+    },
+    {
+      "case_id": "m2_05_accase_tepraloxydim_enolate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/accase_3k8x.pdb",
+      "center": [
+        46.937,
+        -35.491,
+        19.102
+      ],
+      "ligand_id": "tepraloxydim",
+      "active_smiles": "CC/C(=N\\OC/C=C/Cl)C1=C([O-])CC(C2CCOCC2)CC1=O",
+      "control_smiles": "CC/C(=N\\OC/C=C/Cl)C1=C(O)CC(C2CCOCC2)CC1=O",
+      "active_start_sdf": "mech/ligands/m2_05_accase_tepraloxydim_enolate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_05_accase_tepraloxydim_enolate_vs_neutral__neutral.sdf",
+      "active_mechanism": "triketone_enol_anion",
+      "n_enumerated_states": 8,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "CHD enolate forms critical ACCase backbone H-bonds",
+      "pmid": "43044561",
+      "doi": "10.1016/j.chroma.2026.467613"
+    },
+    {
+      "case_id": "m2_06_accase_pinoxaden_enolate_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/accase_3pgq.pdb",
+      "center": [
+        47.569,
+        -35.746,
+        19.815
+      ],
+      "ligand_id": "pinoxaden",
+      "active_smiles": "C=Cc1cc(C)cc(CC)c1-c1c([O-])n2n(c1=O)CCOCC2",
+      "control_smiles": "CCc1cc(C)cc(C=C)c1C1=C(O)N2CCOCCN2C1=O",
+      "active_start_sdf": "mech/ligands/m2_06_accase_pinoxaden_enolate_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_06_accase_pinoxaden_enolate_vs_neutral__neutral.sdf",
+      "active_mechanism": "anionic_conjugate_base",
+      "n_enumerated_states": 4,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Phenylpyrazoline DEN enolate mimics acyl-CoA transition state",
+      "pmid": "43044561",
+      "doi": "10.1016/j.chroma.2026.467613"
+    },
+    {
+      "case_id": "m2_07_epsps_glyphosate_anion_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/epsps_1g6s.pdb",
+      "center": [
+        60.43,
+        8.755,
+        29.182
+      ],
+      "ligand_id": "glyphosate",
+      "active_smiles": "O=C([O-])C[NH2+]CP(=O)([O-])[O-]",
+      "control_smiles": "O=C(O)CNC[P](=O)(O)O",
+      "active_start_sdf": "mech/ligands/m2_07_epsps_glyphosate_anion_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_07_epsps_glyphosate_anion_vs_neutral__neutral.sdf",
+      "active_mechanism": "physiological_zwitterionic_fully_ionized",
+      "n_enumerated_states": 8,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "pH 7.4 poly-anionic glyphosate engages K22/R124/K340",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m2_08_nachr_nicotine_cation_vs_neutral",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "microstate_protonation",
+      "receptor": "mech/receptors/achbp_2zju.pdb",
+      "center": [
+        29.356,
+        -27.247,
+        -28.98
+      ],
+      "ligand_id": "nicotine",
+      "active_smiles": "C[NH+]1CCC[C@H]1c1cccnc1",
+      "control_smiles": "CN1CCC[C@H]1c1cccnc1",
+      "active_start_sdf": "mech/ligands/m2_08_nachr_nicotine_cation_vs_neutral__active.sdf",
+      "control_start_sdf": "mech/ligands/m2_08_nachr_nicotine_cation_vs_neutral__neutral.sdf",
+      "active_mechanism": "cationic_protonated",
+      "n_enumerated_states": 2,
+      "expected_outcome": "active_microstate_preferred",
+      "rationale": "Protonated pyrrolidinium cation engages aromatic cation-pi box",
+      "pmid": "19053239",
+      "doi": "10.1021/ar800131p"
+    },
+    {
+      "case_id": "m2_09_accase_diclofop_R_vs_S",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/accase_1uyr.pdb",
+      "center": [
+        29.12,
+        42.644,
+        41.983
+      ],
+      "active_smiles": "C[C@@H](Oc1ccc(Oc2ccc(Cl)cc2Cl)cc1)C(=O)[O-]",
+      "control_smiles": "C[C@H](Oc1ccc(Oc2ccc(Cl)cc2Cl)cc1)C(=O)[O-]",
+      "active_start_sdf": "mech/ligands/m2_09_accase_diclofop_R_vs_S__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_09_accase_diclofop_R_vs_S__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(R)-diclofop is herbicidally active eutomer vs (S)-distomer",
+      "pmid": "43044561",
+      "doi": "10.1016/j.chroma.2026.467613"
+    },
+    {
+      "case_id": "m2_10_accase_haloxyfop_R_vs_S",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/accase_1uys.pdb",
+      "center": [
+        47.623,
+        -42.343,
+        25.207
+      ],
+      "active_smiles": "C[C@@H](Oc1ccc(Oc2ncc(C(F)(F)F)cc2Cl)cc1)C(=O)[O-]",
+      "control_smiles": "C[C@H](Oc1ccc(Oc2ncc(C(F)(F)F)cc2Cl)cc1)C(=O)[O-]",
+      "active_start_sdf": "mech/ligands/m2_10_accase_haloxyfop_R_vs_S__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_10_accase_haloxyfop_R_vs_S__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(R)-haloxyfop eutomer (>100x active) vs inactive (S)-enantiomer",
+      "pmid": "43044561",
+      "doi": "10.1016/j.chroma.2026.467613"
+    },
+    {
+      "case_id": "m2_11_als_imazaquin_R_vs_S",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/als_1z8n.pdb",
+      "center": [
+        52.186,
+        83.315,
+        47.427
+      ],
+      "active_smiles": "CC(C)[C@@]1(C)N=C(c2cc3ccccc3nc2C(=O)[O-])NC1=O",
+      "control_smiles": "CC(C)[C@]1(C)N=C(c2cc3ccccc3nc2C(=O)[O-])NC1=O",
+      "active_start_sdf": "mech/ligands/m2_11_als_imazaquin_R_vs_S__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_11_als_imazaquin_R_vs_S__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(R)-imazaquin ALS herbicide eutomer vs (S)-distomer",
+      "pmid": "16407096",
+      "doi": "10.1073/pnas.0508701103"
+    },
+    {
+      "case_id": "m2_12_cyp51_voriconazole_2R3S_vs_2S3R",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/cyp51_4uym.pdb",
+      "center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "active_smiles": "C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F",
+      "control_smiles": "C[C@H](c1ncncc1F)[C@@](O)(Cn1cncn1)c1ccc(F)cc1F",
+      "active_start_sdf": "mech/ligands/m2_12_cyp51_voriconazole_2R3S_vs_2S3R__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_12_cyp51_voriconazole_2R3S_vs_2S3R__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(2R,3S)-voriconazole vs mirror (2S,3R)-enantiomer",
+      "pmid": "42805083",
+      "doi": "10.1016/j.jhazmat.2026.143729"
+    },
+    {
+      "case_id": "m2_13_cyp51_tebuconazole_R_vs_S",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/cyp51_4uym.pdb",
+      "center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "active_smiles": "CC(C)(C)[C@](O)(CCc1ccc(Cl)cc1)Cn1cncn1",
+      "control_smiles": "CC(C)(C)[C@@](O)(CCc1ccc(Cl)cc1)Cn1cncn1",
+      "active_start_sdf": "mech/ligands/m2_13_cyp51_tebuconazole_R_vs_S__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_13_cyp51_tebuconazole_R_vs_S__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "Active (R)-tebuconazole vs less active (S)-enantiomer in CYP51B",
+      "pmid": "42805083",
+      "doi": "10.1016/j.jhazmat.2026.143729"
+    },
+    {
+      "case_id": "m2_14_cyp51_prothioconazole_R_vs_S",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/cyp51_4uym.pdb",
+      "center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "active_smiles": "O[C@](Cc1ccccc1Cl)(Cn1cncn1)C1(Cl)CC1",
+      "control_smiles": "O[C@@](Cc1ccccc1Cl)(Cn1cncn1)C1(Cl)CC1",
+      "active_start_sdf": "mech/ligands/m2_14_cyp51_prothioconazole_R_vs_S__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_14_cyp51_prothioconazole_R_vs_S__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "Active (R)-prothioconazole-desthio vs (S)-enantiomer in CYP51B",
+      "pmid": "42805083",
+      "doi": "10.1016/j.jhazmat.2026.143729"
+    },
+    {
+      "case_id": "m2_15_vgsc_deltamethrin_1R3RaS_vs_1S3SaR",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/vgsc_6j8i.pdb",
+      "center": [
+        138.95,
+        136.5,
+        114.73
+      ],
+      "active_smiles": "CC1(C)[C@H](C(=O)O[C@H](C#N)c2cccc(Oc3ccccc3)c2)[C@@H]1C=C(Br)Br",
+      "control_smiles": "CC1(C)[C@H](C=C(Br)Br)[C@@H]1C(=O)O[C@@H](C#N)c1cccc(Oc2ccccc2)c1",
+      "active_start_sdf": "mech/ligands/m2_15_vgsc_deltamethrin_1R3RaS_vs_1S3SaR__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_15_vgsc_deltamethrin_1R3RaS_vs_1S3SaR__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(1R,3R,aS)-deltamethrin active insecticidal isomer vs (1S,3S,aR)",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m2_16_vgsc_permethrin_1Rcis_vs_1Scis",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/vgsc_6j8i.pdb",
+      "center": [
+        138.95,
+        136.5,
+        114.73
+      ],
+      "active_smiles": "CC1(C)[C@H](C(=O)OCc2cccc(Oc3ccccc3)c2)[C@@H]1C=C(Cl)Cl",
+      "control_smiles": "CC1(C)[C@H](C=C(Cl)Cl)[C@@H]1C(=O)OCc1cccc(Oc2ccccc2)c1",
+      "active_start_sdf": "mech/ligands/m2_16_vgsc_permethrin_1Rcis_vs_1Scis__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_16_vgsc_permethrin_1Rcis_vs_1Scis__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(1R,3R)-cis-permethrin active vs (1S,3S)-cis-permethrin inactive",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m2_17_pyr1_S_ABA_vs_R_ABA",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/pyr1_3qn1.pdb",
+      "center": [
+        1.273,
+        22.58,
+        33.307
+      ],
+      "active_smiles": "CC1=CC(=O)CC(C)(C)[C@@]1(O)/C=C/C(C)=C\\C(=O)[O-]",
+      "control_smiles": "CC1=CC(=O)CC(C)(C)[C@]1(O)/C=C/C(C)=C\\C(=O)[O-]",
+      "active_start_sdf": "mech/ligands/m2_17_pyr1_S_ABA_vs_R_ABA__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_17_pyr1_S_ABA_vs_R_ABA__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "Natural (+)-S-ABA vs synthetic (-)-R-ABA in PYR1 pocket",
+      "pmid": "19898494",
+      "doi": "10.1038/nature08591"
+    },
+    {
+      "case_id": "m2_18_coi1_JAIle_3R7S_vs_3S7R",
+      "pillar": "Mech-2_Microstate_Stereo",
+      "subtype": "stereoisomer_pair",
+      "receptor": "mech/receptors/coi1_3ogm.pdb",
+      "center": [
+        0.228,
+        4.517,
+        47.88
+      ],
+      "active_smiles": "CC/C=C\\C[C@@H]1C(=O)CC[C@@H]1CC(=O)N[C@H](C(=O)[O-])[C@@H](C)CC",
+      "control_smiles": "CC/C=C\\C[C@H]1C(=O)CC[C@H]1CC(=O)N[C@H](C(=O)[O-])[C@@H](C)CC",
+      "active_start_sdf": "mech/ligands/m2_18_coi1_JAIle_3R7S_vs_3S7R__eutomer.sdf",
+      "control_start_sdf": "mech/ligands/m2_18_coi1_JAIle_3R7S_vs_3S7R__distomer.sdf",
+      "expected_outcome": "eutomer_preferred",
+      "rationale": "(+)-7-iso-(3R,7S)-JA-Ile bioactive hormone vs (3S,7R)-epimer",
+      "pmid": "19898494",
+      "doi": "10.1038/nature08591"
+    },
+    {
+      "case_id": "m3_01_dmache_paraoxon_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "paraoxon",
+      "smiles": "CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1",
+      "start_sdf": "mech/ligands/m3_01_dmache_paraoxon_cov__paraoxon.sdf",
+      "expected_covalent": true,
+      "rationale": "Organophosphate P=O electrophile targeting DmAChE Ser238",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_02_dmache_dichlorvos_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "dichlorvos",
+      "smiles": "COP(=O)(OC)OC=C(Cl)Cl",
+      "start_sdf": "mech/ligands/m3_02_dmache_dichlorvos_cov__dichlorvos.sdf",
+      "expected_covalent": true,
+      "rationale": "Dimethyl organophosphate DmAChE Ser238 phosphorylation warhead",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_03_dmache_malaoxon_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "malaoxon",
+      "smiles": "CCOC(=O)CC(SP(=O)(OC)OC)C(=O)OC",
+      "start_sdf": "mech/ligands/m3_03_dmache_malaoxon_cov__malaoxon.sdf",
+      "expected_covalent": true,
+      "rationale": "Activated malaoxon OP phosphorylating DmAChE Ser238",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_04_dmache_carbaryl_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "carbaryl",
+      "smiles": "CNC(=O)Oc1cccc2ccccc12",
+      "start_sdf": "mech/ligands/m3_04_dmache_carbaryl_cov__carbaryl.sdf",
+      "expected_covalent": true,
+      "rationale": "N-methyl carbamate acylating DmAChE Ser238",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_05_dmache_methomyl_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "methomyl",
+      "smiles": "CNC(=O)O/N=C(\\C)SC",
+      "start_sdf": "mech/ligands/m3_05_dmache_methomyl_cov__methomyl.sdf",
+      "expected_covalent": true,
+      "rationale": "Oxime carbamate methomyl covalent Ser238 inhibitor",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_06_agache_paraoxon_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/agache_5x61B.pdb",
+      "center": [
+        -68.606,
+        -21.722,
+        93.753
+      ],
+      "nucleophile_anchor": "B:360 SER",
+      "ligand_id": "paraoxon",
+      "smiles": "CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1",
+      "start_sdf": "mech/ligands/m3_06_agache_paraoxon_cov__paraoxon.sdf",
+      "expected_covalent": true,
+      "rationale": "Mosquito AgAChE Ser360 covalent OP target",
+      "pmid": "29276037",
+      "doi": "10.1016/j.str.2017.11.021"
+    },
+    {
+      "case_id": "m3_07_jhe2fj0_paraoxon_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/jhe_2fj0.pdb",
+      "center": [
+        32.282,
+        49.56,
+        70.353
+      ],
+      "nucleophile_anchor": "A:226 SER",
+      "ligand_id": "paraoxon",
+      "smiles": "CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1",
+      "start_sdf": "mech/ligands/m3_07_jhe2fj0_paraoxon_cov__paraoxon.sdf",
+      "expected_covalent": true,
+      "rationale": "Insect juvenile hormone esterase Ser226 OP phosphorylation",
+      "pmid": "16526094",
+      "doi": "10.1021/bi0521644"
+    },
+    {
+      "case_id": "m3_08_jhe2fj0_dichlorvos_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/jhe_2fj0.pdb",
+      "center": [
+        32.282,
+        49.56,
+        70.353
+      ],
+      "nucleophile_anchor": "A:226 SER",
+      "ligand_id": "dichlorvos",
+      "smiles": "COP(=O)(OC)OC=C(Cl)Cl",
+      "start_sdf": "mech/ligands/m3_08_jhe2fj0_dichlorvos_cov__dichlorvos.sdf",
+      "expected_covalent": true,
+      "rationale": "Insect JHE Ser226 covalent OP warhead",
+      "pmid": "16526094",
+      "doi": "10.1021/bi0521644"
+    },
+    {
+      "case_id": "m3_09_est65thm_paraoxon_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/est6_5thm.pdb",
+      "center": [
+        17.148,
+        30.843,
+        21.064
+      ],
+      "nucleophile_anchor": "A:188 SER",
+      "ligand_id": "paraoxon",
+      "smiles": "CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1",
+      "start_sdf": "mech/ligands/m3_09_est65thm_paraoxon_cov__paraoxon.sdf",
+      "expected_covalent": true,
+      "rationale": "Drosophila Esterase-6 Ser188 organophosphate phosphorylation",
+      "pmid": "28393888",
+      "doi": "10.1038/srep46188"
+    },
+    {
+      "case_id": "m3_10_est65thm_carbaryl_cov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "covalent_warhead",
+      "receptor": "mech/receptors/est6_5thm.pdb",
+      "center": [
+        17.148,
+        30.843,
+        21.064
+      ],
+      "nucleophile_anchor": "A:188 SER",
+      "ligand_id": "carbaryl",
+      "smiles": "CNC(=O)Oc1cccc2ccccc12",
+      "start_sdf": "mech/ligands/m3_10_est65thm_carbaryl_cov__carbaryl.sdf",
+      "expected_covalent": true,
+      "rationale": "Drosophila Esterase-6 Ser188 carbamate acylation",
+      "pmid": "28393888",
+      "doi": "10.1038/srep46188"
+    },
+    {
+      "case_id": "m3_11_dmache_i40_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "i40",
+      "smiles": "Ic1cccc(CNc2c3c(nc4ccccc24)CCCC3)c1",
+      "start_sdf": "mech/ligands/m3_11_dmache_i40_noncov__i40.sdf",
+      "expected_covalent": false,
+      "rationale": "Reversible non-covalent tacrine-iodo ligand negative control",
+      "pmid": "32155891",
+      "doi": "10.3390/molecules25051198"
+    },
+    {
+      "case_id": "m3_12_dmache_caffeine_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/dmache_6xyu.pdb",
+      "center": [
+        33.121,
+        67.652,
+        9.895
+      ],
+      "nucleophile_anchor": "A:238 SER",
+      "ligand_id": "caffeine",
+      "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+      "start_sdf": "mech/ligands/m3_12_dmache_caffeine_noncov__caffeine.sdf",
+      "expected_covalent": false,
+      "rationale": "Inert alkaloid non-covalent control",
+      "pmid": "42628861",
+      "doi": "10.1016/j.cbpc.2026.110657"
+    },
+    {
+      "case_id": "m3_13_agache_bt7_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/agache_5x61B.pdb",
+      "center": [
+        -68.606,
+        -21.722,
+        93.753
+      ],
+      "nucleophile_anchor": "B:360 SER",
+      "ligand_id": "bt7",
+      "smiles": "CCC(CC)n1cc([C@H](O)C(F)F)cn1",
+      "start_sdf": "mech/ligands/m3_13_agache_bt7_noncov__bt7.sdf",
+      "expected_covalent": false,
+      "rationale": "Non-covalent anti-G119S crystal inhibitor BT7",
+      "pmid": "29276037",
+      "doi": "10.1016/j.str.2017.11.021"
+    },
+    {
+      "case_id": "m3_14_huache_donepezil_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/huache_4ey7.pdb",
+      "center": [
+        -14.108,
+        -43.833,
+        27.67
+      ],
+      "nucleophile_anchor": "A:203 SER",
+      "ligand_id": "donepezil",
+      "smiles": "COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2",
+      "start_sdf": "mech/ligands/m3_14_huache_donepezil_noncov__donepezil.sdf",
+      "expected_covalent": false,
+      "rationale": "Reversible human AChE inhibitor donepezil control",
+      "pmid": "23035744",
+      "doi": "10.1021/jm300871x"
+    },
+    {
+      "case_id": "m3_15_jhe2fj0_caffeine_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/jhe_2fj0.pdb",
+      "center": [
+        32.282,
+        49.56,
+        70.353
+      ],
+      "nucleophile_anchor": "A:226 SER",
+      "ligand_id": "caffeine",
+      "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+      "start_sdf": "mech/ligands/m3_15_jhe2fj0_caffeine_noncov__caffeine.sdf",
+      "expected_covalent": false,
+      "rationale": "Non-covalent control docked to Manduca JHE pocket",
+      "pmid": "16526094",
+      "doi": "10.1021/bi0521644"
+    },
+    {
+      "case_id": "m3_16_est65thm_imidacloprid_noncov",
+      "pillar": "Mech-3_Covalent_NAC",
+      "subtype": "noncovalent_control",
+      "receptor": "mech/receptors/est6_5thm.pdb",
+      "center": [
+        17.148,
+        30.843,
+        21.064
+      ],
+      "nucleophile_anchor": "A:188 SER",
+      "ligand_id": "imidacloprid",
+      "smiles": "O=[N+]([O-])/N=C1\\NCCN1Cc1ccc(Cl)nc1",
+      "start_sdf": "mech/ligands/m3_16_est65thm_imidacloprid_noncov__imidacloprid.sdf",
+      "expected_covalent": false,
+      "rationale": "Non-covalent agrochemical negative control on Esterase-6",
+      "pmid": "28393888",
+      "doi": "10.1038/srep46188"
+    },
+    {
+      "case_id": "m4_01_cyp3a4_deltamethrin_som",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_substrate_som",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "deltamethrin_active",
+      "smiles": "CC1(C)[C@H](C(=O)O[C@H](C#N)c2cccc(Oc3ccccc3)c2)[C@@H]1C=C(Br)Br",
+      "start_sdf": "mech/ligands/m4_01_cyp3a4_deltamethrin_som__deltamethrin_active.sdf",
+      "expected_role": "cyp_substrate_som",
+      "rationale": "CYP3A4 oxidative ester/aryl SOM hydroxylation of deltamethrin",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_02_cyp3a4_permethrin_som",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_substrate_som",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "permethrin_active",
+      "smiles": "CC1(C)[C@H](C(=O)OCc2cccc(Oc3ccccc3)c2)[C@@H]1C=C(Cl)Cl",
+      "start_sdf": "mech/ligands/m4_02_cyp3a4_permethrin_som__permethrin_active.sdf",
+      "expected_role": "cyp_substrate_som",
+      "rationale": "CYP3A4 metabolic clearance of cis-permethrin",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_03_cyp3a4_carbaryl_som",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_substrate_som",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "carbaryl",
+      "smiles": "C[N-]C(=O)Oc1cccc2ccccc12",
+      "start_sdf": "mech/ligands/m4_03_cyp3a4_carbaryl_som__carbaryl.sdf",
+      "expected_role": "cyp_substrate_som",
+      "rationale": "CYP oxidative N-demethylation / naphthyl hydroxylation",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_04_cyp3a4_chlortoluron_som",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_substrate_som",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "chlortoluron",
+      "smiles": "Cc1ccc([N-]C(=O)N(C)C)cc1Cl",
+      "start_sdf": "mech/ligands/m4_04_cyp3a4_chlortoluron_som__chlortoluron.sdf",
+      "expected_role": "cyp_substrate_som",
+      "rationale": "Phenylurea herbicide ring-methyl hydroxylation / N-dealkylation SOM",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_05_cyp3a4_fipronil_som",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_substrate_som",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "fipronil",
+      "smiles": "N#Cc1c(N)nc(-c2cc(Cl)cc(Cl)c2Cl)n1S(=O)C(F)(F)F",
+      "start_sdf": "mech/ligands/m4_05_cyp3a4_fipronil_som__fipronil.sdf",
+      "expected_role": "cyp_substrate_som",
+      "rationale": "CYP sulfoxidation to bioactive fipronil sulfone",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_06_cyp3a4_pbo_inhibitor",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_inhibitor",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "piperonyl_butoxide",
+      "smiles": "CCCCOCCOCCOCc1cc2c(cc1CCC)OCO2",
+      "start_sdf": "mech/ligands/m4_06_cyp3a4_pbo_inhibitor__piperonyl_butoxide.sdf",
+      "expected_role": "cyp_inhibitor",
+      "rationale": "Metabolic synergist PBO blocks P450 heme catalytic turnover",
+      "pmid": "29779438",
+      "doi": "10.1080/00498254.2018.1474283"
+    },
+    {
+      "case_id": "m4_07_cyp3a4_prochloraz_inhibitor",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_heme_fe_inhibitor",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "prochloraz",
+      "smiles": "CCC[NH+](CCOc1c(Cl)cc(Cl)cc1Cl)C(=O)n1ccnc1",
+      "start_sdf": "mech/ligands/m4_07_cyp3a4_prochloraz_inhibitor__prochloraz.sdf",
+      "expected_role": "cyp_heme_fe_inhibitor",
+      "rationale": "Imidazole fungicide synergist prochloraz coordinates CYP3A4 heme Fe",
+      "pmid": "26784738",
+      "doi": "10.1016/j.aquatox.2015.12.007"
+    },
+    {
+      "case_id": "m4_08_cyp3a4_tebuconazole_inhibitor",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_heme_fe_inhibitor",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "tebuconazole_R",
+      "smiles": "CC(C)(C)[C@](O)(CCc1ccc(Cl)cc1)Cn1cncn1",
+      "start_sdf": "mech/ligands/m4_08_cyp3a4_tebuconazole_inhibitor__tebuconazole_R.sdf",
+      "expected_role": "cyp_heme_fe_inhibitor",
+      "rationale": "Triazole fungicide (R)-tebuconazole axial heme Fe inhibition",
+      "pmid": "26784738",
+      "doi": "10.1016/j.aquatox.2015.12.007"
+    },
+    {
+      "case_id": "m4_09_cyp3a4_propiconazole_inhibitor",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_heme_fe_inhibitor",
+      "receptor": "mech/receptors/cyp3a4_1tqn.pdb",
+      "center": [
+        -20.16,
+        -21.93,
+        -10.62
+      ],
+      "ligand_id": "propiconazole",
+      "smiles": "CCC[C@H]1CO[C@@](Cn2cncn2)(c2ccc(Cl)cc2Cl)O1",
+      "start_sdf": "mech/ligands/m4_09_cyp3a4_propiconazole_inhibitor__propiconazole.sdf",
+      "expected_role": "cyp_heme_fe_inhibitor",
+      "rationale": "Triazole fungicide propiconazole CYP3A4 heme inhibition",
+      "pmid": "26784738",
+      "doi": "10.1016/j.aquatox.2015.12.007"
+    },
+    {
+      "case_id": "m4_10_cyp51_prothio_inhibitor",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "cyp_heme_fe_inhibitor",
+      "receptor": "mech/receptors/cyp51_4uym.pdb",
+      "center": [
+        135.543,
+        196.724,
+        3.934
+      ],
+      "ligand_id": "prothioconazole_desthio_R",
+      "smiles": "O[C@](Cc1ccccc1Cl)(Cn1cncn1)C1(Cl)CC1",
+      "start_sdf": "mech/ligands/m4_10_cyp51_prothio_inhibitor__prothioconazole_desthio_R.sdf",
+      "expected_role": "cyp_heme_fe_inhibitor",
+      "rationale": "Fungal CYP51B direct Fe-N axial coordination inhibitor (R)-prothioconazole-desthio",
+      "pmid": "26269599",
+      "doi": "10.1074/jbc.M115.677310"
+    },
+    {
+      "case_id": "m4_11_zmgst1_atrazine_detox",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_detox_substrate",
+      "receptor": "mech/receptors/zmgst1_1bye.pdb",
+      "center": [
+        -1.69,
+        -1.727,
+        8.966
+      ],
+      "ligand_id": "atrazine",
+      "smiles": "CCNc1nc(Cl)nc([NH2+]C(C)C)n1",
+      "start_sdf": "mech/ligands/m4_11_zmgst1_atrazine_detox__atrazine.sdf",
+      "expected_role": "gst_detox_substrate",
+      "rationale": "Maize GST1 nucleophilic glutathione conjugation of atrazine",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    },
+    {
+      "case_id": "m4_12_zmgst1_acetochlor_detox",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_detox_substrate",
+      "receptor": "mech/receptors/zmgst1_1bye.pdb",
+      "center": [
+        -1.69,
+        -1.727,
+        8.966
+      ],
+      "ligand_id": "acetochlor",
+      "smiles": "CCOCN(C(=O)CCl)c1c(C)cccc1CC",
+      "start_sdf": "mech/ligands/m4_12_zmgst1_acetochlor_detox__acetochlor.sdf",
+      "expected_role": "gst_detox_substrate",
+      "rationale": "Chloroacetamide herbicide acetochlor GSH SN2 detoxification",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    },
+    {
+      "case_id": "m4_13_zmgst1_metolachlor_detox",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_detox_substrate",
+      "receptor": "mech/receptors/zmgst1_1bye.pdb",
+      "center": [
+        -1.69,
+        -1.727,
+        8.966
+      ],
+      "ligand_id": "metolachlor",
+      "smiles": "CCc1cccc(C)c1[NH+](C(=O)CCl)C(C)COC",
+      "start_sdf": "mech/ligands/m4_13_zmgst1_metolachlor_detox__metolachlor.sdf",
+      "expected_role": "gst_detox_substrate",
+      "rationale": "Herbicide safener-induced GST detoxification of metolachlor",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    },
+    {
+      "case_id": "m4_14_atgstf2_acetochlor_detox",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_detox_substrate",
+      "receptor": "mech/receptors/atgstf2_1gnw.pdb",
+      "center": [
+        23.948,
+        56.961,
+        48.864
+      ],
+      "ligand_id": "acetochlor",
+      "smiles": "CCOCN(C(=O)CCl)c1c(C)cccc1CC",
+      "start_sdf": "mech/ligands/m4_14_atgstf2_acetochlor_detox__acetochlor.sdf",
+      "expected_role": "gst_detox_substrate",
+      "rationale": "Arabidopsis GSTF2 ternary GTX pocket herbicide conjugation",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    },
+    {
+      "case_id": "m4_15_zmgst1_glyphosate_negctrl",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_non_substrate_ctrl",
+      "receptor": "mech/receptors/zmgst1_1bye.pdb",
+      "center": [
+        -1.69,
+        -1.727,
+        8.966
+      ],
+      "ligand_id": "glyphosate",
+      "smiles": "O=C([O-])C[NH2+]CP(=O)([O-])[O-]",
+      "start_sdf": "mech/ligands/m4_15_zmgst1_glyphosate_negctrl__glyphosate.sdf",
+      "expected_role": "gst_non_substrate_ctrl",
+      "rationale": "Negative control: highly polar phosphonate glyphosate is non-GST detox substrate",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    },
+    {
+      "case_id": "m4_16_atgstf2_glufosinate_negctrl",
+      "pillar": "Mech-4_Metabolic_Resistance",
+      "subtype": "gst_non_substrate_ctrl",
+      "receptor": "mech/receptors/atgstf2_1gnw.pdb",
+      "center": [
+        23.948,
+        56.961,
+        48.864
+      ],
+      "ligand_id": "glufosinate",
+      "smiles": "CP(=O)([O-])CC[C@H]([NH3+])C(=O)[O-]",
+      "start_sdf": "mech/ligands/m4_16_atgstf2_glufosinate_negctrl__glufosinate.sdf",
+      "expected_role": "gst_non_substrate_ctrl",
+      "rationale": "Negative control: polar amino-phosphinate glufosinate is non-GST substrate",
+      "pmid": "9417936",
+      "doi": "10.1006/jmbi.1997.1401"
+    }
+  ],
+  "manifest_sha256": "84ac7c42090dd517a35f7c56eb46349bd933f5b85b419e8d9db602e6b8d2afd6"
+}

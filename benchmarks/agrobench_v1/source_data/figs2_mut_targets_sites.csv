@@ -1,0 +1,22 @@
+target,section,target_role,total,dev,test_unseen_targets,test_seen_target_hard_neg,direct_pocket,second_shell,allosteric_distal
+als,3B,Dev (8 targets),28,16,0,12,24,0,4
+cyp51,3A,Dev (8 targets),27,15,0,12,9,7,11
+cytb,3A,Dev (8 targets),26,14,0,12,13,6,7
+sdh,3A,Dev (8 targets),26,14,0,12,19,3,4
+ache_dm,3E_Insecticide,Unseen test (13 targets),16,0,16,0,1,6,9
+nachr,3E_Insecticide,Unseen test (13 targets),16,0,16,0,15,1,0
+accase,3B,Dev (8 targets),15,15,0,0,6,5,4
+ryr,3E_Insecticide,Unseen test (13 targets),14,0,14,0,11,1,2
+comt,3D,Unseen test (13 targets),13,0,13,0,8,4,1
+ache_ag,3E_Insecticide,Unseen test (13 targets),12,0,12,0,7,3,2
+ppo2,3B,Dev (8 targets),11,11,0,0,11,0,0
+gaba,3E_Insecticide,Unseen test (13 targets),8,0,8,0,6,0,2
+ppo2_ddg_reg,3B,Dev (8 targets),8,8,0,0,7,1,0
+pyr1,3C,Unseen test (13 targets),8,0,8,0,7,1,0
+vgsc,3E_Insecticide,Unseen test (13 targets),8,0,8,0,3,3,2
+hppd,3A,Dev (8 targets),7,7,0,0,3,1,3
+epsps,3B,Unseen test (13 targets),6,0,6,0,5,1,0
+ugt71g1,3D,Unseen test (13 targets),6,0,6,0,5,1,0
+gid1a,3C,Unseen test (13 targets),5,0,5,0,5,0,0
+4cl,3D,Unseen test (13 targets),2,0,2,0,2,0,0
+cad5,3D,Unseen test (13 targets),2,0,2,0,2,0,0

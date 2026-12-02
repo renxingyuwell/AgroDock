@@ -1,0 +1,19 @@
+tax_id,scientific_name,common_name,group,is_genus,pdb_lig_entries,share_pct_of_all
+9606,Homo sapiens,Human,Human benchmark,False,45038,35.6209
+4932,Saccharomyces cerevisiae,Model yeast,Model organism,False,3238,2.561
+3702,Arabidopsis thaliana,Model plant,Model organism,False,1387,1.097
+7227,Drosophila melanogaster,Model fly,Model organism,False,556,0.4397
+4530,Oryza sativa,Rice,Crops & Forestry,False,192,0.1519
+4577,Zea mays,Maize,Crops & Forestry,False,195,0.1542
+4565,Triticum aestivum,Wheat,Crops & Forestry,False,41,0.0324
+3689,Populus spp.,Poplar,Crops & Forestry,True,27,0.0214
+3337,Pinus spp.,Pine,Crops & Forestry,True,2,0.0016
+5518,Fusarium graminearum,Wheat blight,Agro-pathogens & Pests,False,22,0.0174
+318829,Magnaporthe oryzae,Rice blast,Agro-pathogens & Pests,False,12,0.0095
+5296,Puccinia spp.,Rust fungi,Agro-pathogens & Pests,True,5,0.004
+40559,Botrytis cinerea,Gray mold,Agro-pathogens & Pests,False,4,0.0032
+1047171,Zymoseptoria tritici,Wheat blotch,Agro-pathogens & Pests,False,2,0.0016
+7108,Spodoptera frugiperda,Fall armyworm,Agro-pathogens & Pests,False,34,0.0269
+51655,Plutella xylostella,Diamondback moth,Agro-pathogens & Pests,False,1,0.0008
+29058,Helicoverpa armigera,Cotton bollworm,Agro-pathogens & Pests,False,3,0.0024
+108931,Nilaparvata lugens,Brown planthopper,Agro-pathogens & Pests,False,2,0.0016

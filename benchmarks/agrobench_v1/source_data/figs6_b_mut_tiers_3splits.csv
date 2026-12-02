@@ -1,0 +1,10 @@
+tier_order,tier_label,split_order,split_key,split_label,n_eval,roc_auc,pr_auc,median_wall_s,mean_wall_s
+1,Fast,1,test_164,Test All (n = 164),164,0.6217,0.7632,4.433,4.478
+1,Fast,2,unseen_116,Unseen Targets (n = 116),116,0.6176,0.7574,4.386,4.43
+1,Fast,3,hardneg_48,Hard Negatives (n = 48),48,0.6565,0.8132,4.524,4.592
+2,Standard,1,test_164,Test All (n = 164),164,0.7059,0.8103,8.366,6.927
+2,Standard,2,unseen_116,Unseen Targets (n = 116),116,0.6907,0.7997,8.569,7.076
+2,Standard,3,hardneg_48,Hard Negatives (n = 48),48,0.7648,0.864,5.236,6.568
+3,Pro,1,test_164,Test All (n = 164),164,0.692,0.7772,11.575,11.928
+3,Pro,2,unseen_116,Unseen Targets (n = 116),116,0.6789,0.7667,11.01,10.921
+3,Pro,3,hardneg_48,Hard Negatives (n = 48),48,0.7454,0.8412,13.685,14.362

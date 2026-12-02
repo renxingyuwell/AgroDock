@@ -1,0 +1,72 @@
+{
+  "n_total": 574,
+  "mech_layer1": {
+    "kabsch_n": 27,
+    "global_ca_median": 5.83,
+    "local_ca_median": 0.34,
+    "pb215_raw_boltz_pb_pct": 82.3,
+    "pb215_agrodock_pb_pct": 99.1
+  },
+  "mech_layer2": {
+    "apo16_n": 16,
+    "apo16_rigid_hits": 1,
+    "apo16_rigid_hit_pct": 6.2,
+    "apo16_ifd_hits": 6,
+    "apo16_ifd_hit_pct": 37.5,
+    "apo16_rigid_med_rmsd": 7.02,
+    "apo16_ifd_med_rmsd": 2.98,
+    "bench04_active_n": 38,
+    "bench04_distal_n": 18,
+    "bench04_distal_zero_drift_n": 18
+  },
+  "pb_unseen160": {
+    "n": 160,
+    "overlap_pb120_pdb": 0,
+    "overlap_plinder95_pdb": 0,
+    "overlap_dev53_pdb": 0,
+    "seq_lt_30_n": 116,
+    "seq_lt_30_pct": 72.5,
+    "seq_lt_40_n": 146,
+    "seq_lt_40_pct": 91.2,
+    "median_seqid_pct": 0.0
+  },
+  "agrobench_pose": {
+    "n": 82,
+    "unique_pdbs": 81,
+    "in_prior_general_bench_n": 0,
+    "seq_lt_30_n": 64,
+    "seq_lt_30_pct": 78.0,
+    "seq_lt_40_n": 72,
+    "seq_lt_40_pct": 87.8,
+    "median_seqid_pct": 0.0,
+    "n_holo": 70,
+    "n_apo_holo": 12,
+    "res_n": 74,
+    "res_median": 2.4,
+    "res_min": 1.4,
+    "res_max": 3.8
+  },
+  "agrobench_mut": {
+    "n": 264,
+    "n_dev": 100,
+    "n_test_unseen": 116,
+    "n_test_hard_neg": 48,
+    "dev_targets_n": 8,
+    "test_unseen_targets_n": 13,
+    "dev_test_key_overlap": 0,
+    "site_counts": {
+      "direct_pocket": 169,
+      "second_shell": 44,
+      "allosteric_distal": 51
+    }
+  },
+  "agrobench_mech": {
+    "n": 68,
+    "pillars": {
+      "Mech-1_Selectivity": 18,
+      "Mech-2_Microstate_Stereo": 18,
+      "Mech-3_Covalent_NAC": 16,
+      "Mech-4_Metabolic_Resistance": 16
+    }
+  }
+}

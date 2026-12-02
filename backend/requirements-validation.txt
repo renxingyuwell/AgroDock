@@ -1,0 +1,3 @@
+# Isolated PoseBusters physical validation worker environment
+posebusters==0.6.5
+rdkit>=2024.3

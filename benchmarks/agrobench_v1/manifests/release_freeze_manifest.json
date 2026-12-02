@@ -1,0 +1,26 @@
+{
+  "schema": "agrobench-release-freeze-manifest-v1",
+  "version": "AgroDock-1.0.0",
+  "frozen_modules": {
+    "core/openmm_ifd_refiner.py": {
+      "sha256": "7cf7e755993fc1345e61bd42b7a26a7c402caeb1c709cfb727d1514a0554e87d",
+      "bytes": 120600,
+      "backend_mirror": "backend/app/modules/analysis/openmm_ifd_refiner.py"
+    },
+    "core/agro_physics.py": {
+      "sha256": "d8dc0831393a6ea490a77dbb6f46771eec00ba23ce7fab0f3919ee6f637c59b1",
+      "bytes": 63604,
+      "backend_mirror": "backend/app/modules/analysis/agro_physics.py"
+    },
+    "core/virtual_mutation.py": {
+      "sha256": "70f2067c63f45959d67dd33ea32d7326b043aabbb0caacc9fc5af0ed201077cd",
+      "bytes": 112367,
+      "backend_mirror": "backend/app/modules/analysis/virtual_mutation.py"
+    },
+    "core/cross_engine_consensus.py": {
+      "sha256": "733376b3b3edf8276a77bb33426b5e0e60d4b257a5aaa8c785fdc871d4177509",
+      "bytes": 68201,
+      "backend_mirror": "backend/app/modules/analysis/cross_engine_consensus.py"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+services:
+  agrodock-fast:
+    platform: ${AGRODOCK_DOCKER_PLATFORM:-linux/amd64}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.fast
+    image: ${AGRODOCK_IMAGE_FAST:-agrodock:fast}
+    container_name: agrodock-fast
+    profiles: ["fast"]
+    environment:
+      AGRODOCK_PROFILE: fast
+      AGRODOCK_HOME: /data
+      AGRODOCK_AUTO_FETCH_MODELS: ${AGRODOCK_AUTO_FETCH_MODELS:-1}
+      AGRODOCK_MIRROR_PREFIX: ${AGRODOCK_MIRROR_PREFIX:-}
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-4}
+    ports:
+      - "${AGRODOCK_BACKEND_PORT:-8196}:8196"
+      - "${AGRODOCK_FRONTEND_PORT:-3034}:3034"
+    volumes:
+      - ${AGRODOCK_HOME:-~/.agrodock}:/data
+    restart: unless-stopped
+
+  agrodock-standard:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.gpu
+      args:
+        AGRODOCK_PROFILE: standard
+    image: ${AGRODOCK_IMAGE_STANDARD:-agrodock:standard}
+    container_name: agrodock-standard
+    profiles: ["standard"]
+    environment:
+      AGRODOCK_PROFILE: standard
+      AGRODOCK_HOME: /data
+      AGRODOCK_AUTO_FETCH_MODELS: ${AGRODOCK_AUTO_FETCH_MODELS:-1}
+      AGRODOCK_MIRROR_PREFIX: ${AGRODOCK_MIRROR_PREFIX:-}
+      BOLTZ_CACHE: /data/models/boltz
+      TORCH_HOME: /data/models/torch
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-4}
+    ports:
+      - "${AGRODOCK_BACKEND_PORT:-8196}:8196"
+      - "${AGRODOCK_FRONTEND_PORT:-3034}:3034"
+    volumes:
+      - ${AGRODOCK_HOME:-~/.agrodock}:/data
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  agrodock-pro:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.gpu
+      args:
+        AGRODOCK_PROFILE: pro
+    image: ${AGRODOCK_IMAGE_PRO:-agrodock:pro}
+    container_name: agrodock-pro
+    profiles: ["pro"]
+    environment:
+      AGRODOCK_PROFILE: pro
+      AGRODOCK_HOME: /data
+      AGRODOCK_AUTO_FETCH_MODELS: ${AGRODOCK_AUTO_FETCH_MODELS:-1}
+      AGRODOCK_MIRROR_PREFIX: ${AGRODOCK_MIRROR_PREFIX:-}
+      BOLTZ_CACHE: /data/models/boltz
+      PROTENIX_ROOT_DIR: /data/models/protenix
+      TORCH_HOME: /data/models/torch
+      AGRODOCK_GPU_INDEX: ${AGRODOCK_GPU_INDEX:-0}
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-4}
+    ports:
+      - "${AGRODOCK_BACKEND_PORT:-8196}:8196"
+      - "${AGRODOCK_FRONTEND_PORT:-3034}:3034"
+    volumes:
+      - ${AGRODOCK_HOME:-~/.agrodock}:/data
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

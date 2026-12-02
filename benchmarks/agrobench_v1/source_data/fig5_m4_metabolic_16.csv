@@ -1,0 +1,17 @@
+case_id,label,subgroup,subtype,category,agro_correct,expected_is_inhibitor,expected_gst_substrate,agro_pred_mech,agro_trust_tier,fe_dist_A,mbi_dist_A,min_som_d_A,gst_conf,gst_cal_conf,AgroDock,CNNaffinity,Vinardo,Vina,InterFormer
+m4_01_cyp3a4_deltamethrin_som,CYP3A4 | Deltamethrin,CYP450,cyp_substrate_som,CYP SoM substrate (hit),True,False,,high_metabolic_som_liability,,,,3.158,,,-1.579,6.479,10.4589,9.356,6.3389
+m4_02_cyp3a4_permethrin_som,CYP3A4 | Permethrin,CYP450,cyp_substrate_som,CYP SoM substrate (hit),True,False,,high_metabolic_som_liability,,,,3.136,,,-1.568,5.8144,10.1146,8.946,6.9492
+m4_03_cyp3a4_carbaryl_som,CYP3A4 | Carbaryl,CYP450,cyp_substrate_som,CYP SoM substrate (hit),True,False,,high_metabolic_som_liability,,,,3.486,,,-1.743,4.2231,6.3765,6.909,3.8818
+m4_04_cyp3a4_chlortoluron_som,CYP3A4 | Chlortoluron,CYP450,cyp_substrate_som,CYP SoM substrate (hit),True,False,,high_metabolic_som_liability,,,,3.708,,,-1.854,4.0782,5.2102,6.319,5.4033
+m4_05_cyp3a4_fipronil_som,CYP3A4 | Fipronil,CYP450,cyp_substrate_som,CYP SoM substrate (hit),True,False,,high_metabolic_som_liability,,7.114,,4.016,,,-2.008,6.4998,7.9011,8.561,6.626
+m4_06_cyp3a4_pbo_inhibitor,CYP3A4 | PBO (MBI),CYP450,cyp_inhibitor,CYP inhibitor (hit),True,True,,mechanism_based_heme_inhibitor,,,3.175,3.175,,,2.825,4.4706,7.8429,6.679,5.7432
+m4_07_cyp3a4_prochloraz_inhibitor,CYP3A4 | Prochloraz,CYP450,cyp_heme_fe_inhibitor,CYP inhibitor (hit),True,True,,heme_iron_inhibitor,,3.153,,3.524,,,2.847,5.4342,9.8749,7.27,6.7197
+m4_08_cyp3a4_tebuconazole_inhibitor,CYP3A4 | Tebuconazole,CYP450,cyp_heme_fe_inhibitor,CYP inhibitor (hit),True,True,,heme_iron_inhibitor,,3.231,,3.277,,,2.769,6.3296,10.3847,7.676,6.2168
+m4_09_cyp3a4_propiconazole_inhibitor,CYP3A4 | Propiconazole,CYP450,cyp_heme_fe_inhibitor,CYP inhibitor (hit),True,True,,heme_iron_inhibitor,,3.221,,3.024,,,2.779,5.7949,7.4278,7.713,6.3936
+m4_10_cyp51_prothio_inhibitor,CYP51 | Prothio-desthio,CYP450,cyp_heme_fe_inhibitor,CYP inhibitor (hit),True,True,,heme_iron_inhibitor,,2.621,,3.473,,,3.379,6.5966,8.9374,8.429,6.9521
+m4_11_zmgst1_atrazine_detox,ZmGST1 | Atrazine,Plant_GST,gst_detox_substrate,GST detox (hit),True,,True,reject,reject,,,,0.5235,0.1048,0.5235,5.0886,4.1525,4.388,4.3789
+m4_12_zmgst1_acetochlor_detox,ZmGST1 | Acetochlor,Plant_GST,gst_detox_substrate,GST detox (hit),True,,True,reject,reject,,,,0.5027,0.0269,0.5027,4.0271,4.5476,5.049,5.6885
+m4_13_zmgst1_metolachlor_detox,ZmGST1 | Metolachlor,Plant_GST,gst_detox_substrate,GST detox (hit),True,,True,high_trust,high_trust,,,,0.6338,0.8825,0.6338,4.7998,4.697,4.86,6.3105
+m4_14_atgstf2_acetochlor_detox,AtGSTF2 | Acetochlor,Plant_GST,gst_detox_substrate,GST detox (hit),True,,True,high_trust,high_trust,,,,0.6711,0.815,0.6711,4.9004,4.9259,4.884,4.9229
+m4_15_zmgst1_glyphosate_negctrl,ZmGST1 | Glyphosate (ctrl),Plant_GST,gst_non_substrate_ctrl,GST non-sub ctrl (reject),True,,False,reject,reject,,,,0.3776,0.1651,0.3776,4.1688,3.4868,3.365,4.2588
+m4_16_atgstf2_glufosinate_negctrl,AtGSTF2 | Glufosinate (ctrl),Plant_GST,gst_non_substrate_ctrl,GST non-sub ctrl (reject),True,,False,reject,reject,,,,0.3679,0.1108,0.3679,3.94,2.9367,3.584,3.605

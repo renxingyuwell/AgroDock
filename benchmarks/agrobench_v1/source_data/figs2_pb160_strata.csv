@@ -1,0 +1,13 @@
+stratum_key,chain_bucket,cofactor_bucket,rot_bucket,count
+multi|cof|flex(>=10),Multi-chain,With cofactor,flex(>=10),5
+multi|cof|med(5-9),Multi-chain,With cofactor,med(5-9),17
+multi|cof|rigid(<=4),Multi-chain,With cofactor,rigid(<=4),24
+multi|nocof|flex(>=10),Multi-chain,No cofactor,flex(>=10),3
+multi|nocof|med(5-9),Multi-chain,No cofactor,med(5-9),17
+multi|nocof|rigid(<=4),Multi-chain,No cofactor,rigid(<=4),18
+single|cof|flex(>=10),Single-chain,With cofactor,flex(>=10),5
+single|cof|med(5-9),Single-chain,With cofactor,med(5-9),14
+single|cof|rigid(<=4),Single-chain,With cofactor,rigid(<=4),15
+single|nocof|flex(>=10),Single-chain,No cofactor,flex(>=10),5
+single|nocof|med(5-9),Single-chain,No cofactor,med(5-9),18
+single|nocof|rigid(<=4),Single-chain,No cofactor,rigid(<=4),19

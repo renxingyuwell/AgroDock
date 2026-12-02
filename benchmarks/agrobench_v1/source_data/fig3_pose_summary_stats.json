@@ -1,0 +1,56 @@
+{
+  "combined_242": {
+    "n_total": 242,
+    "agrodock_hit_n": 189,
+    "agrodock_hit_pct": 78.1,
+    "boltz2_hit_n": 162,
+    "boltz2_hit_pct": 66.94,
+    "both_hit_n": 152,
+    "agrodock_only_n": 37,
+    "boltz2_only_n": 10,
+    "both_miss_n": 43,
+    "mcnemar_exact_p": 9.848878492846323e-05,
+    "boltz2_empty_total": 24,
+    "boltz2_empty_rescued_by_agrodock": 16,
+    "agrodock_empty_total": 4
+  },
+  "pb_unseen_160": {
+    "n": 160,
+    "agrodock_only_vs_boltz2": 26,
+    "boltz2_only_vs_agrodock": 7,
+    "mcnemar_exact_p": 0.0013187271542847157
+  },
+  "agrobench_pose_82": {
+    "n": 82,
+    "holo_n": 70,
+    "holo_agrodock_hit_n": 49,
+    "holo_agrodock_hit_pct": 70.0,
+    "holo_boltz2_hit_n": 40,
+    "holo_boltz2_hit_pct": 57.1,
+    "holo_mcnemar_exact_p": 0.0224609375
+  },
+  "cases_3d": {
+    "1YBH": {
+      "case_id": "herb_1ybh_als_cie",
+      "target": "ALS_At",
+      "agrodock_rmsd": 0.67,
+      "boltz2_rmsd": 0.71,
+      "gnina_rmsd": 18.92,
+      "vina_rmsd": 17.1,
+      "interformer_rmsd": 19.46,
+      "diffdock_rmsd": 16.86,
+      "channel": "ch6_protenix_crystal_seeded"
+    },
+    "8Y40": {
+      "case_id": "ins_8y40_ryr_f0u",
+      "target": "RyR_I4657M_G4819E",
+      "agrodock_rmsd": 0.83,
+      "boltz2_rmsd": 55.08,
+      "gnina_rmsd": 0.82,
+      "vina_rmsd": 1.19,
+      "interformer_rmsd": 6.99,
+      "diffdock_rmsd": 24.11,
+      "channel": "baseline_native"
+    }
+  }
+}

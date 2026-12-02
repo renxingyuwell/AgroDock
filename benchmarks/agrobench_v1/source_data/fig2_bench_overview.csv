@@ -1,0 +1,5 @@
+benchmark,layer,n,unique_pdbs,summary_note
+PB-Unseen-160,Universal core,160,160,72.5% SeqID <30% · single 76 / multi 84
+AgroBench-Pose,Agro-specialized,82,81,5 domains · 70 holo + 12 apo-holo pairs
+AgroBench-Mut,Agro-specialized,264,21,dev 100 · unseen 116 (13 fams) · hard-neg 48
+AgroBench-Mech,Agro-specialized,68,25,4 pillars: 18 + 18 + 16 + 16

@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agrodock"
+version = "1.0.0"
+description = "AgroDock: A cross-model docking platform uniting universal physical arbitration with agricultural target interaction prediction"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Xingyu Ren", email = "renxingyumail@163.com"}
+]
+keywords = [
+    "molecular-docking",
+    "agrochemicals",
+    "pesticide-resistance",
+    "co-folding",
+    "structural-biology"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "python-multipart>=0.0.6",
+    "pydantic>=2.0.0",
+    "numpy>=1.24.0,<2.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.3.0",
+    "pandas>=2.0.0",
+    "rdkit>=2023.9.1",
+    "propka>=3.5.0",
+    "dimorphite-dl>=2.0.0",
+    "meeko>=0.5.0",
+    "biopython>=1.81",
+    "pyyaml>=6.0",
+    "matplotlib>=3.7.0",
+    "xhtml2pdf>=0.2.11",
+    "gemmi>=0.6.0",
+    "jinja2>=3.1.0",
+    "reportlab>=4.0.0",
+    "psutil>=5.9.0",
+    "requests>=2.31.0",
+    "Pillow>=10.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+standard = [
+    "torch>=2.1.0",
+    "boltz>=2.0.0",
+    "fair-esm>=2.0.0",
+]
+pro = [
+    "torch>=2.1.0",
+    "boltz>=2.0.0",
+    "fair-esm>=2.0.0",
+    "openmm>=8.1.0",
+    "pdbfixer>=1.9.0",
+    "openff-toolkit>=0.15.0",
+    "openff-forcefields>=2.0.0",
+    "protenix>=2.0.0",
+    "e3nn>=0.5.0",
+    "spyrmsd>=0.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/renxingyuwell/AgroDock"
+Repository = "https://github.com/renxingyuwell/AgroDock"
+
+[project.scripts]
+agrodock = "agrodock.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agrodock*", "core*"]
+
+[tool.setuptools.package-data]
+"*" = ["FREEZE_MANIFEST.json", "*.json"]

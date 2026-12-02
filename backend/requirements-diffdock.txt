@@ -1,0 +1,7 @@
+# Isolated DiffDock-L v1.1 inference runtime dependencies (installed into ~/.agrodock/venvs/diffdock)
+e3nn>=0.5.0
+spyrmsd>=0.6.0
+fair-esm>=2.0.0
+PyYAML>=6.0
+networkx>=3.0
+torch-geometric>=2.4.0
